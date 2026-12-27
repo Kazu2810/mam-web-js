@@ -946,6 +946,140 @@ img {
   min-width: 0;
 }
 
+/* =========================================================
+   POPUP CHỌN ĐỊA CHỈ DÙNG CHUNG (#dia-chi thuần CSS :target)
+   Phủ trực tiếp trên nền trang đang xem, đóng không giật cuộn
+   ========================================================= */
+.dia-chi-lop-phu {
+  z-index: 200;
+}
+
+.dia-chi-lop-phu .hop-noi-trang {
+  position: relative;
+  z-index: 2;
+}
+
+.dia-chi-hop-chon {
+  max-width: 500px;
+  padding: 26px 28px;
+}
+
+.dia-chi-dau-hop {
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid #E8E5E0;
+}
+
+.dia-chi-tieu-de-hop {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: #24221F;
+}
+
+.dia-chi-nut-dong {
+  color: #24221F;
+  background-color: #F6F5F2;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.dia-chi-nut-dong:hover {
+  background-color: #E8E5E0;
+}
+
+.dia-chi-danh-sach {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dia-chi-the-dia-chi {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 18px;
+  border: 1px solid #E8E5E0;
+  border-radius: 12px;
+  background-color: #FFFFFF;
+}
+
+.dia-chi-the-dia-chi:hover {
+  border-color: #991C12;
+  background-color: #FFF9F5;
+}
+
+.dia-chi-thong-tin-dc {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.dia-chi-nhan-dc {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: #24221F;
+}
+
+.dia-chi-dia-chi-chi-tiet {
+  margin: 0;
+  font-size: 14px;
+  color: #24221F;
+}
+
+.dia-chi-phi-thoi-gian {
+  margin: 0;
+  font-size: 13px;
+  color: #68635E;
+}
+
+.dia-chi-nut-chon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 18px;
+  border-radius: 8px;
+  background-color: #FFF2EA;
+  color: #991C12;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.dia-chi-nut-chon:hover {
+  background-color: #FCE3D2;
+}
+
+.dia-chi-chan-hop {
+  margin-top: 18px;
+}
+
+.dia-chi-nut-them-moi {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 44px;
+  border: 1px dashed #991C12;
+  border-radius: 10px;
+  background-color: #FFF9F5;
+  color: #991C12;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.dia-chi-nut-them-moi:hover {
+  background-color: #FFF2EA;
+}
+
+@media (max-width: 768px) {
+  .dia-chi-hop-chon {
+    padding: 20px;
+  }
+}
+
 /* ==========================================================================
    TƯƠNG TÁC JAVASCRIPT (Thanh tìm kiếm sống + Giỏ hàng động + Tính giá + Tra cứu)
    ========================================================================== */
