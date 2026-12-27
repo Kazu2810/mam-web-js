@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sửa địa chỉ giao hàng | Măm!</title>
+  <!-- Nạp đúng 2 file CSS: chung.css trước, CSS riêng chủ trang sau -->
+  <link rel="stylesheet" href="../css/chung.css">
+  <link rel="stylesheet" href="../css/tai-khoan (Hiệu).css">
+</head>
+<body class="trang-hop-noi">
+  <!-- Trang hộp nổi độc lập (nền xám #8F8A87) -->
+  <main class="hop-noi-trang dia-chi-hop-them">
+    <!-- Đầu hộp nổi: tiêu đề và nút đóng quay lại trang 29 -->
+    <div class="dau-hop-noi dia-chi-dau-hop-them">
+      <h1 class="dia-chi-tieu-de-hop">Sửa địa chỉ</h1>
+      <a href="../don-va-thanh-toan (Dũng)/xac-nhan-thanh-vien.html" class="nut-dong-hop dia-chi-nut-dong-den">×</a>
+    </div>
+
+    <!-- Biểu mẫu sửa địa chỉ giao hàng từ trang 29 -->
+    <form class="dia-chi-bieu-mau" action="../don-va-thanh-toan (Dũng)/xac-nhan-thanh-vien.html" method="get">
+      <input type="radio" id="dc-gy-1" name="dc-gy" class="an-di dia-chi-gy-1" checked>
+      <input type="radio" id="dc-gy-2" name="dc-gy" class="an-di dia-chi-gy-2">
+      <input type="radio" id="dc-gy-3" name="dc-gy" class="an-di dia-chi-gy-3">
+      <input type="radio" id="dc-gy-4" name="dc-gy" class="an-di dia-chi-gy-4">
+      <div class="dia-chi-hang-hai-cot">
+        <div class="dia-chi-nhom-truong">
+          <label class="dia-chi-nhan" for="dc-ho-ten">Họ tên người nhận</label>
+          <input class="dia-chi-o-nhap" type="text" id="dc-ho-ten" name="ho_ten" value="Nguyễn Minh Anh" required>
+        </div>
+
+        <div class="dia-chi-nhom-truong">
+          <label class="dia-chi-nhan" for="dc-so-dt">Số điện thoại</label>
+          <input class="dia-chi-o-nhap" type="tel" id="dc-so-dt" name="so_dt" value="0901 234 567" required>
+        </div>
+      </div>
+
+      <div class="dia-chi-hang-hai-cot">
+        <div class="dia-chi-nhom-truong">
+          <label class="dia-chi-nhan" for="dc-tinh">Tỉnh / Thành phố</label>
+          <select class="dia-chi-o-chon" id="dc-tinh" name="tinh">
+            <option value="Hà Nội" selected>Hà Nội</option>
+            <option value="Hải Phòng">Hải Phòng</option>
+            <option value="TP. Hồ Chí Minh">TP. Hồ Chí Minh</option>
+          </select>
+        </div>
+
+        <div class="dia-chi-nhom-truong">
+          <label class="dia-chi-nhan" for="dc-phuong">Phường / Xã</label>
+          <select class="dia-chi-o-chon" id="dc-phuong" name="phuong">
+            <option value="Hà Đông" selected>Hà Đông</option>
+            <option value="Thanh Xuân">Thanh Xuân</option>
+            <option value="Cầu Giấy">Cầu Giấy</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="dia-chi-nhom-truong">
+        <label class="dia-chi-nhan" for="dc-duong">Số nhà và tên đường</label>
+        <div class="dia-chi-o-tim-duong">
+          <input class="dia-chi-o-nhap-duong" type="text" id="dc-duong" name="duong" value="96A Trần Phú, Hà Đông" placeholder="Chọn đường và số nhà" list="dc-ds-duong" required>
+          <img class="dia-chi-icon-tim" src="../images/tai-khoan/tim-kiem.svg" alt="Tìm kiếm địa chỉ">
+        </div>
+        <datalist id="dc-ds-duong">
+          <option value="96A Trần Phú, Hà Đông"></option>
+          <option value="12 Nguyễn Trãi, Hà Nội"></option>
+          <option value="24 Lê Lợi, Hà Đông"></option>
+          <option value="Hùng Vương, Hải Phòng"></option>
+        </datalist>
+        <div class="dia-chi-ds-goi-y">
+          <label for="dc-gy-1" class="dia-chi-chip-goi-y dia-chi-chip-1">96A Trần Phú, Hà Đông</label>
+          <label for="dc-gy-2" class="dia-chi-chip-goi-y dia-chi-chip-2">12 Nguyễn Trãi, Hà Nội</label>
+          <label for="dc-gy-3" class="dia-chi-chip-goi-y dia-chi-chip-3">24 Lê Lợi, Hà Đông</label>
+          <label for="dc-gy-4" class="dia-chi-chip-goi-y dia-chi-chip-4">Hùng Vương, Hải Phòng</label>
+        </div>
+      </div>
+
+      <div class="dia-chi-nhom-truong">
+        <label class="dia-chi-nhan" for="dc-ghi-chu">Tòa nhà, tầng, phòng (không bắt buộc)</label>
+        <input class="dia-chi-o-nhap" type="text" id="dc-ghi-chu" name="ghi_chu" value="Cổng chính">
+      </div>
+
+            <div class="dia-chi-hop-goi-y">
+        <img class="dia-chi-icon-goi-y" src="../images/tai-khoan/goi-y-dia-chi.svg" alt="">
+        <span class="dia-chi-phi-1">Phí giao dự kiến: 15.000đ · 20–30 phút (Hà Đông)</span>
+        <span class="dia-chi-phi-2">Phí giao dự kiến: 25.000đ · 35–45 phút (Thanh Xuân)</span>
+        <span class="dia-chi-phi-3">Phí giao dự kiến: 15.000đ · 20–30 phút (Hà Đông)</span>
+      </div>
+      <div class="dia-chi-hop-canh-bao">Rất tiếc, khu vực Hải Phòng hiện chưa hỗ trợ giao hàng.</div>
+
+      <hr class="dia-chi-duong-ke">
+
+      <div class="dia-chi-hang-nut">
+        <a href="../don-va-thanh-toan (Dũng)/xac-nhan-thanh-vien.html" class="dia-chi-nut-huy">Hủy</a>
+        <a href="../don-va-thanh-toan (Dũng)/xac-nhan-thanh-vien-cong-ty.html" class="dia-chi-nut-chon">Đổi sang Công ty</a>
+        <a href="../don-va-thanh-toan (Dũng)/xac-nhan-thanh-vien.html" class="dia-chi-nut-dung">Dùng địa chỉ này</a>
+        <span class="dia-chi-nut-dung-khoa">Ngoài khu vực giao</span>
+      </div>
+    </form>
+  </main>
+  <script src="../js/du-lieu.js"></script>
+  <script src="../js/kho-luu-tru.js"></script>
+  <script src="../js/giao-dien.js"></script>
+  <script src="../js/ung-dung.js"></script>
+</body>
+</html>

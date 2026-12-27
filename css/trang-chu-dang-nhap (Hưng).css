@@ -1,0 +1,2575 @@
+/* 01 và 02 */
+.trang-chu-trang .dau-trang-noi-dung { padding: 0; }
+.trang-chu-neo {
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+
+.trang-chu-khung { max-width: 1080px; margin: 0 auto; }
+.trang-chu-nha { padding: 16.2px 0 32px; }
+.trang-chu-banner { position: relative; }
+.trang-chu-banner img { width: 100%; }
+.trang-chu-banner a {
+  position: absolute;
+  top: 78%;
+  height: 17.25%;
+  border-radius: 9px;
+}
+
+.trang-chu-ngay { left: 4.5%; width: 13.2%; }
+.trang-chu-kho {
+  left: 18.75%;
+  width: 13.25%;
+  background-color: white;
+  color: #991c12;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.trang-chu-kho:hover, .trang-chu-logo a:hover { color: #7d160e; background-color: #fff2ea; }
+.trang-chu-ngay:hover { background-color: rgba(80,0,0,.14); }
+
+/* Dải điểm danh Măm! Xu (Figma node 2291:1133) */
+.trang-chu-xu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 62px;
+  margin-top: 14.4px;
+  padding: 10px 16px;
+  border-radius: 12px;
+  background-color: #fff2ea;
+}
+
+.trang-chu-xu:hover {
+  background-color: #ffe8d9;
+}
+
+.trang-chu-xu-trai {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+
+.trang-chu-xu-dong {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #ffe9a4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.trang-chu-xu-vien {
+  width: 37px;
+  height: 37px;
+  border-radius: 50%;
+  background-color: #f7be54;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.trang-chu-xu-mat {
+  width: 28.5px;
+  height: 28.5px;
+  border-radius: 50%;
+  background-color: #991c12;
+  color: #ffffff;
+  font-size: 7px;
+  font-weight: 800;
+  font-style: italic;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.trang-chu-xu-ten {
+  margin-left: 14px;
+  color: #991c12;
+  font-size: 19px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.trang-chu-xu-ke {
+  width: 1px;
+  height: 24px;
+  margin: 0 18px;
+  background-color: #edd0b9;
+  flex-shrink: 0;
+}
+
+.trang-chu-xu-mo-ta {
+  color: #24221f;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.trang-chu-xu-so {
+  margin-left: 6px;
+  color: #991c12;
+  font-weight: 700;
+}
+
+.trang-chu-xu-nut {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 182px;
+  height: 38px;
+  border-radius: 8px;
+  background-color: #991c12;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.trang-chu-xu:hover .trang-chu-xu-nut {
+  background-color: #7d160e;
+}
+
+
+
+.trang-chu-logo {
+  display: grid;
+  grid-template-columns: repeat(5,1fr);
+  gap: 36px;
+  margin: 14px 0;
+}
+
+.trang-chu-logo a {
+  height: 70.2px;
+  display: flex;
+  align-items: center;
+  gap: 12.6px;
+  font-weight: 600;
+  font-size: 14.4px;
+  border-radius: 36px;
+}
+
+.trang-chu-logo img {
+  width: 63px;
+  height: 63px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.trang-chu-tab {
+  display: flex;
+  gap: 32.4px;
+  border-bottom: 1px solid #e8e5e0;
+  margin-bottom: 14.4px;
+}
+
+.trang-chu-tab label {
+  display: flex;
+  font-size: 14.4px;
+  align-items: center;
+  gap: 8.1px;
+  height: 54px;
+  color: #68635e;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.trang-chu-tab label:hover, .trang-chu-xem:hover h3 { color: #991c12; }
+.trang-chu-luoi {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 32.4px 21.6px;
+}
+
+.trang-chu-the-mon { position: relative; }
+.trang-chu-xem { display: block; }
+.trang-chu-nha .trang-chu-xem { height: 291.5px; }
+.trang-chu-nha .trang-chu-xem img {
+  width: 100%;
+  height: 189.9px;
+  object-fit: cover;
+  border-radius: 12.6px;
+}
+
+.trang-chu-sao {
+  position: absolute;
+  top: 154px;
+  left: 9px;
+  background-color: white;
+  border-radius: 15px;
+  font-size: 11.7px;
+  font-weight: 600;
+  width: 143.1px;
+  padding-left: 29.7px;
+  background-image: url("../images/dung-chung/sao-thuc-don.svg");
+  background-repeat: no-repeat;
+  background-position: 9px center;
+  line-height: 27px;
+}
+
+
+.trang-chu-giam, .trang-chu-ban-chay {
+  position: absolute;
+  top: 9px;
+  right: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #991c12;
+  background-color: #ffdc71;
+  padding: 3px 10px;
+  border-radius: 4px;
+}
+
+.trang-chu-nha h3 {
+  margin: 11.7px 0 3.6px;
+  font-size: 16.2px;
+  letter-spacing: -0.225px;
+  line-height: 24.3px;
+}
+
+.trang-chu-nha p {
+  font-size: 12.6px;
+  color: #68635e;
+  line-height: 18.9px;
+}
+
+.trang-chu-gia {
+  color: #991c12;
+  font-weight: 700;
+  font-size: 17px;
+}
+
+.trang-chu-nha .trang-chu-gia {
+  font-size: 16.2px;
+  margin-top: 11.7px;
+  line-height: 32px;
+}
+
+.trang-chu-cu {
+  color: #68635e;
+  font-size: 13px;
+  text-decoration: line-through;
+  font-weight: 400;
+}
+
+.trang-chu-them {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 32.4px;
+  height: 32.4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #991c12;
+  border-radius: 50%;
+}
+
+
+/* 01 – giữ đầu trang khi cuộn thực đơn */
+.trang-thuc-don .dau-trang {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+}
+
+/* Hiện toàn bộ ảnh combo và gà rán trong khung món. */
+.trang-chu-nha .trang-chu-xem .anh-day-du {
+  object-fit: contain;
+}
+
+/* 02 – danh mục bên trái, bộ lọc quán và thẻ món bên phải */
+.trang-chu-tim .trang-chu-bo-cuc {
+  display: grid;
+  grid-template-columns: 203.4px 1fr;
+  gap: 27px;
+  padding: 21.6px 0 32px;
+  align-items: start;
+}
+
+.trang-chu-cot {
+  margin-top: 3.6px;
+  height: 520.2px;
+  border: 1px solid #e8e5e0;
+  border-radius: 13px;
+  padding: 17px 10px;
+}
+
+.trang-chu-cot h2 {
+  font-size: 18px;
+  line-height: 23px;
+  margin: 0 4px 16.6px;
+}
+
+.trang-chu-cot label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px 0 11px;
+  border-radius: 7px;
+  height: 37.8px;
+  margin-bottom: 5.4px;
+  font-size: 13.5px;
+  cursor: pointer;
+}
+
+.trang-chu-cot hr {
+  border: 0;
+  height: 1px;
+  background-color: #e8e5e0;
+  margin: 17px 4px 19px;
+}
+
+.trang-chu-cot h3 {
+  margin: 0 4px 16px;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+.trang-chu-ma {
+  display: block;
+  background-color: #fff2ea;
+  color: #991c12;
+  padding: 12px 11px;
+  border-radius: 9px;
+  height: 109px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.trang-chu-ma span {
+  display: block;
+  color: #68635e;
+  font-weight: 400;
+  font-size: 12.6px;
+  margin: 5px 0 13px;
+}
+
+.trang-chu-ket-qua { position: relative; }
+.trang-chu-ket-qua h1 { font-size: 27px; line-height: 34px; }
+.trang-chu-ket-qua button {
+  position: absolute;
+  top: 1px;
+  right: 0;
+  height: 38px;
+  border: 0;
+  background-color: white;
+  color: #991c12;
+  font-family: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.trang-chu-ket-qua button:hover { text-decoration: underline; }
+.trang-chu-dem {
+  margin: 8.3px 0 17.1px;
+  height: 18px;
+  line-height: 18px;
+  color: #68635e;
+}
+
+.trang-chu-dem span { display: none; }
+.trang-chu-quan {
+  display: grid;
+  grid-template-columns: repeat(6,1fr);
+  gap: 9px;
+  margin-bottom: 20.7px;
+}
+
+.trang-chu-quan label {
+  cursor: pointer;
+  height: 38.7px;
+  line-height: 36.7px;
+  text-align: center;
+  border: 1px solid #e8e5e0;
+  border-radius: 22px;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.trang-chu-quan label:hover, .trang-chu-cot label:hover { background-color: #fff2ea; }
+.trang-chu-tim .trang-chu-luoi { grid-template-columns: repeat(3,1fr); gap: 15px 17.1px; }
+.trang-chu-tim .trang-chu-the-mon {
+  height: 277px;
+  border-radius: 13px;
+  border: 1px solid #e8e5e0;
+  padding: 0 11.6px;
+}
+
+.trang-chu-tim .trang-chu-xem img {
+  height: 117px;
+  width: 100%;
+  object-fit: contain;
+}
+
+.trang-chu-tim .trang-chu-xem h3 {
+  margin: 10.5px 0 6px;
+  font-size: 15.3px;
+  line-height: 19px;
+}
+
+.trang-chu-tim .trang-chu-gia, .trang-chu-diem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 16px;
+  line-height: 19px;
+}
+
+.trang-chu-tim .trang-chu-gia span, .trang-chu-diem {
+  color: #68635e;
+  font-weight: 400;
+  font-size: 12.6px;
+}
+
+.trang-chu-diem {
+  margin-top: 9px;
+  border-top: 1px solid #e8e5e0;
+  padding: 8px 7px 0 0;
+}
+
+.trang-chu-diem > span { 
+  padding-left: 18.9px;
+  background: url("../images/dung-chung/sao-tim-kiem.svg") no-repeat left center;
+  color: #27221f;
+  font-weight: 600;
+ }
+.trang-chu-ban-chay {
+  left: 10px;
+  right: auto;
+  color: white;
+  background-color: #991c12;
+  font-size: 14px;
+  line-height: 23px;
+  border-radius: 8px;
+  padding: 3px 12px;
+}
+
+.trang-chu-thich + label {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  right: 9px;
+  top: 8px;
+  background-color: white;
+  width: 32.4px;
+  height: 32.4px;
+  line-height: 32px;
+  text-align: center;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 22px;
+}
+
+.trang-chu-do, .trang-chu-thich:checked + label img { display: none; }
+.trang-chu-thich:checked + label .trang-chu-do { display: block; color: #991c12; }
+.trang-chu-dat {
+  position: absolute;
+  bottom: 11.6px;
+  left: 11.6px;
+  right: 11.6px;
+  line-height: 39.6px;
+  border-radius: 8px;
+  font-size: 14.4px;
+  font-weight: 600;
+  text-align: center;
+  background-color: #991c12;
+  color: white;
+}
+
+
+/* 05 – cửa sổ hỗ trợ cố định */
+.ho-tro-mo, .ho-tro-icon {
+  background-color: #991c12;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ho-tro-mo {
+  position: fixed;
+  right: 27px;
+  bottom: 27px;
+  width: 54px;
+  height: 54px;
+  box-shadow: 0 4px 12px #301b1733;
+}
+
+.ho-tro-phu {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 80;
+}
+
+.ho-tro-phu:target { display: block; }
+.ho-tro-trang { background-color: #e5e5e5; }
+.ho-tro-nen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,.1);
+  z-index: 80;
+}
+
+.ho-tro-trang .ho-tro-nen { background-color: transparent; }
+.ho-tro-hop {
+  position: fixed;
+  right: 27px;
+  bottom: 96px;
+  width: 316.8px;
+  padding: 18px;
+  border-radius: 13px;
+  background-color: white;
+  box-shadow: 0 6px 24px #301b172e;
+  z-index: 81;
+}
+
+.ho-tro-dau {
+  display: flex;
+  gap: 12.6px;
+  align-items: center;
+}
+
+.ho-tro-icon { width: 37.8px; height: 37.8px; }
+.ho-tro-icon img { width: 20px; }
+.ho-tro-dau h2 { font-size: 16.2px; line-height: 20px; }
+.ho-tro-dau p {
+  font-size: 11.7px;
+  color: #68635e;
+  line-height: 17px;
+}
+
+.ho-tro-chao {
+  font-size: 13.5px;
+  line-height: 17px;
+  margin: 17px 0 29px;
+}
+
+.ho-tro-hop label, .ho-tro-dong {
+  display: block;
+  text-align: center;
+  font-size: 12.6px;
+  font-weight: 600;
+  color: #991c12;
+  cursor: pointer;
+}
+
+.ho-tro-hop label {
+  border: 1px solid #991c12;
+  border-radius: 18px;
+  line-height: 34px;
+  margin-top: 7.2px;
+}
+
+.ho-tro-hop label:hover, .ho-tro-hop input:checked + label { background-color: #fff2ea; }
+.ho-tro-tra-gio, .ho-tro-tra-phi {
+  display: none;
+  margin-top: 12px;
+  font-size: 13px;
+  text-align: center;
+}
+
+.ho-tro-gio:checked ~ .ho-tro-tra-gio, .ho-tro-phi:checked ~ .ho-tro-tra-phi { display: block; }
+.ho-tro-dong {
+  background-color: #fff3ed;
+  margin-top: 16.2px;
+  line-height: 39.6px;
+  border-radius: 7px;
+  font-size: 13.5px;
+}
+
+
+/* 15, 16 – đăng nhập và đăng ký */
+.dang-nhap-nen { background-color: #7e7a76; }
+.dang-nhap-hop, .xoa-the-hop {
+  position: relative;
+  border: 0;
+  box-shadow: none;
+}
+
+.dang-nhap-hop {
+  max-width: 446.4px;
+  padding: 27px 32.4px 19.8px;
+  font-size: 13.5px;
+  line-height: 17px;
+  font-weight: 600;
+  color: #27221f;
+}
+
+.dang-nhap-hop h1 {
+  font-size: 23.4px;
+  line-height: 30px;
+  margin-bottom: 24px;
+}
+
+.dang-nhap-hop a, .xoa-the-hop a {
+  display: block;
+  text-align: center;
+  font-weight: 600;
+}
+
+.dang-nhap-hop a {
+  color: #991c12;
+  font-size: 14.4px;
+  line-height: 39.6px;
+}
+
+.dang-nhap-hop .dang-nhap-dong, .xoa-the-dong {
+  position: absolute;
+  top: 21.6px;
+  right: 30.6px;
+  width: 34.2px;
+  line-height: 34.2px;
+  color: #24221f;
+}
+
+.dang-nhap-hop label { display: block; cursor: pointer; }
+.dang-nhap-hop input {
+  width: 100%;
+  border: 1px solid #eae3de;
+  border-radius: 8px;
+  height: 43.2px;
+  padding: 0 12.6px;
+  color: inherit;
+  font-family: inherit;
+  font-size: 14.4px;
+  font-weight: 600;
+  margin: 8.2px 0 18.9px;
+}
+
+.dang-nhap-hop input:focus {
+  outline: 2px solid #991c12;
+}
+
+.dang-nhap-dang-ky a {
+  font-size: 13.5px;
+}
+
+/* Nút con mắt cho mật khẩu mô phỏng */
+.dang-nhap-mat-khau {
+  position: relative;
+}
+
+.dang-nhap-mat-khau .dang-nhap-o-mat-khau {
+  padding-right: 48px;
+  -webkit-text-security: disc;
+}
+
+.dang-nhap-mat-khau .dang-nhap-con-mat {
+  appearance: none;
+  position: absolute;
+  top: 11px;
+  right: 5px;
+  width: 38px;
+  height: 38px;
+  margin: 0;
+  border: 0;
+  cursor: pointer;
+  background: url("../images/dung-chung/con-mat.svg") center / 21px no-repeat;
+}
+
+.dang-nhap-con-mat:checked {
+  background-image: url("../images/dung-chung/mat-gach.svg");
+}
+
+.dang-nhap-mat-khau:has(.dang-nhap-con-mat:checked) .dang-nhap-o-mat-khau {
+  -webkit-text-security: none;
+}
+
+/* Nút gửi biểu mẫu */
+.dang-nhap-hop .dang-nhap-nut {
+  display: block;
+  width: 100%;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  font: inherit;
+  margin-top: 5.4px;
+  color: white;
+  background-color: #991c12;
+  border-radius: 7px;
+  line-height: 45px;
+}
+
+.dang-nhap-dang-nhap .dang-nhap-nut { font-size: 14.4px; }
+.dang-nhap-tao { margin: 9px 0 5.4px; }
+.dang-nhap-hop hr {
+  height: 1px;
+  border: 0;
+  background-color: #e8e5e0;
+  margin-bottom: 8px;
+}
+
+.dang-nhap-dang-ky { padding-bottom: 21.6px; }
+.dang-nhap-dang-ky h1 { font-size: 22.5px; margin-bottom: 25.8px; }
+.dang-nhap-dang-ky input { margin-bottom: 14.4px; }
+.dang-nhap-dang-ky input[type="tel"] {
+  margin: 10px 0 16.2px;
+  height: 45px;
+  font-size: 15.3px;
+}
+
+.dang-nhap-dang-ky .dang-nhap-nut { margin: 30.6px 0 5.4px; }
+.dang-nhap-khach:hover, .dang-nhap-tao:hover, .dang-nhap-dong:hover { background-color: #fff2ea; }
+
+/* 33–35 – xác nhận xóa thẻ */
+.xoa-the-nen { background-color: #a6a2a1; }
+.xoa-the-hop {
+  color: #2b201d;
+  max-width: 504px;
+  padding: 24.3px 27px 26.1px;
+}
+
+.xoa-the-hop h1 { font-size: 21.6px; line-height: 27px; }
+.xoa-the-dong {
+  font-size: 13.5px;
+  right: 27px;
+  top: 19.8px;
+  width: 36px;
+  line-height: 36px;
+  border-radius: 8px;
+  color: #991c12;
+  background-color: #fff2ea;
+}
+
+.xoa-the-hop p {
+  margin: 22.5px 0 38.9px;
+  font-size: 13.5px;
+  line-height: 17px;
+  color: #70635f;
+}
+
+.xoa-the-nut {
+  display: flex;
+  justify-content: flex-end;
+  gap: 7.2px;
+}
+
+.xoa-the-nut a {
+  width: 99px;
+  line-height: 41.4px;
+  font-size: 13.5px;
+  border-radius: 8px;
+}
+
+.xoa-the-nut .xoa-the-xoa {
+  width: 138.6px;
+  color: white;
+  background-color: #991c12;
+}
+
+.trang-chu-dat:hover, .trang-chu-them:hover, .ho-tro-mo:hover, .dang-nhap-nut:hover, .xoa-the-xoa:hover { background-color: #7d160e; }
+
+/* Lọc đồng thời theo nhóm món và quán. Mỗi cặp chỉ hiện một số lượng. */
+.trang-chu-m0:checked ~ .trang-chu-bo-cuc .trang-chu-chon-m0 { color: #991c12; font-weight: 700; }
+.trang-chu-m0:checked ~ .trang-chu-bo-cuc .trang-chu-tab .trang-chu-chon-m0 { border-bottom: 3px solid #991c12; }
+.trang-chu-m0:checked ~ .trang-chu-bo-cuc .trang-chu-cot .trang-chu-chon-m0 { background-color: #fff2ea; }
+.trang-chu-m1:checked ~ .trang-chu-bo-cuc .trang-chu-chon-m1 { color: #991c12; font-weight: 700; }
+.trang-chu-m1:checked ~ .trang-chu-bo-cuc .trang-chu-tab .trang-chu-chon-m1 { border-bottom: 3px solid #991c12; }
+.trang-chu-m1:checked ~ .trang-chu-bo-cuc .trang-chu-cot .trang-chu-chon-m1 { background-color: #fff2ea; }
+.trang-chu-m1:checked ~ .trang-chu-bo-cuc .trang-chu-the-mon:not(.trang-chu-loai-1) { display: none; }
+.trang-chu-m2:checked ~ .trang-chu-bo-cuc .trang-chu-chon-m2 { color: #991c12; font-weight: 700; }
+.trang-chu-m2:checked ~ .trang-chu-bo-cuc .trang-chu-tab .trang-chu-chon-m2 { border-bottom: 3px solid #991c12; }
+.trang-chu-m2:checked ~ .trang-chu-bo-cuc .trang-chu-cot .trang-chu-chon-m2 { background-color: #fff2ea; }
+.trang-chu-m2:checked ~ .trang-chu-bo-cuc .trang-chu-the-mon:not(.trang-chu-loai-2) { display: none; }
+.trang-chu-m3:checked ~ .trang-chu-bo-cuc .trang-chu-chon-m3 { color: #991c12; font-weight: 700; }
+.trang-chu-m3:checked ~ .trang-chu-bo-cuc .trang-chu-tab .trang-chu-chon-m3 { border-bottom: 3px solid #991c12; }
+.trang-chu-m3:checked ~ .trang-chu-bo-cuc .trang-chu-cot .trang-chu-chon-m3 { background-color: #fff2ea; }
+.trang-chu-m3:checked ~ .trang-chu-bo-cuc .trang-chu-the-mon:not(.trang-chu-loai-3) { display: none; }
+.trang-chu-m4:checked ~ .trang-chu-bo-cuc .trang-chu-chon-m4 { color: #991c12; font-weight: 700; }
+.trang-chu-m4:checked ~ .trang-chu-bo-cuc .trang-chu-tab .trang-chu-chon-m4 { border-bottom: 3px solid #991c12; }
+.trang-chu-m4:checked ~ .trang-chu-bo-cuc .trang-chu-cot .trang-chu-chon-m4 { background-color: #fff2ea; }
+.trang-chu-m4:checked ~ .trang-chu-bo-cuc .trang-chu-the-mon:not(.trang-chu-loai-4) { display: none; }
+.trang-chu-m5:checked ~ .trang-chu-bo-cuc .trang-chu-chon-m5 { color: #991c12; font-weight: 700; }
+.trang-chu-m5:checked ~ .trang-chu-bo-cuc .trang-chu-tab .trang-chu-chon-m5 { border-bottom: 3px solid #991c12; }
+.trang-chu-m5:checked ~ .trang-chu-bo-cuc .trang-chu-cot .trang-chu-chon-m5 { background-color: #fff2ea; }
+.trang-chu-m5:checked ~ .trang-chu-bo-cuc .trang-chu-the-mon:not(.trang-chu-loai-5) { display: none; }
+.trang-chu-q0:checked ~ .trang-chu-bo-cuc .trang-chu-chon-q0 { background-color: #991c12; color: white; }
+.trang-chu-q1:checked ~ .trang-chu-bo-cuc .trang-chu-chon-q1 { background-color: #991c12; color: white; }
+.trang-chu-q1:checked ~ .trang-chu-bo-cuc .trang-chu-the-mon:not(.trang-chu-hang-1) { display: none; }
+.trang-chu-q2:checked ~ .trang-chu-bo-cuc .trang-chu-chon-q2 { background-color: #991c12; color: white; }
+.trang-chu-q2:checked ~ .trang-chu-bo-cuc .trang-chu-the-mon:not(.trang-chu-hang-2) { display: none; }
+.trang-chu-q3:checked ~ .trang-chu-bo-cuc .trang-chu-chon-q3 { background-color: #991c12; color: white; }
+.trang-chu-q3:checked ~ .trang-chu-bo-cuc .trang-chu-the-mon:not(.trang-chu-hang-3) { display: none; }
+.trang-chu-q4:checked ~ .trang-chu-bo-cuc .trang-chu-chon-q4 { background-color: #991c12; color: white; }
+.trang-chu-q4:checked ~ .trang-chu-bo-cuc .trang-chu-the-mon:not(.trang-chu-hang-4) { display: none; }
+.trang-chu-q5:checked ~ .trang-chu-bo-cuc .trang-chu-chon-q5 { background-color: #991c12; color: white; }
+.trang-chu-q5:checked ~ .trang-chu-bo-cuc .trang-chu-the-mon:not(.trang-chu-hang-5) { display: none; }
+.trang-chu-m0:checked ~ .trang-chu-q0:checked ~ .trang-chu-bo-cuc .trang-chu-dem-0-0 { display: block; }
+.trang-chu-m0:checked ~ .trang-chu-q1:checked ~ .trang-chu-bo-cuc .trang-chu-dem-0-1 { display: block; }
+.trang-chu-m0:checked ~ .trang-chu-q2:checked ~ .trang-chu-bo-cuc .trang-chu-dem-0-2 { display: block; }
+.trang-chu-m0:checked ~ .trang-chu-q3:checked ~ .trang-chu-bo-cuc .trang-chu-dem-0-3 { display: block; }
+.trang-chu-m0:checked ~ .trang-chu-q4:checked ~ .trang-chu-bo-cuc .trang-chu-dem-0-4 { display: block; }
+.trang-chu-m0:checked ~ .trang-chu-q5:checked ~ .trang-chu-bo-cuc .trang-chu-dem-0-5 { display: block; }
+.trang-chu-m1:checked ~ .trang-chu-q0:checked ~ .trang-chu-bo-cuc .trang-chu-dem-1-0 { display: block; }
+.trang-chu-m1:checked ~ .trang-chu-q1:checked ~ .trang-chu-bo-cuc .trang-chu-dem-1-1 { display: block; }
+.trang-chu-m1:checked ~ .trang-chu-q2:checked ~ .trang-chu-bo-cuc .trang-chu-dem-1-2 { display: block; }
+.trang-chu-m1:checked ~ .trang-chu-q3:checked ~ .trang-chu-bo-cuc .trang-chu-dem-1-3 { display: block; }
+.trang-chu-m1:checked ~ .trang-chu-q4:checked ~ .trang-chu-bo-cuc .trang-chu-dem-1-4 { display: block; }
+.trang-chu-m1:checked ~ .trang-chu-q5:checked ~ .trang-chu-bo-cuc .trang-chu-dem-1-5 { display: block; }
+.trang-chu-m2:checked ~ .trang-chu-q0:checked ~ .trang-chu-bo-cuc .trang-chu-dem-2-0 { display: block; }
+.trang-chu-m2:checked ~ .trang-chu-q1:checked ~ .trang-chu-bo-cuc .trang-chu-dem-2-1 { display: block; }
+.trang-chu-m2:checked ~ .trang-chu-q2:checked ~ .trang-chu-bo-cuc .trang-chu-dem-2-2 { display: block; }
+.trang-chu-m2:checked ~ .trang-chu-q3:checked ~ .trang-chu-bo-cuc .trang-chu-dem-2-3 { display: block; }
+.trang-chu-m2:checked ~ .trang-chu-q4:checked ~ .trang-chu-bo-cuc .trang-chu-dem-2-4 { display: block; }
+.trang-chu-m2:checked ~ .trang-chu-q5:checked ~ .trang-chu-bo-cuc .trang-chu-dem-2-5 { display: block; }
+.trang-chu-m3:checked ~ .trang-chu-q0:checked ~ .trang-chu-bo-cuc .trang-chu-dem-3-0 { display: block; }
+.trang-chu-m3:checked ~ .trang-chu-q1:checked ~ .trang-chu-bo-cuc .trang-chu-dem-3-1 { display: block; }
+.trang-chu-m3:checked ~ .trang-chu-q2:checked ~ .trang-chu-bo-cuc .trang-chu-dem-3-2 { display: block; }
+.trang-chu-m3:checked ~ .trang-chu-q3:checked ~ .trang-chu-bo-cuc .trang-chu-dem-3-3 { display: block; }
+.trang-chu-m3:checked ~ .trang-chu-q4:checked ~ .trang-chu-bo-cuc .trang-chu-dem-3-4 { display: block; }
+.trang-chu-m3:checked ~ .trang-chu-q5:checked ~ .trang-chu-bo-cuc .trang-chu-dem-3-5 { display: block; }
+.trang-chu-m4:checked ~ .trang-chu-q0:checked ~ .trang-chu-bo-cuc .trang-chu-dem-4-0 { display: block; }
+.trang-chu-m4:checked ~ .trang-chu-q1:checked ~ .trang-chu-bo-cuc .trang-chu-dem-4-1 { display: block; }
+.trang-chu-m4:checked ~ .trang-chu-q2:checked ~ .trang-chu-bo-cuc .trang-chu-dem-4-2 { display: block; }
+.trang-chu-m4:checked ~ .trang-chu-q3:checked ~ .trang-chu-bo-cuc .trang-chu-dem-4-3 { display: block; }
+.trang-chu-m4:checked ~ .trang-chu-q4:checked ~ .trang-chu-bo-cuc .trang-chu-dem-4-4 { display: block; }
+.trang-chu-m4:checked ~ .trang-chu-q5:checked ~ .trang-chu-bo-cuc .trang-chu-dem-4-5 { display: block; }
+.trang-chu-m5:checked ~ .trang-chu-q0:checked ~ .trang-chu-bo-cuc .trang-chu-dem-5-0 { display: block; }
+.trang-chu-m5:checked ~ .trang-chu-q1:checked ~ .trang-chu-bo-cuc .trang-chu-dem-5-1 { display: block; }
+.trang-chu-m5:checked ~ .trang-chu-q2:checked ~ .trang-chu-bo-cuc .trang-chu-dem-5-2 { display: block; }
+.trang-chu-m5:checked ~ .trang-chu-q3:checked ~ .trang-chu-bo-cuc .trang-chu-dem-5-3 { display: block; }
+.trang-chu-m5:checked ~ .trang-chu-q4:checked ~ .trang-chu-bo-cuc .trang-chu-dem-5-4 { display: block; }
+.trang-chu-m5:checked ~ .trang-chu-q5:checked ~ .trang-chu-bo-cuc .trang-chu-dem-5-5 { display: block; }
+
+/* === Bổ sung từ tim-kiem.css của Hưng (gộp về đúng 2 file CSS/trang) === */
+/* Danh mục và khuyến mãi bên trái */
+.trang-chu-tim {
+  color: #27221f;
+}
+
+.trang-chu-cot label span {
+  font-size: 12.6px;
+  width: 16px;
+}
+
+.trang-chu-cot h3 {
+  font-size: 16.2px;
+}
+
+.trang-chu-ma {
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.trang-chu-ma::first-line {
+  font-size: 15.3px;
+  font-weight: 700;
+}
+
+/* Tiêu đề và bộ lọc quán */
+.trang-chu-ket-qua button {
+  font-size: 13.5px;
+}
+
+.trang-chu-dem {
+  color: #706863;
+  font-size: 14.4px;
+}
+
+/* Trừ chiều cao đầu trang và bộ lọc để chỉ cuộn danh sách món. */
+@media (min-width: 1080px) and (min-height: 620px) {
+  .trang-chu-tim .trang-chu-bo-cuc {
+    padding-bottom: 0;
+  }
+
+  .trang-chu-tim .trang-chu-luoi {
+    height: calc(100vh - 225px);
+    overflow-y: auto;
+    scrollbar-width: none;
+    align-content: start;
+  }
+}
+
+/* Giá, tên quán và nhãn trên ảnh món */
+.trang-chu-tim .trang-chu-gia {
+  font-size: 15.3px;
+}
+
+.trang-chu-tim .trang-chu-gia span,
+.trang-chu-diem {
+  color: #706863;
+}
+
+.trang-chu-ban-chay {
+  top: 10px;
+  font-size: 14.4px;
+  font-weight: 600;
+}
+
+.trang-chu-thich + label {
+  font-size: 26px;
+}
+
+/* === GIỎ HÀNG ĐA MÓN THUẦN CSS === */
+.trang-chu-trang { counter-reset: gio-dem 0 gio-tien 0; }
+.trang-chu-r-gio { position: fixed; top: 0; left: -9999px; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.trang-chu-dem-gio::after { content: counter(gio-dem); }
+.trang-chu-tong-tien::after { content: counter(gio-tien) ".000đ"; }
+.trang-chu-r-co:checked ~ .dau-trang .trang-chu-dem-gio { background-color: #991c12; color: #ffffff; font-weight: 700; }
+.trang-chu-them { cursor: pointer; display: none; }
+.trang-chu-dat { cursor: pointer; display: none; }
+.trang-chu-gio-co-mon { display: none; }
+.trang-chu-r-co:checked ~ .gio-lop-phu .trang-chu-gio-trong { display: none; }
+.trang-chu-r-co:checked ~ .gio-lop-phu .trang-chu-gio-co-mon { display: block; }
+.trang-chu-gio-ds { max-height: 310px; overflow-y: auto; margin-bottom: 12px; padding-right: 4px; }
+.trang-chu-gio-dong { display: none; margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid #f0ede8; }
+.trang-chu-gio-dong .trang-chu-q, .trang-chu-gio-dong .trang-chu-p { display: none; }
+.trang-chu-gio-dong .gio-so-sl { justify-content: center; align-items: center; }
+.trang-chu-gio-xoa { cursor: pointer; }
+.trang-chu-r-1-0:checked ~ .trang-chu-khung .trang-chu-them-1-0 { display: flex; }
+.trang-chu-r-1-0:checked ~ .trang-chu-khung .trang-chu-dat-1-0 { display: block; }
+.trang-chu-r-1-1:checked ~ .trang-chu-khung .trang-chu-them-1-1 { display: flex; }
+.trang-chu-r-1-1:checked ~ .trang-chu-khung .trang-chu-dat-1-1 { display: block; }
+.trang-chu-r-1-2:checked ~ .trang-chu-khung .trang-chu-them-1-2 { display: flex; }
+.trang-chu-r-1-2:checked ~ .trang-chu-khung .trang-chu-dat-1-2 { display: block; }
+.trang-chu-r-1-3:checked ~ .trang-chu-khung .trang-chu-them-1-3 { display: flex; }
+.trang-chu-r-1-3:checked ~ .trang-chu-khung .trang-chu-dat-1-3 { display: block; }
+.trang-chu-r-1-4:checked ~ .trang-chu-khung .trang-chu-them-1-4 { display: flex; }
+.trang-chu-r-1-4:checked ~ .trang-chu-khung .trang-chu-dat-1-4 { display: block; }
+.trang-chu-r-1-5:checked ~ .trang-chu-khung .trang-chu-them-1-5 { display: flex; }
+.trang-chu-r-1-5:checked ~ .trang-chu-khung .trang-chu-dat-1-5 { display: block; }
+.trang-chu-r-1-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-1, .trang-chu-r-1-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-1, .trang-chu-r-1-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-1, .trang-chu-r-1-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-1, .trang-chu-r-1-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-1 { display: grid; }
+.trang-chu-r-1-1:checked { counter-increment: gio-dem 1 gio-tien 79; }
+.trang-chu-r-1-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-1 .trang-chu-q1 { display: flex; }
+.trang-chu-r-1-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-1 .trang-chu-p1 { display: inline; }
+.trang-chu-r-1-2:checked { counter-increment: gio-dem 2 gio-tien 158; }
+.trang-chu-r-1-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-1 .trang-chu-q2 { display: flex; }
+.trang-chu-r-1-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-1 .trang-chu-p2 { display: inline; }
+.trang-chu-r-1-3:checked { counter-increment: gio-dem 3 gio-tien 237; }
+.trang-chu-r-1-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-1 .trang-chu-q3 { display: flex; }
+.trang-chu-r-1-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-1 .trang-chu-p3 { display: inline; }
+.trang-chu-r-1-4:checked { counter-increment: gio-dem 4 gio-tien 316; }
+.trang-chu-r-1-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-1 .trang-chu-q4 { display: flex; }
+.trang-chu-r-1-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-1 .trang-chu-p4 { display: inline; }
+.trang-chu-r-1-5:checked { counter-increment: gio-dem 5 gio-tien 395; }
+.trang-chu-r-1-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-1 .trang-chu-q5 { display: flex; }
+.trang-chu-r-1-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-1 .trang-chu-p5 { display: inline; }
+.trang-chu-r-2-0:checked ~ .trang-chu-khung .trang-chu-them-2-0 { display: flex; }
+.trang-chu-r-2-0:checked ~ .trang-chu-khung .trang-chu-dat-2-0 { display: block; }
+.trang-chu-r-2-1:checked ~ .trang-chu-khung .trang-chu-them-2-1 { display: flex; }
+.trang-chu-r-2-1:checked ~ .trang-chu-khung .trang-chu-dat-2-1 { display: block; }
+.trang-chu-r-2-2:checked ~ .trang-chu-khung .trang-chu-them-2-2 { display: flex; }
+.trang-chu-r-2-2:checked ~ .trang-chu-khung .trang-chu-dat-2-2 { display: block; }
+.trang-chu-r-2-3:checked ~ .trang-chu-khung .trang-chu-them-2-3 { display: flex; }
+.trang-chu-r-2-3:checked ~ .trang-chu-khung .trang-chu-dat-2-3 { display: block; }
+.trang-chu-r-2-4:checked ~ .trang-chu-khung .trang-chu-them-2-4 { display: flex; }
+.trang-chu-r-2-4:checked ~ .trang-chu-khung .trang-chu-dat-2-4 { display: block; }
+.trang-chu-r-2-5:checked ~ .trang-chu-khung .trang-chu-them-2-5 { display: flex; }
+.trang-chu-r-2-5:checked ~ .trang-chu-khung .trang-chu-dat-2-5 { display: block; }
+.trang-chu-r-2-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-2, .trang-chu-r-2-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-2, .trang-chu-r-2-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-2, .trang-chu-r-2-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-2, .trang-chu-r-2-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-2 { display: grid; }
+.trang-chu-r-2-1:checked { counter-increment: gio-dem 1 gio-tien 69; }
+.trang-chu-r-2-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-2 .trang-chu-q1 { display: flex; }
+.trang-chu-r-2-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-2 .trang-chu-p1 { display: inline; }
+.trang-chu-r-2-2:checked { counter-increment: gio-dem 2 gio-tien 138; }
+.trang-chu-r-2-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-2 .trang-chu-q2 { display: flex; }
+.trang-chu-r-2-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-2 .trang-chu-p2 { display: inline; }
+.trang-chu-r-2-3:checked { counter-increment: gio-dem 3 gio-tien 207; }
+.trang-chu-r-2-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-2 .trang-chu-q3 { display: flex; }
+.trang-chu-r-2-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-2 .trang-chu-p3 { display: inline; }
+.trang-chu-r-2-4:checked { counter-increment: gio-dem 4 gio-tien 276; }
+.trang-chu-r-2-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-2 .trang-chu-q4 { display: flex; }
+.trang-chu-r-2-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-2 .trang-chu-p4 { display: inline; }
+.trang-chu-r-2-5:checked { counter-increment: gio-dem 5 gio-tien 345; }
+.trang-chu-r-2-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-2 .trang-chu-q5 { display: flex; }
+.trang-chu-r-2-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-2 .trang-chu-p5 { display: inline; }
+.trang-chu-r-3-0:checked ~ .trang-chu-khung .trang-chu-them-3-0 { display: flex; }
+.trang-chu-r-3-0:checked ~ .trang-chu-khung .trang-chu-dat-3-0 { display: block; }
+.trang-chu-r-3-1:checked ~ .trang-chu-khung .trang-chu-them-3-1 { display: flex; }
+.trang-chu-r-3-1:checked ~ .trang-chu-khung .trang-chu-dat-3-1 { display: block; }
+.trang-chu-r-3-2:checked ~ .trang-chu-khung .trang-chu-them-3-2 { display: flex; }
+.trang-chu-r-3-2:checked ~ .trang-chu-khung .trang-chu-dat-3-2 { display: block; }
+.trang-chu-r-3-3:checked ~ .trang-chu-khung .trang-chu-them-3-3 { display: flex; }
+.trang-chu-r-3-3:checked ~ .trang-chu-khung .trang-chu-dat-3-3 { display: block; }
+.trang-chu-r-3-4:checked ~ .trang-chu-khung .trang-chu-them-3-4 { display: flex; }
+.trang-chu-r-3-4:checked ~ .trang-chu-khung .trang-chu-dat-3-4 { display: block; }
+.trang-chu-r-3-5:checked ~ .trang-chu-khung .trang-chu-them-3-5 { display: flex; }
+.trang-chu-r-3-5:checked ~ .trang-chu-khung .trang-chu-dat-3-5 { display: block; }
+.trang-chu-r-3-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-3, .trang-chu-r-3-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-3, .trang-chu-r-3-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-3, .trang-chu-r-3-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-3, .trang-chu-r-3-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-3 { display: grid; }
+.trang-chu-r-3-1:checked { counter-increment: gio-dem 1 gio-tien 45; }
+.trang-chu-r-3-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-3 .trang-chu-q1 { display: flex; }
+.trang-chu-r-3-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-3 .trang-chu-p1 { display: inline; }
+.trang-chu-r-3-2:checked { counter-increment: gio-dem 2 gio-tien 90; }
+.trang-chu-r-3-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-3 .trang-chu-q2 { display: flex; }
+.trang-chu-r-3-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-3 .trang-chu-p2 { display: inline; }
+.trang-chu-r-3-3:checked { counter-increment: gio-dem 3 gio-tien 135; }
+.trang-chu-r-3-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-3 .trang-chu-q3 { display: flex; }
+.trang-chu-r-3-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-3 .trang-chu-p3 { display: inline; }
+.trang-chu-r-3-4:checked { counter-increment: gio-dem 4 gio-tien 180; }
+.trang-chu-r-3-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-3 .trang-chu-q4 { display: flex; }
+.trang-chu-r-3-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-3 .trang-chu-p4 { display: inline; }
+.trang-chu-r-3-5:checked { counter-increment: gio-dem 5 gio-tien 225; }
+.trang-chu-r-3-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-3 .trang-chu-q5 { display: flex; }
+.trang-chu-r-3-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-3 .trang-chu-p5 { display: inline; }
+.trang-chu-r-4-0:checked ~ .trang-chu-khung .trang-chu-them-4-0 { display: flex; }
+.trang-chu-r-4-0:checked ~ .trang-chu-khung .trang-chu-dat-4-0 { display: block; }
+.trang-chu-r-4-1:checked ~ .trang-chu-khung .trang-chu-them-4-1 { display: flex; }
+.trang-chu-r-4-1:checked ~ .trang-chu-khung .trang-chu-dat-4-1 { display: block; }
+.trang-chu-r-4-2:checked ~ .trang-chu-khung .trang-chu-them-4-2 { display: flex; }
+.trang-chu-r-4-2:checked ~ .trang-chu-khung .trang-chu-dat-4-2 { display: block; }
+.trang-chu-r-4-3:checked ~ .trang-chu-khung .trang-chu-them-4-3 { display: flex; }
+.trang-chu-r-4-3:checked ~ .trang-chu-khung .trang-chu-dat-4-3 { display: block; }
+.trang-chu-r-4-4:checked ~ .trang-chu-khung .trang-chu-them-4-4 { display: flex; }
+.trang-chu-r-4-4:checked ~ .trang-chu-khung .trang-chu-dat-4-4 { display: block; }
+.trang-chu-r-4-5:checked ~ .trang-chu-khung .trang-chu-them-4-5 { display: flex; }
+.trang-chu-r-4-5:checked ~ .trang-chu-khung .trang-chu-dat-4-5 { display: block; }
+.trang-chu-r-4-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-4, .trang-chu-r-4-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-4, .trang-chu-r-4-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-4, .trang-chu-r-4-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-4, .trang-chu-r-4-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-4 { display: grid; }
+.trang-chu-r-4-1:checked { counter-increment: gio-dem 1 gio-tien 29; }
+.trang-chu-r-4-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-4 .trang-chu-q1 { display: flex; }
+.trang-chu-r-4-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-4 .trang-chu-p1 { display: inline; }
+.trang-chu-r-4-2:checked { counter-increment: gio-dem 2 gio-tien 58; }
+.trang-chu-r-4-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-4 .trang-chu-q2 { display: flex; }
+.trang-chu-r-4-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-4 .trang-chu-p2 { display: inline; }
+.trang-chu-r-4-3:checked { counter-increment: gio-dem 3 gio-tien 87; }
+.trang-chu-r-4-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-4 .trang-chu-q3 { display: flex; }
+.trang-chu-r-4-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-4 .trang-chu-p3 { display: inline; }
+.trang-chu-r-4-4:checked { counter-increment: gio-dem 4 gio-tien 116; }
+.trang-chu-r-4-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-4 .trang-chu-q4 { display: flex; }
+.trang-chu-r-4-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-4 .trang-chu-p4 { display: inline; }
+.trang-chu-r-4-5:checked { counter-increment: gio-dem 5 gio-tien 145; }
+.trang-chu-r-4-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-4 .trang-chu-q5 { display: flex; }
+.trang-chu-r-4-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-4 .trang-chu-p5 { display: inline; }
+.trang-chu-r-5-0:checked ~ .trang-chu-khung .trang-chu-them-5-0 { display: flex; }
+.trang-chu-r-5-0:checked ~ .trang-chu-khung .trang-chu-dat-5-0 { display: block; }
+.trang-chu-r-5-1:checked ~ .trang-chu-khung .trang-chu-them-5-1 { display: flex; }
+.trang-chu-r-5-1:checked ~ .trang-chu-khung .trang-chu-dat-5-1 { display: block; }
+.trang-chu-r-5-2:checked ~ .trang-chu-khung .trang-chu-them-5-2 { display: flex; }
+.trang-chu-r-5-2:checked ~ .trang-chu-khung .trang-chu-dat-5-2 { display: block; }
+.trang-chu-r-5-3:checked ~ .trang-chu-khung .trang-chu-them-5-3 { display: flex; }
+.trang-chu-r-5-3:checked ~ .trang-chu-khung .trang-chu-dat-5-3 { display: block; }
+.trang-chu-r-5-4:checked ~ .trang-chu-khung .trang-chu-them-5-4 { display: flex; }
+.trang-chu-r-5-4:checked ~ .trang-chu-khung .trang-chu-dat-5-4 { display: block; }
+.trang-chu-r-5-5:checked ~ .trang-chu-khung .trang-chu-them-5-5 { display: flex; }
+.trang-chu-r-5-5:checked ~ .trang-chu-khung .trang-chu-dat-5-5 { display: block; }
+.trang-chu-r-5-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-5, .trang-chu-r-5-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-5, .trang-chu-r-5-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-5, .trang-chu-r-5-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-5, .trang-chu-r-5-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-5 { display: grid; }
+.trang-chu-r-5-1:checked { counter-increment: gio-dem 1 gio-tien 59; }
+.trang-chu-r-5-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-5 .trang-chu-q1 { display: flex; }
+.trang-chu-r-5-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-5 .trang-chu-p1 { display: inline; }
+.trang-chu-r-5-2:checked { counter-increment: gio-dem 2 gio-tien 118; }
+.trang-chu-r-5-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-5 .trang-chu-q2 { display: flex; }
+.trang-chu-r-5-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-5 .trang-chu-p2 { display: inline; }
+.trang-chu-r-5-3:checked { counter-increment: gio-dem 3 gio-tien 177; }
+.trang-chu-r-5-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-5 .trang-chu-q3 { display: flex; }
+.trang-chu-r-5-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-5 .trang-chu-p3 { display: inline; }
+.trang-chu-r-5-4:checked { counter-increment: gio-dem 4 gio-tien 236; }
+.trang-chu-r-5-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-5 .trang-chu-q4 { display: flex; }
+.trang-chu-r-5-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-5 .trang-chu-p4 { display: inline; }
+.trang-chu-r-5-5:checked { counter-increment: gio-dem 5 gio-tien 295; }
+.trang-chu-r-5-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-5 .trang-chu-q5 { display: flex; }
+.trang-chu-r-5-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-5 .trang-chu-p5 { display: inline; }
+.trang-chu-r-6-0:checked ~ .trang-chu-khung .trang-chu-them-6-0 { display: flex; }
+.trang-chu-r-6-0:checked ~ .trang-chu-khung .trang-chu-dat-6-0 { display: block; }
+.trang-chu-r-6-1:checked ~ .trang-chu-khung .trang-chu-them-6-1 { display: flex; }
+.trang-chu-r-6-1:checked ~ .trang-chu-khung .trang-chu-dat-6-1 { display: block; }
+.trang-chu-r-6-2:checked ~ .trang-chu-khung .trang-chu-them-6-2 { display: flex; }
+.trang-chu-r-6-2:checked ~ .trang-chu-khung .trang-chu-dat-6-2 { display: block; }
+.trang-chu-r-6-3:checked ~ .trang-chu-khung .trang-chu-them-6-3 { display: flex; }
+.trang-chu-r-6-3:checked ~ .trang-chu-khung .trang-chu-dat-6-3 { display: block; }
+.trang-chu-r-6-4:checked ~ .trang-chu-khung .trang-chu-them-6-4 { display: flex; }
+.trang-chu-r-6-4:checked ~ .trang-chu-khung .trang-chu-dat-6-4 { display: block; }
+.trang-chu-r-6-5:checked ~ .trang-chu-khung .trang-chu-them-6-5 { display: flex; }
+.trang-chu-r-6-5:checked ~ .trang-chu-khung .trang-chu-dat-6-5 { display: block; }
+.trang-chu-r-6-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-6, .trang-chu-r-6-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-6, .trang-chu-r-6-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-6, .trang-chu-r-6-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-6, .trang-chu-r-6-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-6 { display: grid; }
+.trang-chu-r-6-1:checked { counter-increment: gio-dem 1 gio-tien 65; }
+.trang-chu-r-6-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-6 .trang-chu-q1 { display: flex; }
+.trang-chu-r-6-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-6 .trang-chu-p1 { display: inline; }
+.trang-chu-r-6-2:checked { counter-increment: gio-dem 2 gio-tien 130; }
+.trang-chu-r-6-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-6 .trang-chu-q2 { display: flex; }
+.trang-chu-r-6-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-6 .trang-chu-p2 { display: inline; }
+.trang-chu-r-6-3:checked { counter-increment: gio-dem 3 gio-tien 195; }
+.trang-chu-r-6-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-6 .trang-chu-q3 { display: flex; }
+.trang-chu-r-6-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-6 .trang-chu-p3 { display: inline; }
+.trang-chu-r-6-4:checked { counter-increment: gio-dem 4 gio-tien 260; }
+.trang-chu-r-6-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-6 .trang-chu-q4 { display: flex; }
+.trang-chu-r-6-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-6 .trang-chu-p4 { display: inline; }
+.trang-chu-r-6-5:checked { counter-increment: gio-dem 5 gio-tien 325; }
+.trang-chu-r-6-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-6 .trang-chu-q5 { display: flex; }
+.trang-chu-r-6-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-6 .trang-chu-p5 { display: inline; }
+.trang-chu-r-7-0:checked ~ .trang-chu-khung .trang-chu-them-7-0 { display: flex; }
+.trang-chu-r-7-0:checked ~ .trang-chu-khung .trang-chu-dat-7-0 { display: block; }
+.trang-chu-r-7-1:checked ~ .trang-chu-khung .trang-chu-them-7-1 { display: flex; }
+.trang-chu-r-7-1:checked ~ .trang-chu-khung .trang-chu-dat-7-1 { display: block; }
+.trang-chu-r-7-2:checked ~ .trang-chu-khung .trang-chu-them-7-2 { display: flex; }
+.trang-chu-r-7-2:checked ~ .trang-chu-khung .trang-chu-dat-7-2 { display: block; }
+.trang-chu-r-7-3:checked ~ .trang-chu-khung .trang-chu-them-7-3 { display: flex; }
+.trang-chu-r-7-3:checked ~ .trang-chu-khung .trang-chu-dat-7-3 { display: block; }
+.trang-chu-r-7-4:checked ~ .trang-chu-khung .trang-chu-them-7-4 { display: flex; }
+.trang-chu-r-7-4:checked ~ .trang-chu-khung .trang-chu-dat-7-4 { display: block; }
+.trang-chu-r-7-5:checked ~ .trang-chu-khung .trang-chu-them-7-5 { display: flex; }
+.trang-chu-r-7-5:checked ~ .trang-chu-khung .trang-chu-dat-7-5 { display: block; }
+.trang-chu-r-7-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-7, .trang-chu-r-7-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-7, .trang-chu-r-7-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-7, .trang-chu-r-7-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-7, .trang-chu-r-7-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-7 { display: grid; }
+.trang-chu-r-7-1:checked { counter-increment: gio-dem 1 gio-tien 75; }
+.trang-chu-r-7-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-7 .trang-chu-q1 { display: flex; }
+.trang-chu-r-7-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-7 .trang-chu-p1 { display: inline; }
+.trang-chu-r-7-2:checked { counter-increment: gio-dem 2 gio-tien 150; }
+.trang-chu-r-7-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-7 .trang-chu-q2 { display: flex; }
+.trang-chu-r-7-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-7 .trang-chu-p2 { display: inline; }
+.trang-chu-r-7-3:checked { counter-increment: gio-dem 3 gio-tien 225; }
+.trang-chu-r-7-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-7 .trang-chu-q3 { display: flex; }
+.trang-chu-r-7-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-7 .trang-chu-p3 { display: inline; }
+.trang-chu-r-7-4:checked { counter-increment: gio-dem 4 gio-tien 300; }
+.trang-chu-r-7-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-7 .trang-chu-q4 { display: flex; }
+.trang-chu-r-7-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-7 .trang-chu-p4 { display: inline; }
+.trang-chu-r-7-5:checked { counter-increment: gio-dem 5 gio-tien 375; }
+.trang-chu-r-7-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-7 .trang-chu-q5 { display: flex; }
+.trang-chu-r-7-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-7 .trang-chu-p5 { display: inline; }
+.trang-chu-r-8-0:checked ~ .trang-chu-khung .trang-chu-them-8-0 { display: flex; }
+.trang-chu-r-8-0:checked ~ .trang-chu-khung .trang-chu-dat-8-0 { display: block; }
+.trang-chu-r-8-1:checked ~ .trang-chu-khung .trang-chu-them-8-1 { display: flex; }
+.trang-chu-r-8-1:checked ~ .trang-chu-khung .trang-chu-dat-8-1 { display: block; }
+.trang-chu-r-8-2:checked ~ .trang-chu-khung .trang-chu-them-8-2 { display: flex; }
+.trang-chu-r-8-2:checked ~ .trang-chu-khung .trang-chu-dat-8-2 { display: block; }
+.trang-chu-r-8-3:checked ~ .trang-chu-khung .trang-chu-them-8-3 { display: flex; }
+.trang-chu-r-8-3:checked ~ .trang-chu-khung .trang-chu-dat-8-3 { display: block; }
+.trang-chu-r-8-4:checked ~ .trang-chu-khung .trang-chu-them-8-4 { display: flex; }
+.trang-chu-r-8-4:checked ~ .trang-chu-khung .trang-chu-dat-8-4 { display: block; }
+.trang-chu-r-8-5:checked ~ .trang-chu-khung .trang-chu-them-8-5 { display: flex; }
+.trang-chu-r-8-5:checked ~ .trang-chu-khung .trang-chu-dat-8-5 { display: block; }
+.trang-chu-r-8-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-8, .trang-chu-r-8-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-8, .trang-chu-r-8-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-8, .trang-chu-r-8-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-8, .trang-chu-r-8-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-8 { display: grid; }
+.trang-chu-r-8-1:checked { counter-increment: gio-dem 1 gio-tien 35; }
+.trang-chu-r-8-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-8 .trang-chu-q1 { display: flex; }
+.trang-chu-r-8-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-8 .trang-chu-p1 { display: inline; }
+.trang-chu-r-8-2:checked { counter-increment: gio-dem 2 gio-tien 70; }
+.trang-chu-r-8-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-8 .trang-chu-q2 { display: flex; }
+.trang-chu-r-8-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-8 .trang-chu-p2 { display: inline; }
+.trang-chu-r-8-3:checked { counter-increment: gio-dem 3 gio-tien 105; }
+.trang-chu-r-8-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-8 .trang-chu-q3 { display: flex; }
+.trang-chu-r-8-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-8 .trang-chu-p3 { display: inline; }
+.trang-chu-r-8-4:checked { counter-increment: gio-dem 4 gio-tien 140; }
+.trang-chu-r-8-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-8 .trang-chu-q4 { display: flex; }
+.trang-chu-r-8-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-8 .trang-chu-p4 { display: inline; }
+.trang-chu-r-8-5:checked { counter-increment: gio-dem 5 gio-tien 175; }
+.trang-chu-r-8-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-8 .trang-chu-q5 { display: flex; }
+.trang-chu-r-8-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-8 .trang-chu-p5 { display: inline; }
+.trang-chu-r-9-0:checked ~ .trang-chu-khung .trang-chu-them-9-0 { display: flex; }
+.trang-chu-r-9-0:checked ~ .trang-chu-khung .trang-chu-dat-9-0 { display: block; }
+.trang-chu-r-9-1:checked ~ .trang-chu-khung .trang-chu-them-9-1 { display: flex; }
+.trang-chu-r-9-1:checked ~ .trang-chu-khung .trang-chu-dat-9-1 { display: block; }
+.trang-chu-r-9-2:checked ~ .trang-chu-khung .trang-chu-them-9-2 { display: flex; }
+.trang-chu-r-9-2:checked ~ .trang-chu-khung .trang-chu-dat-9-2 { display: block; }
+.trang-chu-r-9-3:checked ~ .trang-chu-khung .trang-chu-them-9-3 { display: flex; }
+.trang-chu-r-9-3:checked ~ .trang-chu-khung .trang-chu-dat-9-3 { display: block; }
+.trang-chu-r-9-4:checked ~ .trang-chu-khung .trang-chu-them-9-4 { display: flex; }
+.trang-chu-r-9-4:checked ~ .trang-chu-khung .trang-chu-dat-9-4 { display: block; }
+.trang-chu-r-9-5:checked ~ .trang-chu-khung .trang-chu-them-9-5 { display: flex; }
+.trang-chu-r-9-5:checked ~ .trang-chu-khung .trang-chu-dat-9-5 { display: block; }
+.trang-chu-r-9-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-9, .trang-chu-r-9-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-9, .trang-chu-r-9-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-9, .trang-chu-r-9-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-9, .trang-chu-r-9-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-9 { display: grid; }
+.trang-chu-r-9-1:checked { counter-increment: gio-dem 1 gio-tien 39; }
+.trang-chu-r-9-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-9 .trang-chu-q1 { display: flex; }
+.trang-chu-r-9-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-9 .trang-chu-p1 { display: inline; }
+.trang-chu-r-9-2:checked { counter-increment: gio-dem 2 gio-tien 78; }
+.trang-chu-r-9-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-9 .trang-chu-q2 { display: flex; }
+.trang-chu-r-9-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-9 .trang-chu-p2 { display: inline; }
+.trang-chu-r-9-3:checked { counter-increment: gio-dem 3 gio-tien 117; }
+.trang-chu-r-9-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-9 .trang-chu-q3 { display: flex; }
+.trang-chu-r-9-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-9 .trang-chu-p3 { display: inline; }
+.trang-chu-r-9-4:checked { counter-increment: gio-dem 4 gio-tien 156; }
+.trang-chu-r-9-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-9 .trang-chu-q4 { display: flex; }
+.trang-chu-r-9-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-9 .trang-chu-p4 { display: inline; }
+.trang-chu-r-9-5:checked { counter-increment: gio-dem 5 gio-tien 195; }
+.trang-chu-r-9-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-9 .trang-chu-q5 { display: flex; }
+.trang-chu-r-9-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-9 .trang-chu-p5 { display: inline; }
+.trang-chu-r-10-0:checked ~ .trang-chu-khung .trang-chu-them-10-0 { display: flex; }
+.trang-chu-r-10-0:checked ~ .trang-chu-khung .trang-chu-dat-10-0 { display: block; }
+.trang-chu-r-10-1:checked ~ .trang-chu-khung .trang-chu-them-10-1 { display: flex; }
+.trang-chu-r-10-1:checked ~ .trang-chu-khung .trang-chu-dat-10-1 { display: block; }
+.trang-chu-r-10-2:checked ~ .trang-chu-khung .trang-chu-them-10-2 { display: flex; }
+.trang-chu-r-10-2:checked ~ .trang-chu-khung .trang-chu-dat-10-2 { display: block; }
+.trang-chu-r-10-3:checked ~ .trang-chu-khung .trang-chu-them-10-3 { display: flex; }
+.trang-chu-r-10-3:checked ~ .trang-chu-khung .trang-chu-dat-10-3 { display: block; }
+.trang-chu-r-10-4:checked ~ .trang-chu-khung .trang-chu-them-10-4 { display: flex; }
+.trang-chu-r-10-4:checked ~ .trang-chu-khung .trang-chu-dat-10-4 { display: block; }
+.trang-chu-r-10-5:checked ~ .trang-chu-khung .trang-chu-them-10-5 { display: flex; }
+.trang-chu-r-10-5:checked ~ .trang-chu-khung .trang-chu-dat-10-5 { display: block; }
+.trang-chu-r-10-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-10, .trang-chu-r-10-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-10, .trang-chu-r-10-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-10, .trang-chu-r-10-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-10, .trang-chu-r-10-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-10 { display: grid; }
+.trang-chu-r-10-1:checked { counter-increment: gio-dem 1 gio-tien 15; }
+.trang-chu-r-10-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-10 .trang-chu-q1 { display: flex; }
+.trang-chu-r-10-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-10 .trang-chu-p1 { display: inline; }
+.trang-chu-r-10-2:checked { counter-increment: gio-dem 2 gio-tien 30; }
+.trang-chu-r-10-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-10 .trang-chu-q2 { display: flex; }
+.trang-chu-r-10-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-10 .trang-chu-p2 { display: inline; }
+.trang-chu-r-10-3:checked { counter-increment: gio-dem 3 gio-tien 45; }
+.trang-chu-r-10-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-10 .trang-chu-q3 { display: flex; }
+.trang-chu-r-10-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-10 .trang-chu-p3 { display: inline; }
+.trang-chu-r-10-4:checked { counter-increment: gio-dem 4 gio-tien 60; }
+.trang-chu-r-10-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-10 .trang-chu-q4 { display: flex; }
+.trang-chu-r-10-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-10 .trang-chu-p4 { display: inline; }
+.trang-chu-r-10-5:checked { counter-increment: gio-dem 5 gio-tien 75; }
+.trang-chu-r-10-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-10 .trang-chu-q5 { display: flex; }
+.trang-chu-r-10-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-10 .trang-chu-p5 { display: inline; }
+.trang-chu-r-11-0:checked ~ .trang-chu-khung .trang-chu-them-11-0 { display: flex; }
+.trang-chu-r-11-0:checked ~ .trang-chu-khung .trang-chu-dat-11-0 { display: block; }
+.trang-chu-r-11-1:checked ~ .trang-chu-khung .trang-chu-them-11-1 { display: flex; }
+.trang-chu-r-11-1:checked ~ .trang-chu-khung .trang-chu-dat-11-1 { display: block; }
+.trang-chu-r-11-2:checked ~ .trang-chu-khung .trang-chu-them-11-2 { display: flex; }
+.trang-chu-r-11-2:checked ~ .trang-chu-khung .trang-chu-dat-11-2 { display: block; }
+.trang-chu-r-11-3:checked ~ .trang-chu-khung .trang-chu-them-11-3 { display: flex; }
+.trang-chu-r-11-3:checked ~ .trang-chu-khung .trang-chu-dat-11-3 { display: block; }
+.trang-chu-r-11-4:checked ~ .trang-chu-khung .trang-chu-them-11-4 { display: flex; }
+.trang-chu-r-11-4:checked ~ .trang-chu-khung .trang-chu-dat-11-4 { display: block; }
+.trang-chu-r-11-5:checked ~ .trang-chu-khung .trang-chu-them-11-5 { display: flex; }
+.trang-chu-r-11-5:checked ~ .trang-chu-khung .trang-chu-dat-11-5 { display: block; }
+.trang-chu-r-11-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-11, .trang-chu-r-11-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-11, .trang-chu-r-11-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-11, .trang-chu-r-11-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-11, .trang-chu-r-11-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-11 { display: grid; }
+.trang-chu-r-11-1:checked { counter-increment: gio-dem 1 gio-tien 25; }
+.trang-chu-r-11-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-11 .trang-chu-q1 { display: flex; }
+.trang-chu-r-11-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-11 .trang-chu-p1 { display: inline; }
+.trang-chu-r-11-2:checked { counter-increment: gio-dem 2 gio-tien 50; }
+.trang-chu-r-11-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-11 .trang-chu-q2 { display: flex; }
+.trang-chu-r-11-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-11 .trang-chu-p2 { display: inline; }
+.trang-chu-r-11-3:checked { counter-increment: gio-dem 3 gio-tien 75; }
+.trang-chu-r-11-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-11 .trang-chu-q3 { display: flex; }
+.trang-chu-r-11-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-11 .trang-chu-p3 { display: inline; }
+.trang-chu-r-11-4:checked { counter-increment: gio-dem 4 gio-tien 100; }
+.trang-chu-r-11-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-11 .trang-chu-q4 { display: flex; }
+.trang-chu-r-11-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-11 .trang-chu-p4 { display: inline; }
+.trang-chu-r-11-5:checked { counter-increment: gio-dem 5 gio-tien 125; }
+.trang-chu-r-11-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-11 .trang-chu-q5 { display: flex; }
+.trang-chu-r-11-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-11 .trang-chu-p5 { display: inline; }
+.trang-chu-r-12-0:checked ~ .trang-chu-khung .trang-chu-them-12-0 { display: flex; }
+.trang-chu-r-12-0:checked ~ .trang-chu-khung .trang-chu-dat-12-0 { display: block; }
+.trang-chu-r-12-1:checked ~ .trang-chu-khung .trang-chu-them-12-1 { display: flex; }
+.trang-chu-r-12-1:checked ~ .trang-chu-khung .trang-chu-dat-12-1 { display: block; }
+.trang-chu-r-12-2:checked ~ .trang-chu-khung .trang-chu-them-12-2 { display: flex; }
+.trang-chu-r-12-2:checked ~ .trang-chu-khung .trang-chu-dat-12-2 { display: block; }
+.trang-chu-r-12-3:checked ~ .trang-chu-khung .trang-chu-them-12-3 { display: flex; }
+.trang-chu-r-12-3:checked ~ .trang-chu-khung .trang-chu-dat-12-3 { display: block; }
+.trang-chu-r-12-4:checked ~ .trang-chu-khung .trang-chu-them-12-4 { display: flex; }
+.trang-chu-r-12-4:checked ~ .trang-chu-khung .trang-chu-dat-12-4 { display: block; }
+.trang-chu-r-12-5:checked ~ .trang-chu-khung .trang-chu-them-12-5 { display: flex; }
+.trang-chu-r-12-5:checked ~ .trang-chu-khung .trang-chu-dat-12-5 { display: block; }
+.trang-chu-r-12-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-12, .trang-chu-r-12-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-12, .trang-chu-r-12-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-12, .trang-chu-r-12-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-12, .trang-chu-r-12-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-12 { display: grid; }
+.trang-chu-r-12-1:checked { counter-increment: gio-dem 1 gio-tien 22; }
+.trang-chu-r-12-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-12 .trang-chu-q1 { display: flex; }
+.trang-chu-r-12-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-12 .trang-chu-p1 { display: inline; }
+.trang-chu-r-12-2:checked { counter-increment: gio-dem 2 gio-tien 44; }
+.trang-chu-r-12-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-12 .trang-chu-q2 { display: flex; }
+.trang-chu-r-12-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-12 .trang-chu-p2 { display: inline; }
+.trang-chu-r-12-3:checked { counter-increment: gio-dem 3 gio-tien 66; }
+.trang-chu-r-12-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-12 .trang-chu-q3 { display: flex; }
+.trang-chu-r-12-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-12 .trang-chu-p3 { display: inline; }
+.trang-chu-r-12-4:checked { counter-increment: gio-dem 4 gio-tien 88; }
+.trang-chu-r-12-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-12 .trang-chu-q4 { display: flex; }
+.trang-chu-r-12-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-12 .trang-chu-p4 { display: inline; }
+.trang-chu-r-12-5:checked { counter-increment: gio-dem 5 gio-tien 110; }
+.trang-chu-r-12-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-12 .trang-chu-q5 { display: flex; }
+.trang-chu-r-12-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-12 .trang-chu-p5 { display: inline; }
+.trang-chu-r-13-0:checked ~ .trang-chu-khung .trang-chu-them-13-0 { display: flex; }
+.trang-chu-r-13-0:checked ~ .trang-chu-khung .trang-chu-dat-13-0 { display: block; }
+.trang-chu-r-13-1:checked ~ .trang-chu-khung .trang-chu-them-13-1 { display: flex; }
+.trang-chu-r-13-1:checked ~ .trang-chu-khung .trang-chu-dat-13-1 { display: block; }
+.trang-chu-r-13-2:checked ~ .trang-chu-khung .trang-chu-them-13-2 { display: flex; }
+.trang-chu-r-13-2:checked ~ .trang-chu-khung .trang-chu-dat-13-2 { display: block; }
+.trang-chu-r-13-3:checked ~ .trang-chu-khung .trang-chu-them-13-3 { display: flex; }
+.trang-chu-r-13-3:checked ~ .trang-chu-khung .trang-chu-dat-13-3 { display: block; }
+.trang-chu-r-13-4:checked ~ .trang-chu-khung .trang-chu-them-13-4 { display: flex; }
+.trang-chu-r-13-4:checked ~ .trang-chu-khung .trang-chu-dat-13-4 { display: block; }
+.trang-chu-r-13-5:checked ~ .trang-chu-khung .trang-chu-them-13-5 { display: flex; }
+.trang-chu-r-13-5:checked ~ .trang-chu-khung .trang-chu-dat-13-5 { display: block; }
+.trang-chu-r-13-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-13, .trang-chu-r-13-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-13, .trang-chu-r-13-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-13, .trang-chu-r-13-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-13, .trang-chu-r-13-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-13 { display: grid; }
+.trang-chu-r-13-1:checked { counter-increment: gio-dem 1 gio-tien 59; }
+.trang-chu-r-13-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-13 .trang-chu-q1 { display: flex; }
+.trang-chu-r-13-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-13 .trang-chu-p1 { display: inline; }
+.trang-chu-r-13-2:checked { counter-increment: gio-dem 2 gio-tien 118; }
+.trang-chu-r-13-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-13 .trang-chu-q2 { display: flex; }
+.trang-chu-r-13-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-13 .trang-chu-p2 { display: inline; }
+.trang-chu-r-13-3:checked { counter-increment: gio-dem 3 gio-tien 177; }
+.trang-chu-r-13-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-13 .trang-chu-q3 { display: flex; }
+.trang-chu-r-13-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-13 .trang-chu-p3 { display: inline; }
+.trang-chu-r-13-4:checked { counter-increment: gio-dem 4 gio-tien 236; }
+.trang-chu-r-13-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-13 .trang-chu-q4 { display: flex; }
+.trang-chu-r-13-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-13 .trang-chu-p4 { display: inline; }
+.trang-chu-r-13-5:checked { counter-increment: gio-dem 5 gio-tien 295; }
+.trang-chu-r-13-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-13 .trang-chu-q5 { display: flex; }
+.trang-chu-r-13-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-13 .trang-chu-p5 { display: inline; }
+.trang-chu-r-14-0:checked ~ .trang-chu-khung .trang-chu-them-14-0 { display: flex; }
+.trang-chu-r-14-0:checked ~ .trang-chu-khung .trang-chu-dat-14-0 { display: block; }
+.trang-chu-r-14-1:checked ~ .trang-chu-khung .trang-chu-them-14-1 { display: flex; }
+.trang-chu-r-14-1:checked ~ .trang-chu-khung .trang-chu-dat-14-1 { display: block; }
+.trang-chu-r-14-2:checked ~ .trang-chu-khung .trang-chu-them-14-2 { display: flex; }
+.trang-chu-r-14-2:checked ~ .trang-chu-khung .trang-chu-dat-14-2 { display: block; }
+.trang-chu-r-14-3:checked ~ .trang-chu-khung .trang-chu-them-14-3 { display: flex; }
+.trang-chu-r-14-3:checked ~ .trang-chu-khung .trang-chu-dat-14-3 { display: block; }
+.trang-chu-r-14-4:checked ~ .trang-chu-khung .trang-chu-them-14-4 { display: flex; }
+.trang-chu-r-14-4:checked ~ .trang-chu-khung .trang-chu-dat-14-4 { display: block; }
+.trang-chu-r-14-5:checked ~ .trang-chu-khung .trang-chu-them-14-5 { display: flex; }
+.trang-chu-r-14-5:checked ~ .trang-chu-khung .trang-chu-dat-14-5 { display: block; }
+.trang-chu-r-14-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-14, .trang-chu-r-14-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-14, .trang-chu-r-14-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-14, .trang-chu-r-14-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-14, .trang-chu-r-14-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-14 { display: grid; }
+.trang-chu-r-14-1:checked { counter-increment: gio-dem 1 gio-tien 79; }
+.trang-chu-r-14-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-14 .trang-chu-q1 { display: flex; }
+.trang-chu-r-14-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-14 .trang-chu-p1 { display: inline; }
+.trang-chu-r-14-2:checked { counter-increment: gio-dem 2 gio-tien 158; }
+.trang-chu-r-14-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-14 .trang-chu-q2 { display: flex; }
+.trang-chu-r-14-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-14 .trang-chu-p2 { display: inline; }
+.trang-chu-r-14-3:checked { counter-increment: gio-dem 3 gio-tien 237; }
+.trang-chu-r-14-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-14 .trang-chu-q3 { display: flex; }
+.trang-chu-r-14-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-14 .trang-chu-p3 { display: inline; }
+.trang-chu-r-14-4:checked { counter-increment: gio-dem 4 gio-tien 316; }
+.trang-chu-r-14-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-14 .trang-chu-q4 { display: flex; }
+.trang-chu-r-14-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-14 .trang-chu-p4 { display: inline; }
+.trang-chu-r-14-5:checked { counter-increment: gio-dem 5 gio-tien 395; }
+.trang-chu-r-14-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-14 .trang-chu-q5 { display: flex; }
+.trang-chu-r-14-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-14 .trang-chu-p5 { display: inline; }
+.trang-chu-r-15-0:checked ~ .trang-chu-khung .trang-chu-them-15-0 { display: flex; }
+.trang-chu-r-15-0:checked ~ .trang-chu-khung .trang-chu-dat-15-0 { display: block; }
+.trang-chu-r-15-1:checked ~ .trang-chu-khung .trang-chu-them-15-1 { display: flex; }
+.trang-chu-r-15-1:checked ~ .trang-chu-khung .trang-chu-dat-15-1 { display: block; }
+.trang-chu-r-15-2:checked ~ .trang-chu-khung .trang-chu-them-15-2 { display: flex; }
+.trang-chu-r-15-2:checked ~ .trang-chu-khung .trang-chu-dat-15-2 { display: block; }
+.trang-chu-r-15-3:checked ~ .trang-chu-khung .trang-chu-them-15-3 { display: flex; }
+.trang-chu-r-15-3:checked ~ .trang-chu-khung .trang-chu-dat-15-3 { display: block; }
+.trang-chu-r-15-4:checked ~ .trang-chu-khung .trang-chu-them-15-4 { display: flex; }
+.trang-chu-r-15-4:checked ~ .trang-chu-khung .trang-chu-dat-15-4 { display: block; }
+.trang-chu-r-15-5:checked ~ .trang-chu-khung .trang-chu-them-15-5 { display: flex; }
+.trang-chu-r-15-5:checked ~ .trang-chu-khung .trang-chu-dat-15-5 { display: block; }
+.trang-chu-r-15-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-15, .trang-chu-r-15-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-15, .trang-chu-r-15-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-15, .trang-chu-r-15-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-15, .trang-chu-r-15-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-15 { display: grid; }
+.trang-chu-r-15-1:checked { counter-increment: gio-dem 1 gio-tien 119; }
+.trang-chu-r-15-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-15 .trang-chu-q1 { display: flex; }
+.trang-chu-r-15-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-15 .trang-chu-p1 { display: inline; }
+.trang-chu-r-15-2:checked { counter-increment: gio-dem 2 gio-tien 238; }
+.trang-chu-r-15-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-15 .trang-chu-q2 { display: flex; }
+.trang-chu-r-15-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-15 .trang-chu-p2 { display: inline; }
+.trang-chu-r-15-3:checked { counter-increment: gio-dem 3 gio-tien 357; }
+.trang-chu-r-15-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-15 .trang-chu-q3 { display: flex; }
+.trang-chu-r-15-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-15 .trang-chu-p3 { display: inline; }
+.trang-chu-r-15-4:checked { counter-increment: gio-dem 4 gio-tien 476; }
+.trang-chu-r-15-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-15 .trang-chu-q4 { display: flex; }
+.trang-chu-r-15-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-15 .trang-chu-p4 { display: inline; }
+.trang-chu-r-15-5:checked { counter-increment: gio-dem 5 gio-tien 595; }
+.trang-chu-r-15-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-15 .trang-chu-q5 { display: flex; }
+.trang-chu-r-15-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-15 .trang-chu-p5 { display: inline; }
+.trang-chu-r-16-0:checked ~ .trang-chu-khung .trang-chu-them-16-0 { display: flex; }
+.trang-chu-r-16-0:checked ~ .trang-chu-khung .trang-chu-dat-16-0 { display: block; }
+.trang-chu-r-16-1:checked ~ .trang-chu-khung .trang-chu-them-16-1 { display: flex; }
+.trang-chu-r-16-1:checked ~ .trang-chu-khung .trang-chu-dat-16-1 { display: block; }
+.trang-chu-r-16-2:checked ~ .trang-chu-khung .trang-chu-them-16-2 { display: flex; }
+.trang-chu-r-16-2:checked ~ .trang-chu-khung .trang-chu-dat-16-2 { display: block; }
+.trang-chu-r-16-3:checked ~ .trang-chu-khung .trang-chu-them-16-3 { display: flex; }
+.trang-chu-r-16-3:checked ~ .trang-chu-khung .trang-chu-dat-16-3 { display: block; }
+.trang-chu-r-16-4:checked ~ .trang-chu-khung .trang-chu-them-16-4 { display: flex; }
+.trang-chu-r-16-4:checked ~ .trang-chu-khung .trang-chu-dat-16-4 { display: block; }
+.trang-chu-r-16-5:checked ~ .trang-chu-khung .trang-chu-them-16-5 { display: flex; }
+.trang-chu-r-16-5:checked ~ .trang-chu-khung .trang-chu-dat-16-5 { display: block; }
+.trang-chu-r-16-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-16, .trang-chu-r-16-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-16, .trang-chu-r-16-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-16, .trang-chu-r-16-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-16, .trang-chu-r-16-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-16 { display: grid; }
+.trang-chu-r-16-1:checked { counter-increment: gio-dem 1 gio-tien 39; }
+.trang-chu-r-16-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-16 .trang-chu-q1 { display: flex; }
+.trang-chu-r-16-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-16 .trang-chu-p1 { display: inline; }
+.trang-chu-r-16-2:checked { counter-increment: gio-dem 2 gio-tien 78; }
+.trang-chu-r-16-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-16 .trang-chu-q2 { display: flex; }
+.trang-chu-r-16-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-16 .trang-chu-p2 { display: inline; }
+.trang-chu-r-16-3:checked { counter-increment: gio-dem 3 gio-tien 117; }
+.trang-chu-r-16-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-16 .trang-chu-q3 { display: flex; }
+.trang-chu-r-16-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-16 .trang-chu-p3 { display: inline; }
+.trang-chu-r-16-4:checked { counter-increment: gio-dem 4 gio-tien 156; }
+.trang-chu-r-16-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-16 .trang-chu-q4 { display: flex; }
+.trang-chu-r-16-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-16 .trang-chu-p4 { display: inline; }
+.trang-chu-r-16-5:checked { counter-increment: gio-dem 5 gio-tien 195; }
+.trang-chu-r-16-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-16 .trang-chu-q5 { display: flex; }
+.trang-chu-r-16-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-16 .trang-chu-p5 { display: inline; }
+.trang-chu-r-17-0:checked ~ .trang-chu-khung .trang-chu-them-17-0 { display: flex; }
+.trang-chu-r-17-0:checked ~ .trang-chu-khung .trang-chu-dat-17-0 { display: block; }
+.trang-chu-r-17-1:checked ~ .trang-chu-khung .trang-chu-them-17-1 { display: flex; }
+.trang-chu-r-17-1:checked ~ .trang-chu-khung .trang-chu-dat-17-1 { display: block; }
+.trang-chu-r-17-2:checked ~ .trang-chu-khung .trang-chu-them-17-2 { display: flex; }
+.trang-chu-r-17-2:checked ~ .trang-chu-khung .trang-chu-dat-17-2 { display: block; }
+.trang-chu-r-17-3:checked ~ .trang-chu-khung .trang-chu-them-17-3 { display: flex; }
+.trang-chu-r-17-3:checked ~ .trang-chu-khung .trang-chu-dat-17-3 { display: block; }
+.trang-chu-r-17-4:checked ~ .trang-chu-khung .trang-chu-them-17-4 { display: flex; }
+.trang-chu-r-17-4:checked ~ .trang-chu-khung .trang-chu-dat-17-4 { display: block; }
+.trang-chu-r-17-5:checked ~ .trang-chu-khung .trang-chu-them-17-5 { display: flex; }
+.trang-chu-r-17-5:checked ~ .trang-chu-khung .trang-chu-dat-17-5 { display: block; }
+.trang-chu-r-17-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-17, .trang-chu-r-17-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-17, .trang-chu-r-17-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-17, .trang-chu-r-17-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-17, .trang-chu-r-17-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-17 { display: grid; }
+.trang-chu-r-17-1:checked { counter-increment: gio-dem 1 gio-tien 55; }
+.trang-chu-r-17-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-17 .trang-chu-q1 { display: flex; }
+.trang-chu-r-17-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-17 .trang-chu-p1 { display: inline; }
+.trang-chu-r-17-2:checked { counter-increment: gio-dem 2 gio-tien 110; }
+.trang-chu-r-17-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-17 .trang-chu-q2 { display: flex; }
+.trang-chu-r-17-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-17 .trang-chu-p2 { display: inline; }
+.trang-chu-r-17-3:checked { counter-increment: gio-dem 3 gio-tien 165; }
+.trang-chu-r-17-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-17 .trang-chu-q3 { display: flex; }
+.trang-chu-r-17-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-17 .trang-chu-p3 { display: inline; }
+.trang-chu-r-17-4:checked { counter-increment: gio-dem 4 gio-tien 220; }
+.trang-chu-r-17-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-17 .trang-chu-q4 { display: flex; }
+.trang-chu-r-17-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-17 .trang-chu-p4 { display: inline; }
+.trang-chu-r-17-5:checked { counter-increment: gio-dem 5 gio-tien 275; }
+.trang-chu-r-17-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-17 .trang-chu-q5 { display: flex; }
+.trang-chu-r-17-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-17 .trang-chu-p5 { display: inline; }
+.trang-chu-r-18-0:checked ~ .trang-chu-khung .trang-chu-them-18-0 { display: flex; }
+.trang-chu-r-18-0:checked ~ .trang-chu-khung .trang-chu-dat-18-0 { display: block; }
+.trang-chu-r-18-1:checked ~ .trang-chu-khung .trang-chu-them-18-1 { display: flex; }
+.trang-chu-r-18-1:checked ~ .trang-chu-khung .trang-chu-dat-18-1 { display: block; }
+.trang-chu-r-18-2:checked ~ .trang-chu-khung .trang-chu-them-18-2 { display: flex; }
+.trang-chu-r-18-2:checked ~ .trang-chu-khung .trang-chu-dat-18-2 { display: block; }
+.trang-chu-r-18-3:checked ~ .trang-chu-khung .trang-chu-them-18-3 { display: flex; }
+.trang-chu-r-18-3:checked ~ .trang-chu-khung .trang-chu-dat-18-3 { display: block; }
+.trang-chu-r-18-4:checked ~ .trang-chu-khung .trang-chu-them-18-4 { display: flex; }
+.trang-chu-r-18-4:checked ~ .trang-chu-khung .trang-chu-dat-18-4 { display: block; }
+.trang-chu-r-18-5:checked ~ .trang-chu-khung .trang-chu-them-18-5 { display: flex; }
+.trang-chu-r-18-5:checked ~ .trang-chu-khung .trang-chu-dat-18-5 { display: block; }
+.trang-chu-r-18-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-18, .trang-chu-r-18-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-18, .trang-chu-r-18-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-18, .trang-chu-r-18-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-18, .trang-chu-r-18-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-18 { display: grid; }
+.trang-chu-r-18-1:checked { counter-increment: gio-dem 1 gio-tien 69; }
+.trang-chu-r-18-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-18 .trang-chu-q1 { display: flex; }
+.trang-chu-r-18-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-18 .trang-chu-p1 { display: inline; }
+.trang-chu-r-18-2:checked { counter-increment: gio-dem 2 gio-tien 138; }
+.trang-chu-r-18-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-18 .trang-chu-q2 { display: flex; }
+.trang-chu-r-18-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-18 .trang-chu-p2 { display: inline; }
+.trang-chu-r-18-3:checked { counter-increment: gio-dem 3 gio-tien 207; }
+.trang-chu-r-18-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-18 .trang-chu-q3 { display: flex; }
+.trang-chu-r-18-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-18 .trang-chu-p3 { display: inline; }
+.trang-chu-r-18-4:checked { counter-increment: gio-dem 4 gio-tien 276; }
+.trang-chu-r-18-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-18 .trang-chu-q4 { display: flex; }
+.trang-chu-r-18-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-18 .trang-chu-p4 { display: inline; }
+.trang-chu-r-18-5:checked { counter-increment: gio-dem 5 gio-tien 345; }
+.trang-chu-r-18-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-18 .trang-chu-q5 { display: flex; }
+.trang-chu-r-18-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-18 .trang-chu-p5 { display: inline; }
+.trang-chu-r-19-0:checked ~ .trang-chu-khung .trang-chu-them-19-0 { display: flex; }
+.trang-chu-r-19-0:checked ~ .trang-chu-khung .trang-chu-dat-19-0 { display: block; }
+.trang-chu-r-19-1:checked ~ .trang-chu-khung .trang-chu-them-19-1 { display: flex; }
+.trang-chu-r-19-1:checked ~ .trang-chu-khung .trang-chu-dat-19-1 { display: block; }
+.trang-chu-r-19-2:checked ~ .trang-chu-khung .trang-chu-them-19-2 { display: flex; }
+.trang-chu-r-19-2:checked ~ .trang-chu-khung .trang-chu-dat-19-2 { display: block; }
+.trang-chu-r-19-3:checked ~ .trang-chu-khung .trang-chu-them-19-3 { display: flex; }
+.trang-chu-r-19-3:checked ~ .trang-chu-khung .trang-chu-dat-19-3 { display: block; }
+.trang-chu-r-19-4:checked ~ .trang-chu-khung .trang-chu-them-19-4 { display: flex; }
+.trang-chu-r-19-4:checked ~ .trang-chu-khung .trang-chu-dat-19-4 { display: block; }
+.trang-chu-r-19-5:checked ~ .trang-chu-khung .trang-chu-them-19-5 { display: flex; }
+.trang-chu-r-19-5:checked ~ .trang-chu-khung .trang-chu-dat-19-5 { display: block; }
+.trang-chu-r-19-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-19, .trang-chu-r-19-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-19, .trang-chu-r-19-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-19, .trang-chu-r-19-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-19, .trang-chu-r-19-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-19 { display: grid; }
+.trang-chu-r-19-1:checked { counter-increment: gio-dem 1 gio-tien 65; }
+.trang-chu-r-19-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-19 .trang-chu-q1 { display: flex; }
+.trang-chu-r-19-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-19 .trang-chu-p1 { display: inline; }
+.trang-chu-r-19-2:checked { counter-increment: gio-dem 2 gio-tien 130; }
+.trang-chu-r-19-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-19 .trang-chu-q2 { display: flex; }
+.trang-chu-r-19-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-19 .trang-chu-p2 { display: inline; }
+.trang-chu-r-19-3:checked { counter-increment: gio-dem 3 gio-tien 195; }
+.trang-chu-r-19-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-19 .trang-chu-q3 { display: flex; }
+.trang-chu-r-19-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-19 .trang-chu-p3 { display: inline; }
+.trang-chu-r-19-4:checked { counter-increment: gio-dem 4 gio-tien 260; }
+.trang-chu-r-19-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-19 .trang-chu-q4 { display: flex; }
+.trang-chu-r-19-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-19 .trang-chu-p4 { display: inline; }
+.trang-chu-r-19-5:checked { counter-increment: gio-dem 5 gio-tien 325; }
+.trang-chu-r-19-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-19 .trang-chu-q5 { display: flex; }
+.trang-chu-r-19-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-19 .trang-chu-p5 { display: inline; }
+.trang-chu-r-20-0:checked ~ .trang-chu-khung .trang-chu-them-20-0 { display: flex; }
+.trang-chu-r-20-0:checked ~ .trang-chu-khung .trang-chu-dat-20-0 { display: block; }
+.trang-chu-r-20-1:checked ~ .trang-chu-khung .trang-chu-them-20-1 { display: flex; }
+.trang-chu-r-20-1:checked ~ .trang-chu-khung .trang-chu-dat-20-1 { display: block; }
+.trang-chu-r-20-2:checked ~ .trang-chu-khung .trang-chu-them-20-2 { display: flex; }
+.trang-chu-r-20-2:checked ~ .trang-chu-khung .trang-chu-dat-20-2 { display: block; }
+.trang-chu-r-20-3:checked ~ .trang-chu-khung .trang-chu-them-20-3 { display: flex; }
+.trang-chu-r-20-3:checked ~ .trang-chu-khung .trang-chu-dat-20-3 { display: block; }
+.trang-chu-r-20-4:checked ~ .trang-chu-khung .trang-chu-them-20-4 { display: flex; }
+.trang-chu-r-20-4:checked ~ .trang-chu-khung .trang-chu-dat-20-4 { display: block; }
+.trang-chu-r-20-5:checked ~ .trang-chu-khung .trang-chu-them-20-5 { display: flex; }
+.trang-chu-r-20-5:checked ~ .trang-chu-khung .trang-chu-dat-20-5 { display: block; }
+.trang-chu-r-20-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-20, .trang-chu-r-20-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-20, .trang-chu-r-20-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-20, .trang-chu-r-20-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-20, .trang-chu-r-20-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-20 { display: grid; }
+.trang-chu-r-20-1:checked { counter-increment: gio-dem 1 gio-tien 79; }
+.trang-chu-r-20-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-20 .trang-chu-q1 { display: flex; }
+.trang-chu-r-20-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-20 .trang-chu-p1 { display: inline; }
+.trang-chu-r-20-2:checked { counter-increment: gio-dem 2 gio-tien 158; }
+.trang-chu-r-20-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-20 .trang-chu-q2 { display: flex; }
+.trang-chu-r-20-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-20 .trang-chu-p2 { display: inline; }
+.trang-chu-r-20-3:checked { counter-increment: gio-dem 3 gio-tien 237; }
+.trang-chu-r-20-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-20 .trang-chu-q3 { display: flex; }
+.trang-chu-r-20-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-20 .trang-chu-p3 { display: inline; }
+.trang-chu-r-20-4:checked { counter-increment: gio-dem 4 gio-tien 316; }
+.trang-chu-r-20-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-20 .trang-chu-q4 { display: flex; }
+.trang-chu-r-20-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-20 .trang-chu-p4 { display: inline; }
+.trang-chu-r-20-5:checked { counter-increment: gio-dem 5 gio-tien 395; }
+.trang-chu-r-20-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-20 .trang-chu-q5 { display: flex; }
+.trang-chu-r-20-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-20 .trang-chu-p5 { display: inline; }
+.trang-chu-r-21-0:checked ~ .trang-chu-khung .trang-chu-them-21-0 { display: flex; }
+.trang-chu-r-21-0:checked ~ .trang-chu-khung .trang-chu-dat-21-0 { display: block; }
+.trang-chu-r-21-1:checked ~ .trang-chu-khung .trang-chu-them-21-1 { display: flex; }
+.trang-chu-r-21-1:checked ~ .trang-chu-khung .trang-chu-dat-21-1 { display: block; }
+.trang-chu-r-21-2:checked ~ .trang-chu-khung .trang-chu-them-21-2 { display: flex; }
+.trang-chu-r-21-2:checked ~ .trang-chu-khung .trang-chu-dat-21-2 { display: block; }
+.trang-chu-r-21-3:checked ~ .trang-chu-khung .trang-chu-them-21-3 { display: flex; }
+.trang-chu-r-21-3:checked ~ .trang-chu-khung .trang-chu-dat-21-3 { display: block; }
+.trang-chu-r-21-4:checked ~ .trang-chu-khung .trang-chu-them-21-4 { display: flex; }
+.trang-chu-r-21-4:checked ~ .trang-chu-khung .trang-chu-dat-21-4 { display: block; }
+.trang-chu-r-21-5:checked ~ .trang-chu-khung .trang-chu-them-21-5 { display: flex; }
+.trang-chu-r-21-5:checked ~ .trang-chu-khung .trang-chu-dat-21-5 { display: block; }
+.trang-chu-r-21-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-21, .trang-chu-r-21-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-21, .trang-chu-r-21-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-21, .trang-chu-r-21-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-21, .trang-chu-r-21-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-21 { display: grid; }
+.trang-chu-r-21-1:checked { counter-increment: gio-dem 1 gio-tien 89; }
+.trang-chu-r-21-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-21 .trang-chu-q1 { display: flex; }
+.trang-chu-r-21-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-21 .trang-chu-p1 { display: inline; }
+.trang-chu-r-21-2:checked { counter-increment: gio-dem 2 gio-tien 178; }
+.trang-chu-r-21-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-21 .trang-chu-q2 { display: flex; }
+.trang-chu-r-21-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-21 .trang-chu-p2 { display: inline; }
+.trang-chu-r-21-3:checked { counter-increment: gio-dem 3 gio-tien 267; }
+.trang-chu-r-21-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-21 .trang-chu-q3 { display: flex; }
+.trang-chu-r-21-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-21 .trang-chu-p3 { display: inline; }
+.trang-chu-r-21-4:checked { counter-increment: gio-dem 4 gio-tien 356; }
+.trang-chu-r-21-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-21 .trang-chu-q4 { display: flex; }
+.trang-chu-r-21-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-21 .trang-chu-p4 { display: inline; }
+.trang-chu-r-21-5:checked { counter-increment: gio-dem 5 gio-tien 445; }
+.trang-chu-r-21-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-21 .trang-chu-q5 { display: flex; }
+.trang-chu-r-21-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-21 .trang-chu-p5 { display: inline; }
+.trang-chu-r-22-0:checked ~ .trang-chu-khung .trang-chu-them-22-0 { display: flex; }
+.trang-chu-r-22-0:checked ~ .trang-chu-khung .trang-chu-dat-22-0 { display: block; }
+.trang-chu-r-22-1:checked ~ .trang-chu-khung .trang-chu-them-22-1 { display: flex; }
+.trang-chu-r-22-1:checked ~ .trang-chu-khung .trang-chu-dat-22-1 { display: block; }
+.trang-chu-r-22-2:checked ~ .trang-chu-khung .trang-chu-them-22-2 { display: flex; }
+.trang-chu-r-22-2:checked ~ .trang-chu-khung .trang-chu-dat-22-2 { display: block; }
+.trang-chu-r-22-3:checked ~ .trang-chu-khung .trang-chu-them-22-3 { display: flex; }
+.trang-chu-r-22-3:checked ~ .trang-chu-khung .trang-chu-dat-22-3 { display: block; }
+.trang-chu-r-22-4:checked ~ .trang-chu-khung .trang-chu-them-22-4 { display: flex; }
+.trang-chu-r-22-4:checked ~ .trang-chu-khung .trang-chu-dat-22-4 { display: block; }
+.trang-chu-r-22-5:checked ~ .trang-chu-khung .trang-chu-them-22-5 { display: flex; }
+.trang-chu-r-22-5:checked ~ .trang-chu-khung .trang-chu-dat-22-5 { display: block; }
+.trang-chu-r-22-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-22, .trang-chu-r-22-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-22, .trang-chu-r-22-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-22, .trang-chu-r-22-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-22, .trang-chu-r-22-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-22 { display: grid; }
+.trang-chu-r-22-1:checked { counter-increment: gio-dem 1 gio-tien 109; }
+.trang-chu-r-22-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-22 .trang-chu-q1 { display: flex; }
+.trang-chu-r-22-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-22 .trang-chu-p1 { display: inline; }
+.trang-chu-r-22-2:checked { counter-increment: gio-dem 2 gio-tien 218; }
+.trang-chu-r-22-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-22 .trang-chu-q2 { display: flex; }
+.trang-chu-r-22-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-22 .trang-chu-p2 { display: inline; }
+.trang-chu-r-22-3:checked { counter-increment: gio-dem 3 gio-tien 327; }
+.trang-chu-r-22-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-22 .trang-chu-q3 { display: flex; }
+.trang-chu-r-22-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-22 .trang-chu-p3 { display: inline; }
+.trang-chu-r-22-4:checked { counter-increment: gio-dem 4 gio-tien 436; }
+.trang-chu-r-22-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-22 .trang-chu-q4 { display: flex; }
+.trang-chu-r-22-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-22 .trang-chu-p4 { display: inline; }
+.trang-chu-r-22-5:checked { counter-increment: gio-dem 5 gio-tien 545; }
+.trang-chu-r-22-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-22 .trang-chu-q5 { display: flex; }
+.trang-chu-r-22-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-22 .trang-chu-p5 { display: inline; }
+.trang-chu-r-23-0:checked ~ .trang-chu-khung .trang-chu-them-23-0 { display: flex; }
+.trang-chu-r-23-0:checked ~ .trang-chu-khung .trang-chu-dat-23-0 { display: block; }
+.trang-chu-r-23-1:checked ~ .trang-chu-khung .trang-chu-them-23-1 { display: flex; }
+.trang-chu-r-23-1:checked ~ .trang-chu-khung .trang-chu-dat-23-1 { display: block; }
+.trang-chu-r-23-2:checked ~ .trang-chu-khung .trang-chu-them-23-2 { display: flex; }
+.trang-chu-r-23-2:checked ~ .trang-chu-khung .trang-chu-dat-23-2 { display: block; }
+.trang-chu-r-23-3:checked ~ .trang-chu-khung .trang-chu-them-23-3 { display: flex; }
+.trang-chu-r-23-3:checked ~ .trang-chu-khung .trang-chu-dat-23-3 { display: block; }
+.trang-chu-r-23-4:checked ~ .trang-chu-khung .trang-chu-them-23-4 { display: flex; }
+.trang-chu-r-23-4:checked ~ .trang-chu-khung .trang-chu-dat-23-4 { display: block; }
+.trang-chu-r-23-5:checked ~ .trang-chu-khung .trang-chu-them-23-5 { display: flex; }
+.trang-chu-r-23-5:checked ~ .trang-chu-khung .trang-chu-dat-23-5 { display: block; }
+.trang-chu-r-23-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-23, .trang-chu-r-23-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-23, .trang-chu-r-23-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-23, .trang-chu-r-23-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-23, .trang-chu-r-23-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-23 { display: grid; }
+.trang-chu-r-23-1:checked { counter-increment: gio-dem 1 gio-tien 154; }
+.trang-chu-r-23-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-23 .trang-chu-q1 { display: flex; }
+.trang-chu-r-23-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-23 .trang-chu-p1 { display: inline; }
+.trang-chu-r-23-2:checked { counter-increment: gio-dem 2 gio-tien 308; }
+.trang-chu-r-23-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-23 .trang-chu-q2 { display: flex; }
+.trang-chu-r-23-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-23 .trang-chu-p2 { display: inline; }
+.trang-chu-r-23-3:checked { counter-increment: gio-dem 3 gio-tien 462; }
+.trang-chu-r-23-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-23 .trang-chu-q3 { display: flex; }
+.trang-chu-r-23-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-23 .trang-chu-p3 { display: inline; }
+.trang-chu-r-23-4:checked { counter-increment: gio-dem 4 gio-tien 616; }
+.trang-chu-r-23-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-23 .trang-chu-q4 { display: flex; }
+.trang-chu-r-23-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-23 .trang-chu-p4 { display: inline; }
+.trang-chu-r-23-5:checked { counter-increment: gio-dem 5 gio-tien 770; }
+.trang-chu-r-23-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-23 .trang-chu-q5 { display: flex; }
+.trang-chu-r-23-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-23 .trang-chu-p5 { display: inline; }
+.trang-chu-r-24-0:checked ~ .trang-chu-khung .trang-chu-them-24-0 { display: flex; }
+.trang-chu-r-24-0:checked ~ .trang-chu-khung .trang-chu-dat-24-0 { display: block; }
+.trang-chu-r-24-1:checked ~ .trang-chu-khung .trang-chu-them-24-1 { display: flex; }
+.trang-chu-r-24-1:checked ~ .trang-chu-khung .trang-chu-dat-24-1 { display: block; }
+.trang-chu-r-24-2:checked ~ .trang-chu-khung .trang-chu-them-24-2 { display: flex; }
+.trang-chu-r-24-2:checked ~ .trang-chu-khung .trang-chu-dat-24-2 { display: block; }
+.trang-chu-r-24-3:checked ~ .trang-chu-khung .trang-chu-them-24-3 { display: flex; }
+.trang-chu-r-24-3:checked ~ .trang-chu-khung .trang-chu-dat-24-3 { display: block; }
+.trang-chu-r-24-4:checked ~ .trang-chu-khung .trang-chu-them-24-4 { display: flex; }
+.trang-chu-r-24-4:checked ~ .trang-chu-khung .trang-chu-dat-24-4 { display: block; }
+.trang-chu-r-24-5:checked ~ .trang-chu-khung .trang-chu-them-24-5 { display: flex; }
+.trang-chu-r-24-5:checked ~ .trang-chu-khung .trang-chu-dat-24-5 { display: block; }
+.trang-chu-r-24-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-24, .trang-chu-r-24-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-24, .trang-chu-r-24-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-24, .trang-chu-r-24-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-24, .trang-chu-r-24-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-24 { display: grid; }
+.trang-chu-r-24-1:checked { counter-increment: gio-dem 1 gio-tien 85; }
+.trang-chu-r-24-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-24 .trang-chu-q1 { display: flex; }
+.trang-chu-r-24-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-24 .trang-chu-p1 { display: inline; }
+.trang-chu-r-24-2:checked { counter-increment: gio-dem 2 gio-tien 170; }
+.trang-chu-r-24-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-24 .trang-chu-q2 { display: flex; }
+.trang-chu-r-24-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-24 .trang-chu-p2 { display: inline; }
+.trang-chu-r-24-3:checked { counter-increment: gio-dem 3 gio-tien 255; }
+.trang-chu-r-24-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-24 .trang-chu-q3 { display: flex; }
+.trang-chu-r-24-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-24 .trang-chu-p3 { display: inline; }
+.trang-chu-r-24-4:checked { counter-increment: gio-dem 4 gio-tien 340; }
+.trang-chu-r-24-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-24 .trang-chu-q4 { display: flex; }
+.trang-chu-r-24-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-24 .trang-chu-p4 { display: inline; }
+.trang-chu-r-24-5:checked { counter-increment: gio-dem 5 gio-tien 425; }
+.trang-chu-r-24-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-24 .trang-chu-q5 { display: flex; }
+.trang-chu-r-24-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-24 .trang-chu-p5 { display: inline; }
+.trang-chu-r-25-0:checked ~ .trang-chu-khung .trang-chu-them-25-0 { display: flex; }
+.trang-chu-r-25-0:checked ~ .trang-chu-khung .trang-chu-dat-25-0 { display: block; }
+.trang-chu-r-25-1:checked ~ .trang-chu-khung .trang-chu-them-25-1 { display: flex; }
+.trang-chu-r-25-1:checked ~ .trang-chu-khung .trang-chu-dat-25-1 { display: block; }
+.trang-chu-r-25-2:checked ~ .trang-chu-khung .trang-chu-them-25-2 { display: flex; }
+.trang-chu-r-25-2:checked ~ .trang-chu-khung .trang-chu-dat-25-2 { display: block; }
+.trang-chu-r-25-3:checked ~ .trang-chu-khung .trang-chu-them-25-3 { display: flex; }
+.trang-chu-r-25-3:checked ~ .trang-chu-khung .trang-chu-dat-25-3 { display: block; }
+.trang-chu-r-25-4:checked ~ .trang-chu-khung .trang-chu-them-25-4 { display: flex; }
+.trang-chu-r-25-4:checked ~ .trang-chu-khung .trang-chu-dat-25-4 { display: block; }
+.trang-chu-r-25-5:checked ~ .trang-chu-khung .trang-chu-them-25-5 { display: flex; }
+.trang-chu-r-25-5:checked ~ .trang-chu-khung .trang-chu-dat-25-5 { display: block; }
+.trang-chu-r-25-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-25, .trang-chu-r-25-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-25, .trang-chu-r-25-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-25, .trang-chu-r-25-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-25, .trang-chu-r-25-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-25 { display: grid; }
+.trang-chu-r-25-1:checked { counter-increment: gio-dem 1 gio-tien 59; }
+.trang-chu-r-25-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-25 .trang-chu-q1 { display: flex; }
+.trang-chu-r-25-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-25 .trang-chu-p1 { display: inline; }
+.trang-chu-r-25-2:checked { counter-increment: gio-dem 2 gio-tien 118; }
+.trang-chu-r-25-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-25 .trang-chu-q2 { display: flex; }
+.trang-chu-r-25-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-25 .trang-chu-p2 { display: inline; }
+.trang-chu-r-25-3:checked { counter-increment: gio-dem 3 gio-tien 177; }
+.trang-chu-r-25-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-25 .trang-chu-q3 { display: flex; }
+.trang-chu-r-25-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-25 .trang-chu-p3 { display: inline; }
+.trang-chu-r-25-4:checked { counter-increment: gio-dem 4 gio-tien 236; }
+.trang-chu-r-25-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-25 .trang-chu-q4 { display: flex; }
+.trang-chu-r-25-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-25 .trang-chu-p4 { display: inline; }
+.trang-chu-r-25-5:checked { counter-increment: gio-dem 5 gio-tien 295; }
+.trang-chu-r-25-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-25 .trang-chu-q5 { display: flex; }
+.trang-chu-r-25-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-25 .trang-chu-p5 { display: inline; }
+.trang-chu-r-26-0:checked ~ .trang-chu-khung .trang-chu-them-26-0 { display: flex; }
+.trang-chu-r-26-0:checked ~ .trang-chu-khung .trang-chu-dat-26-0 { display: block; }
+.trang-chu-r-26-1:checked ~ .trang-chu-khung .trang-chu-them-26-1 { display: flex; }
+.trang-chu-r-26-1:checked ~ .trang-chu-khung .trang-chu-dat-26-1 { display: block; }
+.trang-chu-r-26-2:checked ~ .trang-chu-khung .trang-chu-them-26-2 { display: flex; }
+.trang-chu-r-26-2:checked ~ .trang-chu-khung .trang-chu-dat-26-2 { display: block; }
+.trang-chu-r-26-3:checked ~ .trang-chu-khung .trang-chu-them-26-3 { display: flex; }
+.trang-chu-r-26-3:checked ~ .trang-chu-khung .trang-chu-dat-26-3 { display: block; }
+.trang-chu-r-26-4:checked ~ .trang-chu-khung .trang-chu-them-26-4 { display: flex; }
+.trang-chu-r-26-4:checked ~ .trang-chu-khung .trang-chu-dat-26-4 { display: block; }
+.trang-chu-r-26-5:checked ~ .trang-chu-khung .trang-chu-them-26-5 { display: flex; }
+.trang-chu-r-26-5:checked ~ .trang-chu-khung .trang-chu-dat-26-5 { display: block; }
+.trang-chu-r-26-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-26, .trang-chu-r-26-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-26, .trang-chu-r-26-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-26, .trang-chu-r-26-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-26, .trang-chu-r-26-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-26 { display: grid; }
+.trang-chu-r-26-1:checked { counter-increment: gio-dem 1 gio-tien 39; }
+.trang-chu-r-26-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-26 .trang-chu-q1 { display: flex; }
+.trang-chu-r-26-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-26 .trang-chu-p1 { display: inline; }
+.trang-chu-r-26-2:checked { counter-increment: gio-dem 2 gio-tien 78; }
+.trang-chu-r-26-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-26 .trang-chu-q2 { display: flex; }
+.trang-chu-r-26-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-26 .trang-chu-p2 { display: inline; }
+.trang-chu-r-26-3:checked { counter-increment: gio-dem 3 gio-tien 117; }
+.trang-chu-r-26-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-26 .trang-chu-q3 { display: flex; }
+.trang-chu-r-26-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-26 .trang-chu-p3 { display: inline; }
+.trang-chu-r-26-4:checked { counter-increment: gio-dem 4 gio-tien 156; }
+.trang-chu-r-26-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-26 .trang-chu-q4 { display: flex; }
+.trang-chu-r-26-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-26 .trang-chu-p4 { display: inline; }
+.trang-chu-r-26-5:checked { counter-increment: gio-dem 5 gio-tien 195; }
+.trang-chu-r-26-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-26 .trang-chu-q5 { display: flex; }
+.trang-chu-r-26-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-26 .trang-chu-p5 { display: inline; }
+.trang-chu-r-27-0:checked ~ .trang-chu-khung .trang-chu-them-27-0 { display: flex; }
+.trang-chu-r-27-0:checked ~ .trang-chu-khung .trang-chu-dat-27-0 { display: block; }
+.trang-chu-r-27-1:checked ~ .trang-chu-khung .trang-chu-them-27-1 { display: flex; }
+.trang-chu-r-27-1:checked ~ .trang-chu-khung .trang-chu-dat-27-1 { display: block; }
+.trang-chu-r-27-2:checked ~ .trang-chu-khung .trang-chu-them-27-2 { display: flex; }
+.trang-chu-r-27-2:checked ~ .trang-chu-khung .trang-chu-dat-27-2 { display: block; }
+.trang-chu-r-27-3:checked ~ .trang-chu-khung .trang-chu-them-27-3 { display: flex; }
+.trang-chu-r-27-3:checked ~ .trang-chu-khung .trang-chu-dat-27-3 { display: block; }
+.trang-chu-r-27-4:checked ~ .trang-chu-khung .trang-chu-them-27-4 { display: flex; }
+.trang-chu-r-27-4:checked ~ .trang-chu-khung .trang-chu-dat-27-4 { display: block; }
+.trang-chu-r-27-5:checked ~ .trang-chu-khung .trang-chu-them-27-5 { display: flex; }
+.trang-chu-r-27-5:checked ~ .trang-chu-khung .trang-chu-dat-27-5 { display: block; }
+.trang-chu-r-27-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-27, .trang-chu-r-27-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-27, .trang-chu-r-27-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-27, .trang-chu-r-27-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-27, .trang-chu-r-27-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-27 { display: grid; }
+.trang-chu-r-27-1:checked { counter-increment: gio-dem 1 gio-tien 22; }
+.trang-chu-r-27-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-27 .trang-chu-q1 { display: flex; }
+.trang-chu-r-27-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-27 .trang-chu-p1 { display: inline; }
+.trang-chu-r-27-2:checked { counter-increment: gio-dem 2 gio-tien 44; }
+.trang-chu-r-27-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-27 .trang-chu-q2 { display: flex; }
+.trang-chu-r-27-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-27 .trang-chu-p2 { display: inline; }
+.trang-chu-r-27-3:checked { counter-increment: gio-dem 3 gio-tien 66; }
+.trang-chu-r-27-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-27 .trang-chu-q3 { display: flex; }
+.trang-chu-r-27-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-27 .trang-chu-p3 { display: inline; }
+.trang-chu-r-27-4:checked { counter-increment: gio-dem 4 gio-tien 88; }
+.trang-chu-r-27-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-27 .trang-chu-q4 { display: flex; }
+.trang-chu-r-27-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-27 .trang-chu-p4 { display: inline; }
+.trang-chu-r-27-5:checked { counter-increment: gio-dem 5 gio-tien 110; }
+.trang-chu-r-27-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-27 .trang-chu-q5 { display: flex; }
+.trang-chu-r-27-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-27 .trang-chu-p5 { display: inline; }
+.trang-chu-r-28-0:checked ~ .trang-chu-khung .trang-chu-them-28-0 { display: flex; }
+.trang-chu-r-28-0:checked ~ .trang-chu-khung .trang-chu-dat-28-0 { display: block; }
+.trang-chu-r-28-1:checked ~ .trang-chu-khung .trang-chu-them-28-1 { display: flex; }
+.trang-chu-r-28-1:checked ~ .trang-chu-khung .trang-chu-dat-28-1 { display: block; }
+.trang-chu-r-28-2:checked ~ .trang-chu-khung .trang-chu-them-28-2 { display: flex; }
+.trang-chu-r-28-2:checked ~ .trang-chu-khung .trang-chu-dat-28-2 { display: block; }
+.trang-chu-r-28-3:checked ~ .trang-chu-khung .trang-chu-them-28-3 { display: flex; }
+.trang-chu-r-28-3:checked ~ .trang-chu-khung .trang-chu-dat-28-3 { display: block; }
+.trang-chu-r-28-4:checked ~ .trang-chu-khung .trang-chu-them-28-4 { display: flex; }
+.trang-chu-r-28-4:checked ~ .trang-chu-khung .trang-chu-dat-28-4 { display: block; }
+.trang-chu-r-28-5:checked ~ .trang-chu-khung .trang-chu-them-28-5 { display: flex; }
+.trang-chu-r-28-5:checked ~ .trang-chu-khung .trang-chu-dat-28-5 { display: block; }
+.trang-chu-r-28-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-28, .trang-chu-r-28-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-28, .trang-chu-r-28-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-28, .trang-chu-r-28-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-28, .trang-chu-r-28-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-28 { display: grid; }
+.trang-chu-r-28-1:checked { counter-increment: gio-dem 1 gio-tien 20; }
+.trang-chu-r-28-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-28 .trang-chu-q1 { display: flex; }
+.trang-chu-r-28-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-28 .trang-chu-p1 { display: inline; }
+.trang-chu-r-28-2:checked { counter-increment: gio-dem 2 gio-tien 40; }
+.trang-chu-r-28-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-28 .trang-chu-q2 { display: flex; }
+.trang-chu-r-28-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-28 .trang-chu-p2 { display: inline; }
+.trang-chu-r-28-3:checked { counter-increment: gio-dem 3 gio-tien 60; }
+.trang-chu-r-28-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-28 .trang-chu-q3 { display: flex; }
+.trang-chu-r-28-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-28 .trang-chu-p3 { display: inline; }
+.trang-chu-r-28-4:checked { counter-increment: gio-dem 4 gio-tien 80; }
+.trang-chu-r-28-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-28 .trang-chu-q4 { display: flex; }
+.trang-chu-r-28-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-28 .trang-chu-p4 { display: inline; }
+.trang-chu-r-28-5:checked { counter-increment: gio-dem 5 gio-tien 100; }
+.trang-chu-r-28-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-28 .trang-chu-q5 { display: flex; }
+.trang-chu-r-28-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-28 .trang-chu-p5 { display: inline; }
+.trang-chu-r-29-0:checked ~ .trang-chu-khung .trang-chu-them-29-0 { display: flex; }
+.trang-chu-r-29-0:checked ~ .trang-chu-khung .trang-chu-dat-29-0 { display: block; }
+.trang-chu-r-29-1:checked ~ .trang-chu-khung .trang-chu-them-29-1 { display: flex; }
+.trang-chu-r-29-1:checked ~ .trang-chu-khung .trang-chu-dat-29-1 { display: block; }
+.trang-chu-r-29-2:checked ~ .trang-chu-khung .trang-chu-them-29-2 { display: flex; }
+.trang-chu-r-29-2:checked ~ .trang-chu-khung .trang-chu-dat-29-2 { display: block; }
+.trang-chu-r-29-3:checked ~ .trang-chu-khung .trang-chu-them-29-3 { display: flex; }
+.trang-chu-r-29-3:checked ~ .trang-chu-khung .trang-chu-dat-29-3 { display: block; }
+.trang-chu-r-29-4:checked ~ .trang-chu-khung .trang-chu-them-29-4 { display: flex; }
+.trang-chu-r-29-4:checked ~ .trang-chu-khung .trang-chu-dat-29-4 { display: block; }
+.trang-chu-r-29-5:checked ~ .trang-chu-khung .trang-chu-them-29-5 { display: flex; }
+.trang-chu-r-29-5:checked ~ .trang-chu-khung .trang-chu-dat-29-5 { display: block; }
+.trang-chu-r-29-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-29, .trang-chu-r-29-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-29, .trang-chu-r-29-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-29, .trang-chu-r-29-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-29, .trang-chu-r-29-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-29 { display: grid; }
+.trang-chu-r-29-1:checked { counter-increment: gio-dem 1 gio-tien 25; }
+.trang-chu-r-29-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-29 .trang-chu-q1 { display: flex; }
+.trang-chu-r-29-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-29 .trang-chu-p1 { display: inline; }
+.trang-chu-r-29-2:checked { counter-increment: gio-dem 2 gio-tien 50; }
+.trang-chu-r-29-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-29 .trang-chu-q2 { display: flex; }
+.trang-chu-r-29-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-29 .trang-chu-p2 { display: inline; }
+.trang-chu-r-29-3:checked { counter-increment: gio-dem 3 gio-tien 75; }
+.trang-chu-r-29-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-29 .trang-chu-q3 { display: flex; }
+.trang-chu-r-29-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-29 .trang-chu-p3 { display: inline; }
+.trang-chu-r-29-4:checked { counter-increment: gio-dem 4 gio-tien 100; }
+.trang-chu-r-29-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-29 .trang-chu-q4 { display: flex; }
+.trang-chu-r-29-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-29 .trang-chu-p4 { display: inline; }
+.trang-chu-r-29-5:checked { counter-increment: gio-dem 5 gio-tien 125; }
+.trang-chu-r-29-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-29 .trang-chu-q5 { display: flex; }
+.trang-chu-r-29-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-29 .trang-chu-p5 { display: inline; }
+.trang-chu-r-30-0:checked ~ .trang-chu-khung .trang-chu-them-30-0 { display: flex; }
+.trang-chu-r-30-0:checked ~ .trang-chu-khung .trang-chu-dat-30-0 { display: block; }
+.trang-chu-r-30-1:checked ~ .trang-chu-khung .trang-chu-them-30-1 { display: flex; }
+.trang-chu-r-30-1:checked ~ .trang-chu-khung .trang-chu-dat-30-1 { display: block; }
+.trang-chu-r-30-2:checked ~ .trang-chu-khung .trang-chu-them-30-2 { display: flex; }
+.trang-chu-r-30-2:checked ~ .trang-chu-khung .trang-chu-dat-30-2 { display: block; }
+.trang-chu-r-30-3:checked ~ .trang-chu-khung .trang-chu-them-30-3 { display: flex; }
+.trang-chu-r-30-3:checked ~ .trang-chu-khung .trang-chu-dat-30-3 { display: block; }
+.trang-chu-r-30-4:checked ~ .trang-chu-khung .trang-chu-them-30-4 { display: flex; }
+.trang-chu-r-30-4:checked ~ .trang-chu-khung .trang-chu-dat-30-4 { display: block; }
+.trang-chu-r-30-5:checked ~ .trang-chu-khung .trang-chu-them-30-5 { display: flex; }
+.trang-chu-r-30-5:checked ~ .trang-chu-khung .trang-chu-dat-30-5 { display: block; }
+.trang-chu-r-30-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-30, .trang-chu-r-30-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-30, .trang-chu-r-30-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-30, .trang-chu-r-30-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-30, .trang-chu-r-30-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-30 { display: grid; }
+.trang-chu-r-30-1:checked { counter-increment: gio-dem 1 gio-tien 25; }
+.trang-chu-r-30-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-30 .trang-chu-q1 { display: flex; }
+.trang-chu-r-30-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-30 .trang-chu-p1 { display: inline; }
+.trang-chu-r-30-2:checked { counter-increment: gio-dem 2 gio-tien 50; }
+.trang-chu-r-30-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-30 .trang-chu-q2 { display: flex; }
+.trang-chu-r-30-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-30 .trang-chu-p2 { display: inline; }
+.trang-chu-r-30-3:checked { counter-increment: gio-dem 3 gio-tien 75; }
+.trang-chu-r-30-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-30 .trang-chu-q3 { display: flex; }
+.trang-chu-r-30-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-30 .trang-chu-p3 { display: inline; }
+.trang-chu-r-30-4:checked { counter-increment: gio-dem 4 gio-tien 100; }
+.trang-chu-r-30-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-30 .trang-chu-q4 { display: flex; }
+.trang-chu-r-30-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-30 .trang-chu-p4 { display: inline; }
+.trang-chu-r-30-5:checked { counter-increment: gio-dem 5 gio-tien 125; }
+.trang-chu-r-30-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-30 .trang-chu-q5 { display: flex; }
+.trang-chu-r-30-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-30 .trang-chu-p5 { display: inline; }
+.trang-chu-r-31-0:checked ~ .trang-chu-khung .trang-chu-them-31-0 { display: flex; }
+.trang-chu-r-31-0:checked ~ .trang-chu-khung .trang-chu-dat-31-0 { display: block; }
+.trang-chu-r-31-1:checked ~ .trang-chu-khung .trang-chu-them-31-1 { display: flex; }
+.trang-chu-r-31-1:checked ~ .trang-chu-khung .trang-chu-dat-31-1 { display: block; }
+.trang-chu-r-31-2:checked ~ .trang-chu-khung .trang-chu-them-31-2 { display: flex; }
+.trang-chu-r-31-2:checked ~ .trang-chu-khung .trang-chu-dat-31-2 { display: block; }
+.trang-chu-r-31-3:checked ~ .trang-chu-khung .trang-chu-them-31-3 { display: flex; }
+.trang-chu-r-31-3:checked ~ .trang-chu-khung .trang-chu-dat-31-3 { display: block; }
+.trang-chu-r-31-4:checked ~ .trang-chu-khung .trang-chu-them-31-4 { display: flex; }
+.trang-chu-r-31-4:checked ~ .trang-chu-khung .trang-chu-dat-31-4 { display: block; }
+.trang-chu-r-31-5:checked ~ .trang-chu-khung .trang-chu-them-31-5 { display: flex; }
+.trang-chu-r-31-5:checked ~ .trang-chu-khung .trang-chu-dat-31-5 { display: block; }
+.trang-chu-r-31-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-31, .trang-chu-r-31-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-31, .trang-chu-r-31-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-31, .trang-chu-r-31-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-31, .trang-chu-r-31-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-31 { display: grid; }
+.trang-chu-r-31-1:checked { counter-increment: gio-dem 1 gio-tien 29; }
+.trang-chu-r-31-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-31 .trang-chu-q1 { display: flex; }
+.trang-chu-r-31-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-31 .trang-chu-p1 { display: inline; }
+.trang-chu-r-31-2:checked { counter-increment: gio-dem 2 gio-tien 58; }
+.trang-chu-r-31-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-31 .trang-chu-q2 { display: flex; }
+.trang-chu-r-31-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-31 .trang-chu-p2 { display: inline; }
+.trang-chu-r-31-3:checked { counter-increment: gio-dem 3 gio-tien 87; }
+.trang-chu-r-31-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-31 .trang-chu-q3 { display: flex; }
+.trang-chu-r-31-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-31 .trang-chu-p3 { display: inline; }
+.trang-chu-r-31-4:checked { counter-increment: gio-dem 4 gio-tien 116; }
+.trang-chu-r-31-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-31 .trang-chu-q4 { display: flex; }
+.trang-chu-r-31-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-31 .trang-chu-p4 { display: inline; }
+.trang-chu-r-31-5:checked { counter-increment: gio-dem 5 gio-tien 145; }
+.trang-chu-r-31-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-31 .trang-chu-q5 { display: flex; }
+.trang-chu-r-31-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-31 .trang-chu-p5 { display: inline; }
+.trang-chu-r-32-0:checked ~ .trang-chu-khung .trang-chu-them-32-0 { display: flex; }
+.trang-chu-r-32-0:checked ~ .trang-chu-khung .trang-chu-dat-32-0 { display: block; }
+.trang-chu-r-32-1:checked ~ .trang-chu-khung .trang-chu-them-32-1 { display: flex; }
+.trang-chu-r-32-1:checked ~ .trang-chu-khung .trang-chu-dat-32-1 { display: block; }
+.trang-chu-r-32-2:checked ~ .trang-chu-khung .trang-chu-them-32-2 { display: flex; }
+.trang-chu-r-32-2:checked ~ .trang-chu-khung .trang-chu-dat-32-2 { display: block; }
+.trang-chu-r-32-3:checked ~ .trang-chu-khung .trang-chu-them-32-3 { display: flex; }
+.trang-chu-r-32-3:checked ~ .trang-chu-khung .trang-chu-dat-32-3 { display: block; }
+.trang-chu-r-32-4:checked ~ .trang-chu-khung .trang-chu-them-32-4 { display: flex; }
+.trang-chu-r-32-4:checked ~ .trang-chu-khung .trang-chu-dat-32-4 { display: block; }
+.trang-chu-r-32-5:checked ~ .trang-chu-khung .trang-chu-them-32-5 { display: flex; }
+.trang-chu-r-32-5:checked ~ .trang-chu-khung .trang-chu-dat-32-5 { display: block; }
+.trang-chu-r-32-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-32, .trang-chu-r-32-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-32, .trang-chu-r-32-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-32, .trang-chu-r-32-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-32, .trang-chu-r-32-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-32 { display: grid; }
+.trang-chu-r-32-1:checked { counter-increment: gio-dem 1 gio-tien 19; }
+.trang-chu-r-32-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-32 .trang-chu-q1 { display: flex; }
+.trang-chu-r-32-1:checked ~ .gio-lop-phu .trang-chu-gio-dong-32 .trang-chu-p1 { display: inline; }
+.trang-chu-r-32-2:checked { counter-increment: gio-dem 2 gio-tien 38; }
+.trang-chu-r-32-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-32 .trang-chu-q2 { display: flex; }
+.trang-chu-r-32-2:checked ~ .gio-lop-phu .trang-chu-gio-dong-32 .trang-chu-p2 { display: inline; }
+.trang-chu-r-32-3:checked { counter-increment: gio-dem 3 gio-tien 57; }
+.trang-chu-r-32-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-32 .trang-chu-q3 { display: flex; }
+.trang-chu-r-32-3:checked ~ .gio-lop-phu .trang-chu-gio-dong-32 .trang-chu-p3 { display: inline; }
+.trang-chu-r-32-4:checked { counter-increment: gio-dem 4 gio-tien 76; }
+.trang-chu-r-32-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-32 .trang-chu-q4 { display: flex; }
+.trang-chu-r-32-4:checked ~ .gio-lop-phu .trang-chu-gio-dong-32 .trang-chu-p4 { display: inline; }
+.trang-chu-r-32-5:checked { counter-increment: gio-dem 5 gio-tien 95; }
+.trang-chu-r-32-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-32 .trang-chu-q5 { display: flex; }
+.trang-chu-r-32-5:checked ~ .gio-lop-phu .trang-chu-gio-dong-32 .trang-chu-p5 { display: inline; }
+
+/* === RESPONSIVE MÀN HÌNH NHỎ (đặt cuối file để ưu tiên đúng tầng CSS) === */
+@media (max-width: 1120px) {
+  .trang-chu-khung {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .trang-chu-trang .dau-trang-noi-dung {
+    padding: 8px 16px;
+  }
+}
+
+@media (max-width: 960px) {
+  .trang-chu-logo {
+    gap: 12px;
+  }
+
+  .trang-chu-logo a {
+    flex-direction: column;
+    justify-content: center;
+    height: auto;
+    gap: 6px;
+    padding: 6px 4px;
+    border-radius: 12px;
+    font-size: 13px;
+    text-align: center;
+  }
+
+  .trang-chu-logo img {
+    width: 52px;
+    height: 52px;
+  }
+
+  .trang-chu-luoi {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px 16px;
+  }
+
+  .trang-chu-tim .trang-chu-bo-cuc {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .trang-chu-tim .trang-chu-luoi {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+}
+
+@media (max-width: 760px) {
+  .trang-chu-kho {
+    width: auto;
+    padding: 0 8px;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+
+  .trang-chu-xu {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    height: auto;
+    padding: 12px 14px;
+  }
+
+  .trang-chu-xu-ke {
+    display: none;
+  }
+
+  .trang-chu-xu-trai {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .trang-chu-xu-ten {
+    margin-left: 2px;
+    font-size: 16px;
+  }
+
+  .trang-chu-xu-mo-ta {
+    font-size: 13px;
+  }
+
+  .trang-chu-xu-nut {
+    width: 100%;
+    height: 38px;
+  }
+
+  .trang-chu-tab {
+    gap: 18px;
+    overflow-x: auto;
+    margin-bottom: 14px;
+  }
+
+  .trang-chu-tab label {
+    white-space: nowrap;
+    flex-shrink: 0;
+    height: 44px;
+    font-size: 13.5px;
+  }
+
+  .trang-chu-luoi {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 14px;
+  }
+
+  .trang-chu-nha .trang-chu-xem {
+    height: auto;
+  }
+
+  .trang-chu-nha .trang-chu-xem img {
+    height: 146px;
+    border-radius: 10px;
+  }
+
+  .trang-chu-sao {
+    top: 112px;
+    left: 8px;
+    width: auto;
+    padding: 0 9px 0 26px;
+    background-position: 8px center;
+    font-size: 11px;
+    line-height: 24px;
+    white-space: nowrap;
+  }
+
+  .trang-chu-nha h3 {
+    margin: 9px 0 2px;
+    font-size: 14.5px;
+    line-height: 20px;
+  }
+
+  .trang-chu-nha p {
+    font-size: 12px;
+    line-height: 17px;
+  }
+
+  .trang-chu-nha .trang-chu-gia {
+    margin-top: 8px;
+    padding-right: 38px;
+    font-size: 15px;
+    line-height: 32px;
+  }
+
+  .trang-chu-cu {
+    font-size: 12px;
+  }
+
+  .trang-chu-tim .trang-chu-quan {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+  }
+
+  .trang-chu-tim .trang-chu-quan label {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .trang-chu-khung {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .trang-chu-trang .dau-trang-noi-dung {
+    padding: 10px 12px;
+  }
+
+  .trang-chu-kho {
+    left: 18.5%;
+    padding: 0 6px;
+    font-size: 9.5px;
+    border-radius: 6px;
+  }
+
+  .trang-chu-logo {
+    gap: 6px;
+    margin: 12px 0;
+  }
+
+  .trang-chu-logo img {
+    width: 44px;
+    height: 44px;
+  }
+
+  .trang-chu-logo a {
+    font-size: 11.5px;
+    padding: 4px 2px;
+  }
+
+  .trang-chu-luoi {
+    gap: 18px 10px;
+  }
+
+  .trang-chu-nha .trang-chu-xem img {
+    height: 126px;
+  }
+
+  .trang-chu-sao {
+    top: 94px;
+    font-size: 10.5px;
+    line-height: 22px;
+  }
+
+  .trang-chu-tim .trang-chu-luoi {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* === DẢI 4 CAM KẾT DỊCH VỤ TRANG CHỦ + 404 + BẢO TRÌ + QUÊN MẬT KHẨU + GIỚI THIỆU + BẢNG MẪU === */
+.trang-chu-cam-ket {
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 1px solid #e8e5e0;
+}
+
+.trang-chu-cam-ket-luoi {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.trang-chu-cam-ket-the {
+  padding: 16px 18px;
+  border: 1px solid #e8e5e0;
+  border-radius: 12px;
+  background-color: #faf9f6;
+}
+
+.trang-chu-cam-ket-the strong {
+  display: block;
+  margin-bottom: 4px;
+  color: #991c12;
+  font-size: 14.5px;
+  font-weight: 700;
+}
+
+.trang-chu-cam-ket-the span {
+  display: block;
+  color: #68635e;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* Nút xem món yêu thích ở sidebar trang tìm kiếm */
+.trang-chu-link-yeu-thich {
+  display: block;
+  margin-top: 12px;
+  padding: 10px 12px;
+  border: 1px solid #e8e5e0;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #991c12;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.trang-chu-link-yeu-thich:hover {
+  border-color: #991c12;
+  background-color: #fff2ea;
+}
+
+/* Quên mật khẩu (trong dang-nhap.html và quen-mat-khau.html) */
+.dang-nhap-mo-ta {
+  margin-bottom: 16px;
+  color: #68635e;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.dang-nhap-chan {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 14px;
+  margin-top: 18px;
+  color: #9e968f;
+  font-size: 13px;
+}
+
+.dang-nhap-hop .dang-nhap-quen-link {
+  display: inline-block;
+  margin-top: 8px;
+  color: #991c12;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: left;
+}
+
+.dang-nhap-chan .dang-nhap-quen-link {
+  margin-top: 0;
+}
+
+.dang-nhap-hop .dang-nhap-quen-link:hover {
+  text-decoration: underline;
+}
+
+.dang-nhap-thong-bao-xanh {
+  display: none;
+  margin-top: 14px;
+  padding: 12px 14px;
+  border: 1px solid #b6e3cd;
+  border-radius: 8px;
+  background-color: #e4f7ed;
+  color: #127449;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+
+.dang-nhap-gui-cb:checked ~ .dang-nhap-thong-bao-xanh {
+  display: block;
+}
+
+.dang-nhap-hop .dang-nhap-nut-nhan {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 44px;
+  margin: 16px 0 0;
+  border-radius: 8px;
+  background-color: #991c12;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+  cursor: pointer;
+}
+
+.dang-nhap-hop .dang-nhap-nut-nhan:hover {
+  background-color: #7d160e;
+}
+
+/* Lưới thẻ lối tắt & nhóm nút cuối trang Giới thiệu / Bảng mẫu */
+.trang-chu-loi-nut {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 36px;
+}
+
+.trang-chu-loi-luoi {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  text-align: left;
+}
+
+.trang-chu-loi-the {
+  display: block;
+  padding: 16px;
+  border: 1px solid #e8e5e0;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.trang-chu-loi-the:hover {
+  border-color: #991c12;
+  background-color: #fff2ea;
+}
+
+.trang-chu-loi-the strong {
+  display: block;
+  margin-bottom: 4px;
+  color: #24221f;
+  font-size: 15px;
+}
+
+.trang-chu-loi-the span {
+  display: block;
+  color: #68635e;
+  font-size: 13px;
+}
+
+/* Trang Giới thiệu & Bảng mẫu giao diện */
+.trang-chu-gt-khung {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 28px 16px 56px;
+}
+
+.trang-chu-gt-hero {
+  padding: 36px 32px;
+  border-radius: 16px;
+  background-color: #991c12;
+  color: #ffffff;
+  margin-bottom: 28px;
+}
+
+.trang-chu-gt-nhan {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background-color: #ffdc71;
+  color: #991c12;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.trang-chu-gt-hero h1 {
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 10px;
+}
+
+.trang-chu-gt-hero p {
+  max-width: 680px;
+  color: #fff2ea;
+  font-size: 15px;
+}
+
+.trang-chu-gt-so {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.trang-chu-gt-o-so {
+  padding: 20px;
+  border: 1px solid #e8e5e0;
+  border-radius: 12px;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.trang-chu-gt-o-so strong {
+  display: block;
+  font-size: 26px;
+  font-weight: 800;
+  color: #991c12;
+}
+
+.trang-chu-gt-o-so span {
+  display: block;
+  margin-top: 4px;
+  color: #68635e;
+  font-size: 13.5px;
+}
+
+.trang-chu-gt-muc {
+  margin-bottom: 28px;
+}
+
+.trang-chu-gt-muc h2 {
+  margin-bottom: 14px;
+  font-size: 21px;
+  font-weight: 700;
+  color: #24221f;
+}
+
+.trang-chu-gt-luoi-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.trang-chu-gt-the {
+  padding: 20px;
+  border: 1px solid #e8e5e0;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.trang-chu-gt-the h3 {
+  margin-bottom: 6px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #991c12;
+}
+
+.trang-chu-gt-the p {
+  color: #68635e;
+  font-size: 14px;
+}
+
+/* Bảng mẫu giao diện (Design System) */
+.trang-chu-ds-mau {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 14px;
+}
+
+.trang-chu-ds-o {
+  border: 1px solid #e8e5e0;
+  border-radius: 10px;
+  overflow: hidden;
+  background-color: #ffffff;
+}
+
+.trang-chu-ds-sac {
+  height: 58px;
+}
+
+.trang-chu-ds-do { background-color: #991c12; }
+.trang-chu-ds-do-dam { background-color: #7d160e; }
+.trang-chu-ds-vang { background-color: #ffdc71; }
+.trang-chu-ds-sao { background-color: #f4a900; }
+.trang-chu-ds-xanh { background-color: #127449; }
+.trang-chu-ds-chu { background-color: #24221f; }
+.trang-chu-ds-phu { background-color: #68635e; }
+.trang-chu-ds-vien { background-color: #e8e5e0; }
+.trang-chu-ds-kem { background-color: #fff2ea; }
+.trang-chu-ds-xam { background-color: #f6f5f2; }
+
+.trang-chu-ds-thong-tin {
+  padding: 10px 12px;
+}
+
+.trang-chu-ds-thong-tin strong {
+  display: block;
+  font-size: 13px;
+  color: #24221f;
+}
+
+.trang-chu-ds-thong-tin span {
+  display: block;
+  font-size: 12px;
+  color: #68635e;
+}
+
+.trang-chu-ds-hang {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  border: 1px solid #e8e5e0;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+@media (max-width: 900px) {
+  .trang-chu-cam-ket-luoi,
+  .trang-chu-gt-so {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .trang-chu-loi-luoi,
+  .trang-chu-gt-luoi-3 {
+    grid-template-columns: 1fr;
+  }
+
+  .trang-chu-ds-mau {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .trang-chu-cam-ket-luoi,
+  .trang-chu-gt-so {
+    grid-template-columns: 1fr;
+  }
+
+  .trang-chu-gt-hero {
+    padding: 24px 18px;
+  }
+
+  .trang-chu-gt-hero h1 {
+    font-size: 24px;
+  }
+}
+
+/* === TRANG MÓN YÊU THÍCH (trang-chu-dang-nhap (Hưng)/yeu-thich.html) === */
+.trang-chu-quay-lai {
+  display: inline-block;
+  margin-bottom: 10px;
+  color: #68635E;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.trang-chu-quay-lai:hover {
+  color: #991C12;
+}
+
+.trang-chu-yt-trang {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 28px 16px 56px;
+}
+
+.trang-chu-yt-dau {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.trang-chu-yt-dau h1 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #24221F;
+}
+
+.trang-chu-yt-dau p {
+  color: #68635E;
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+.trang-chu-yt-luoi {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.trang-chu-yt-the {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #E8E5E0;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: #FFFFFF;
+}
+
+.trang-chu-yt-anh {
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  background-color: #F6F5F2;
+}
+
+.trang-chu-yt-than {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 14px;
+}
+
+.trang-chu-yt-quan {
+  font-size: 12px;
+  font-weight: 700;
+  color: #991C12;
+  margin-bottom: 4px;
+}
+
+.trang-chu-yt-ten {
+  font-size: 16px;
+  font-weight: 700;
+  color: #24221F;
+  margin-bottom: 4px;
+}
+
+.trang-chu-yt-gia {
+  font-size: 16px;
+  font-weight: 800;
+  color: #991C12;
+  margin-bottom: 12px;
+}
+
+.trang-chu-yt-nut-nhom {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.trang-chu-yt-nut-them {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  border-radius: 8px;
+  background-color: #991C12;
+  color: #FFFFFF;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.trang-chu-yt-nut-them:hover {
+  background-color: #7D160E;
+}
+
+.trang-chu-yt-nut-bo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid #E8E5E0;
+  border-radius: 8px;
+  background-color: #FFFFFF;
+  color: #68635E;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.trang-chu-yt-nut-bo:hover {
+  border-color: #991C12;
+  color: #991C12;
+}
+
+.trang-chu-yt-trong {
+  display: none;
+  padding: 40px 20px;
+  border: 1px dashed #E8E5E0;
+  border-radius: 14px;
+  background-color: #FAF9F6;
+  text-align: center;
+}
+
+.trang-chu-yt-trong h2 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.trang-chu-yt-trong p {
+  color: #68635E;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+
+.trang-chu-yt-bo-1:checked ~ .trang-chu-yt-luoi .trang-chu-yt-1,
+.trang-chu-yt-bo-2:checked ~ .trang-chu-yt-luoi .trang-chu-yt-2,
+.trang-chu-yt-bo-3:checked ~ .trang-chu-yt-luoi .trang-chu-yt-3,
+.trang-chu-yt-bo-4:checked ~ .trang-chu-yt-luoi .trang-chu-yt-4 {
+  display: none;
+}
+
+.trang-chu-yt-bo-1:checked ~ .trang-chu-yt-bo-2:checked ~ .trang-chu-yt-bo-3:checked ~ .trang-chu-yt-bo-4:checked ~ .trang-chu-yt-trong {
+  display: block;
+}
+
+@media (max-width: 900px) {
+  .trang-chu-yt-luoi {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  .trang-chu-yt-luoi {
+    grid-template-columns: 1fr;
+  }
+}

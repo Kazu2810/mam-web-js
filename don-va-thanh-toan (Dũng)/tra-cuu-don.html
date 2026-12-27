@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tra cứu đơn hàng | Măm!</title>
+  <link rel="stylesheet" href="../css/chung.css">
+  <link rel="stylesheet" href="../css/don-va-thanh-toan (Dũng).css">
+</head>
+<body>
+  <a class="bo-qua" href="#noi-dung">Bỏ qua, đến nội dung chính</a>
+  <div id="gio-dong" class="gio-neo-dong"></div>
+
+  <header class="dau-trang" data-frame="01">
+    <div class="khung dau-trang-noi-dung">
+      <div class="dau-trang-trai">
+        <a class="logo-mam" href="../index.html"><img src="../images/dung-chung/logo-mam-trang.png" alt="Măm!"></a>
+        <a class="o-dia-chi" href="../tai-khoan (Hiệu)/chon-dia-chi.html">
+          <img src="../images/tai-khoan/ghim-a.svg" alt="">
+          <span>Giao đến<strong>96A Trần Phú, Hà Đông</strong></span>
+          <img src="../images/tai-khoan/xuong-trang.svg" alt="">
+        </a>
+      </div>
+      <a class="o-tim-kiem" href="../trang-chu-dang-nhap (Hưng)/tim-kiem.html">
+        <img src="../images/dung-chung/tim-a.svg" alt="">
+        <span>Tìm món hoặc quán</span>
+        <img src="../images/dung-chung/xuong-den.svg" alt="">
+      </a>
+      <nav class="nhom-phai-header">
+        <a class="link-header" href="../trang-chu-dang-nhap (Hưng)/dang-nhap.html"><img src="../images/tai-khoan/dang-nhap-trang.svg" alt="">Đăng nhập</a>
+        <a class="link-header" data-muc="don" href="don-hang-cua-toi.html"><img src="../images/dat-hang/don-a.svg" alt="">Đơn hàng</a>
+        <a class="nut-gio-header" href="#gio-06"><img src="../images/dat-hang/gio.svg" alt=""><span>Giỏ hàng</span><span class="so-luong-gio">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="noi-dung" class="don-hang-tc-khung">
+    <div class="don-hang-tc-dau">
+      <h1>Tra cứu đơn hàng nhanh</h1>
+      <p>Chọn mã đơn để kiểm tra tiến trình giao hàng mà không cần đăng nhập.</p>
+    </div>
+
+    <input type="radio" id="tc-don-1" name="tc-don" class="an-di don-hang-tc-r1" checked>
+    <input type="radio" id="tc-don-2" name="tc-don" class="an-di don-hang-tc-r2">
+    <input type="radio" id="tc-don-3" name="tc-don" class="an-di don-hang-tc-r3">
+
+    <section class="don-hang-tc-hop-tim">
+      <label for="o-ma-don"><strong>Mã đơn hàng</strong></label>
+      <input class="o-nhap" type="text" id="o-ma-don" value="#MAM0826" placeholder="Ví dụ: #MAM0826">
+      <div class="don-hang-tc-goi-y">
+        <span>Chọn nhanh mã đơn:</span>
+        <label for="tc-don-1" class="don-hang-tc-chip don-hang-tc-c1">#MAM0826 · Đang chuẩn bị</label>
+        <label for="tc-don-2" class="don-hang-tc-chip don-hang-tc-c2">#MAM0825 · Hoàn thành</label>
+        <label for="tc-don-3" class="don-hang-tc-chip don-hang-tc-c3">#MAM0824 · Hoàn thành</label>
+      </div>
+    </section>
+
+    <!-- Kết quả đơn #MAM0826 -->
+    <section class="don-hang-tc-ket-qua don-hang-tc-kq1">
+      <div class="don-hang-don-dau">
+        <div><strong>Đơn hàng #MAM0826</strong> · 24/12/2026 10:30</div>
+        <span class="don-hang-nhan-vang">Đang chuẩn bị · 20–30 phút</span>
+      </div>
+      <div class="don-hang-tc-buoc">
+        <div class="don-hang-tc-o-buoc don-hang-tc-xong"><strong>1. Đã xác nhận</strong>10:30 · Quán nhận đơn</div>
+        <div class="don-hang-tc-o-buoc don-hang-tc-dang"><strong>2. Đang chuẩn bị</strong>10:35 · Đang làm món</div>
+        <div class="don-hang-tc-o-buoc"><strong>3. Đang giao</strong>Chờ tài xế nhận món</div>
+        <div class="don-hang-tc-o-buoc"><strong>4. Giao thành công</strong>Chờ xác nhận</div>
+      </div>
+      <p><strong>Món:</strong> 1 × Combo bò đôi · Măm! (79.000đ + phí giao 15.000đ = <strong>94.000đ</strong>)</p>
+      <p><strong>Giao đến:</strong> Nguyễn Minh Anh · 96A Trần Phú, Hà Đông (Cổng chính)</p>
+      <div class="don-hang-don-nut">
+        <a href="chi-tiet-don.html" class="nut nut-chinh">Xem chi tiết đơn →</a>
+        <a href="../trang-chu-dang-nhap (Hưng)/tro-chuyen-don-hang.html" class="nut nut-phu">Nhắn tin hỗ trợ</a>
+      </div>
+    </section>
+
+    <!-- Kết quả đơn #MAM0825 -->
+    <section class="don-hang-tc-ket-qua don-hang-tc-kq2">
+      <div class="don-hang-don-dau">
+        <div><strong>Đơn hàng #MAM0825</strong> · 23/12/2026 18:40</div>
+        <span class="don-hang-nhan-xanh">Hoàn thành</span>
+      </div>
+      <div class="don-hang-tc-buoc">
+        <div class="don-hang-tc-o-buoc don-hang-tc-xong"><strong>1. Đã xác nhận</strong>18:40</div>
+        <div class="don-hang-tc-o-buoc don-hang-tc-xong"><strong>2. Đã chuẩn bị</strong>18:52</div>
+        <div class="don-hang-tc-o-buoc don-hang-tc-xong"><strong>3. Đã giao hàng</strong>19:05</div>
+        <div class="don-hang-tc-o-buoc don-hang-tc-xong"><strong>4. Hoàn thành</strong>19:08</div>
+      </div>
+      <p><strong>Món:</strong> 1 × Gà giòn nguyên vị · Măm! (69.000đ + phí giao 15.000đ = <strong>84.000đ</strong>)</p>
+      <p><strong>Giao đến:</strong> Nguyễn Minh Anh · 96A Trần Phú, Hà Đông</p>
+      <div class="don-hang-don-nut">
+        <a href="../mon-va-gio-hang (Đức)/chi-tiet/ga-gion-nguyen-vi.html" class="nut nut-chinh">Đặt lại món này</a>
+        <a href="don-hang-cua-toi.html" class="nut nut-vien">Xem tất cả đơn</a>
+      </div>
+    </section>
+
+    <!-- Kết quả đơn #MAM0824 -->
+    <section class="don-hang-tc-ket-qua don-hang-tc-kq3">
+      <div class="don-hang-don-dau">
+        <div><strong>Đơn hàng #MAM0824</strong> · 22/12/2026 11:20</div>
+        <span class="don-hang-nhan-xanh">Hoàn thành</span>
+      </div>
+      <div class="don-hang-tc-buoc">
+        <div class="don-hang-tc-o-buoc don-hang-tc-xong"><strong>1. Đã xác nhận</strong>11:20</div>
+        <div class="don-hang-tc-o-buoc don-hang-tc-xong"><strong>2. Đã chuẩn bị</strong>11:30</div>
+        <div class="don-hang-tc-o-buoc don-hang-tc-xong"><strong>3. Đã giao hàng</strong>11:44</div>
+        <div class="don-hang-tc-o-buoc don-hang-tc-xong"><strong>4. Hoàn thành</strong>11:46</div>
+      </div>
+      <p><strong>Món:</strong> 1 × Burger gà giòn · Măm! (45.000đ + phí giao 15.000đ = <strong>60.000đ</strong>)</p>
+      <p><strong>Giao đến:</strong> Nguyễn Minh Anh · 96A Trần Phú, Hà Đông</p>
+      <div class="don-hang-don-nut">
+        <a href="../mon-va-gio-hang (Đức)/chi-tiet/burger-ga-gion.html" class="nut nut-chinh">Đặt lại món này</a>
+        <a href="don-hang-cua-toi.html" class="nut nut-vien">Xem tất cả đơn</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="gio-06" class="lop-phu gio-lop-phu">
+    <a href="#gio-dong" class="gio-nen-dong" title="Đóng giỏ hàng"></a>
+    <div class="hop-noi-trang gio-hop">
+      <div class="dau-hop-noi">
+        <h2>Giỏ hàng của bạn</h2>
+        <a href="#gio-dong" class="nut-dong-hop" title="Đóng giỏ hàng">×</a>
+      </div>
+      <p class="gio-trong-tieu-de">Bạn chưa chọn món nào.</p>
+      <p class="gio-trong-mo-ta">Chọn món trong thực đơn để thêm vào giỏ.</p>
+      <a href="../index.html" class="gio-nut-chinh gio-nut-day">Tiếp tục chọn món</a>
+    </div>
+  </div>
+  <script src="../js/du-lieu.js"></script>
+  <script src="../js/kho-luu-tru.js"></script>
+  <script src="../js/giao-dien.js"></script>
+  <script src="../js/ung-dung.js"></script>
+</body>
+</html>

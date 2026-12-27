@@ -1,0 +1,890 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tìm kiếm & lọc món / quán | Măm!</title>
+  <link rel="stylesheet" href="../css/chung.css">
+  <link rel="stylesheet" href="../css/trang-chu-dang-nhap (Hưng).css">
+</head>
+<body class="trang-chu-trang">
+  <div id="gio-dong" class="gio-neo-dong"></div>
+  <!-- Bộ radio ẩn lưu số lượng 0–5 cho từng món (giỏ hàng đa món thuần CSS) -->
+  <input type="radio" id="tc-m1-0" name="tc-m1" class="trang-chu-r-gio trang-chu-r-1-0" checked><input type="radio" id="tc-m1-1" name="tc-m1" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-1-1"><input type="radio" id="tc-m1-2" name="tc-m1" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-1-2"><input type="radio" id="tc-m1-3" name="tc-m1" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-1-3"><input type="radio" id="tc-m1-4" name="tc-m1" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-1-4"><input type="radio" id="tc-m1-5" name="tc-m1" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-1-5">
+  <input type="radio" id="tc-m2-0" name="tc-m2" class="trang-chu-r-gio trang-chu-r-2-0" checked><input type="radio" id="tc-m2-1" name="tc-m2" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-2-1"><input type="radio" id="tc-m2-2" name="tc-m2" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-2-2"><input type="radio" id="tc-m2-3" name="tc-m2" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-2-3"><input type="radio" id="tc-m2-4" name="tc-m2" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-2-4"><input type="radio" id="tc-m2-5" name="tc-m2" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-2-5">
+  <input type="radio" id="tc-m3-0" name="tc-m3" class="trang-chu-r-gio trang-chu-r-3-0" checked><input type="radio" id="tc-m3-1" name="tc-m3" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-3-1"><input type="radio" id="tc-m3-2" name="tc-m3" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-3-2"><input type="radio" id="tc-m3-3" name="tc-m3" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-3-3"><input type="radio" id="tc-m3-4" name="tc-m3" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-3-4"><input type="radio" id="tc-m3-5" name="tc-m3" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-3-5">
+  <input type="radio" id="tc-m4-0" name="tc-m4" class="trang-chu-r-gio trang-chu-r-4-0" checked><input type="radio" id="tc-m4-1" name="tc-m4" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-4-1"><input type="radio" id="tc-m4-2" name="tc-m4" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-4-2"><input type="radio" id="tc-m4-3" name="tc-m4" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-4-3"><input type="radio" id="tc-m4-4" name="tc-m4" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-4-4"><input type="radio" id="tc-m4-5" name="tc-m4" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-4-5">
+  <input type="radio" id="tc-m5-0" name="tc-m5" class="trang-chu-r-gio trang-chu-r-5-0" checked><input type="radio" id="tc-m5-1" name="tc-m5" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-5-1"><input type="radio" id="tc-m5-2" name="tc-m5" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-5-2"><input type="radio" id="tc-m5-3" name="tc-m5" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-5-3"><input type="radio" id="tc-m5-4" name="tc-m5" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-5-4"><input type="radio" id="tc-m5-5" name="tc-m5" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-5-5">
+  <input type="radio" id="tc-m6-0" name="tc-m6" class="trang-chu-r-gio trang-chu-r-6-0" checked><input type="radio" id="tc-m6-1" name="tc-m6" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-6-1"><input type="radio" id="tc-m6-2" name="tc-m6" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-6-2"><input type="radio" id="tc-m6-3" name="tc-m6" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-6-3"><input type="radio" id="tc-m6-4" name="tc-m6" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-6-4"><input type="radio" id="tc-m6-5" name="tc-m6" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-6-5">
+  <input type="radio" id="tc-m7-0" name="tc-m7" class="trang-chu-r-gio trang-chu-r-7-0" checked><input type="radio" id="tc-m7-1" name="tc-m7" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-7-1"><input type="radio" id="tc-m7-2" name="tc-m7" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-7-2"><input type="radio" id="tc-m7-3" name="tc-m7" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-7-3"><input type="radio" id="tc-m7-4" name="tc-m7" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-7-4"><input type="radio" id="tc-m7-5" name="tc-m7" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-7-5">
+  <input type="radio" id="tc-m8-0" name="tc-m8" class="trang-chu-r-gio trang-chu-r-8-0" checked><input type="radio" id="tc-m8-1" name="tc-m8" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-8-1"><input type="radio" id="tc-m8-2" name="tc-m8" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-8-2"><input type="radio" id="tc-m8-3" name="tc-m8" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-8-3"><input type="radio" id="tc-m8-4" name="tc-m8" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-8-4"><input type="radio" id="tc-m8-5" name="tc-m8" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-8-5">
+  <input type="radio" id="tc-m9-0" name="tc-m9" class="trang-chu-r-gio trang-chu-r-9-0" checked><input type="radio" id="tc-m9-1" name="tc-m9" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-9-1"><input type="radio" id="tc-m9-2" name="tc-m9" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-9-2"><input type="radio" id="tc-m9-3" name="tc-m9" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-9-3"><input type="radio" id="tc-m9-4" name="tc-m9" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-9-4"><input type="radio" id="tc-m9-5" name="tc-m9" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-9-5">
+  <input type="radio" id="tc-m10-0" name="tc-m10" class="trang-chu-r-gio trang-chu-r-10-0" checked><input type="radio" id="tc-m10-1" name="tc-m10" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-10-1"><input type="radio" id="tc-m10-2" name="tc-m10" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-10-2"><input type="radio" id="tc-m10-3" name="tc-m10" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-10-3"><input type="radio" id="tc-m10-4" name="tc-m10" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-10-4"><input type="radio" id="tc-m10-5" name="tc-m10" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-10-5">
+  <input type="radio" id="tc-m11-0" name="tc-m11" class="trang-chu-r-gio trang-chu-r-11-0" checked><input type="radio" id="tc-m11-1" name="tc-m11" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-11-1"><input type="radio" id="tc-m11-2" name="tc-m11" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-11-2"><input type="radio" id="tc-m11-3" name="tc-m11" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-11-3"><input type="radio" id="tc-m11-4" name="tc-m11" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-11-4"><input type="radio" id="tc-m11-5" name="tc-m11" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-11-5">
+  <input type="radio" id="tc-m12-0" name="tc-m12" class="trang-chu-r-gio trang-chu-r-12-0" checked><input type="radio" id="tc-m12-1" name="tc-m12" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-12-1"><input type="radio" id="tc-m12-2" name="tc-m12" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-12-2"><input type="radio" id="tc-m12-3" name="tc-m12" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-12-3"><input type="radio" id="tc-m12-4" name="tc-m12" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-12-4"><input type="radio" id="tc-m12-5" name="tc-m12" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-12-5">
+  <input type="radio" id="tc-m13-0" name="tc-m13" class="trang-chu-r-gio trang-chu-r-13-0" checked><input type="radio" id="tc-m13-1" name="tc-m13" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-13-1"><input type="radio" id="tc-m13-2" name="tc-m13" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-13-2"><input type="radio" id="tc-m13-3" name="tc-m13" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-13-3"><input type="radio" id="tc-m13-4" name="tc-m13" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-13-4"><input type="radio" id="tc-m13-5" name="tc-m13" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-13-5">
+  <input type="radio" id="tc-m14-0" name="tc-m14" class="trang-chu-r-gio trang-chu-r-14-0" checked><input type="radio" id="tc-m14-1" name="tc-m14" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-14-1"><input type="radio" id="tc-m14-2" name="tc-m14" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-14-2"><input type="radio" id="tc-m14-3" name="tc-m14" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-14-3"><input type="radio" id="tc-m14-4" name="tc-m14" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-14-4"><input type="radio" id="tc-m14-5" name="tc-m14" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-14-5">
+  <input type="radio" id="tc-m15-0" name="tc-m15" class="trang-chu-r-gio trang-chu-r-15-0" checked><input type="radio" id="tc-m15-1" name="tc-m15" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-15-1"><input type="radio" id="tc-m15-2" name="tc-m15" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-15-2"><input type="radio" id="tc-m15-3" name="tc-m15" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-15-3"><input type="radio" id="tc-m15-4" name="tc-m15" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-15-4"><input type="radio" id="tc-m15-5" name="tc-m15" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-15-5">
+  <input type="radio" id="tc-m16-0" name="tc-m16" class="trang-chu-r-gio trang-chu-r-16-0" checked><input type="radio" id="tc-m16-1" name="tc-m16" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-16-1"><input type="radio" id="tc-m16-2" name="tc-m16" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-16-2"><input type="radio" id="tc-m16-3" name="tc-m16" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-16-3"><input type="radio" id="tc-m16-4" name="tc-m16" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-16-4"><input type="radio" id="tc-m16-5" name="tc-m16" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-16-5">
+  <input type="radio" id="tc-m17-0" name="tc-m17" class="trang-chu-r-gio trang-chu-r-17-0" checked><input type="radio" id="tc-m17-1" name="tc-m17" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-17-1"><input type="radio" id="tc-m17-2" name="tc-m17" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-17-2"><input type="radio" id="tc-m17-3" name="tc-m17" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-17-3"><input type="radio" id="tc-m17-4" name="tc-m17" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-17-4"><input type="radio" id="tc-m17-5" name="tc-m17" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-17-5">
+  <input type="radio" id="tc-m18-0" name="tc-m18" class="trang-chu-r-gio trang-chu-r-18-0" checked><input type="radio" id="tc-m18-1" name="tc-m18" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-18-1"><input type="radio" id="tc-m18-2" name="tc-m18" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-18-2"><input type="radio" id="tc-m18-3" name="tc-m18" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-18-3"><input type="radio" id="tc-m18-4" name="tc-m18" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-18-4"><input type="radio" id="tc-m18-5" name="tc-m18" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-18-5">
+  <input type="radio" id="tc-m19-0" name="tc-m19" class="trang-chu-r-gio trang-chu-r-19-0" checked><input type="radio" id="tc-m19-1" name="tc-m19" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-19-1"><input type="radio" id="tc-m19-2" name="tc-m19" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-19-2"><input type="radio" id="tc-m19-3" name="tc-m19" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-19-3"><input type="radio" id="tc-m19-4" name="tc-m19" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-19-4"><input type="radio" id="tc-m19-5" name="tc-m19" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-19-5">
+  <input type="radio" id="tc-m20-0" name="tc-m20" class="trang-chu-r-gio trang-chu-r-20-0" checked><input type="radio" id="tc-m20-1" name="tc-m20" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-20-1"><input type="radio" id="tc-m20-2" name="tc-m20" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-20-2"><input type="radio" id="tc-m20-3" name="tc-m20" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-20-3"><input type="radio" id="tc-m20-4" name="tc-m20" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-20-4"><input type="radio" id="tc-m20-5" name="tc-m20" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-20-5">
+  <input type="radio" id="tc-m21-0" name="tc-m21" class="trang-chu-r-gio trang-chu-r-21-0" checked><input type="radio" id="tc-m21-1" name="tc-m21" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-21-1"><input type="radio" id="tc-m21-2" name="tc-m21" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-21-2"><input type="radio" id="tc-m21-3" name="tc-m21" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-21-3"><input type="radio" id="tc-m21-4" name="tc-m21" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-21-4"><input type="radio" id="tc-m21-5" name="tc-m21" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-21-5">
+  <input type="radio" id="tc-m22-0" name="tc-m22" class="trang-chu-r-gio trang-chu-r-22-0" checked><input type="radio" id="tc-m22-1" name="tc-m22" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-22-1"><input type="radio" id="tc-m22-2" name="tc-m22" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-22-2"><input type="radio" id="tc-m22-3" name="tc-m22" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-22-3"><input type="radio" id="tc-m22-4" name="tc-m22" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-22-4"><input type="radio" id="tc-m22-5" name="tc-m22" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-22-5">
+  <input type="radio" id="tc-m23-0" name="tc-m23" class="trang-chu-r-gio trang-chu-r-23-0" checked><input type="radio" id="tc-m23-1" name="tc-m23" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-23-1"><input type="radio" id="tc-m23-2" name="tc-m23" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-23-2"><input type="radio" id="tc-m23-3" name="tc-m23" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-23-3"><input type="radio" id="tc-m23-4" name="tc-m23" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-23-4"><input type="radio" id="tc-m23-5" name="tc-m23" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-23-5">
+  <input type="radio" id="tc-m24-0" name="tc-m24" class="trang-chu-r-gio trang-chu-r-24-0" checked><input type="radio" id="tc-m24-1" name="tc-m24" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-24-1"><input type="radio" id="tc-m24-2" name="tc-m24" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-24-2"><input type="radio" id="tc-m24-3" name="tc-m24" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-24-3"><input type="radio" id="tc-m24-4" name="tc-m24" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-24-4"><input type="radio" id="tc-m24-5" name="tc-m24" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-24-5">
+  <input type="radio" id="tc-m25-0" name="tc-m25" class="trang-chu-r-gio trang-chu-r-25-0" checked><input type="radio" id="tc-m25-1" name="tc-m25" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-25-1"><input type="radio" id="tc-m25-2" name="tc-m25" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-25-2"><input type="radio" id="tc-m25-3" name="tc-m25" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-25-3"><input type="radio" id="tc-m25-4" name="tc-m25" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-25-4"><input type="radio" id="tc-m25-5" name="tc-m25" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-25-5">
+  <input type="radio" id="tc-m26-0" name="tc-m26" class="trang-chu-r-gio trang-chu-r-26-0" checked><input type="radio" id="tc-m26-1" name="tc-m26" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-26-1"><input type="radio" id="tc-m26-2" name="tc-m26" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-26-2"><input type="radio" id="tc-m26-3" name="tc-m26" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-26-3"><input type="radio" id="tc-m26-4" name="tc-m26" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-26-4"><input type="radio" id="tc-m26-5" name="tc-m26" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-26-5">
+  <input type="radio" id="tc-m27-0" name="tc-m27" class="trang-chu-r-gio trang-chu-r-27-0" checked><input type="radio" id="tc-m27-1" name="tc-m27" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-27-1"><input type="radio" id="tc-m27-2" name="tc-m27" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-27-2"><input type="radio" id="tc-m27-3" name="tc-m27" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-27-3"><input type="radio" id="tc-m27-4" name="tc-m27" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-27-4"><input type="radio" id="tc-m27-5" name="tc-m27" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-27-5">
+  <input type="radio" id="tc-m28-0" name="tc-m28" class="trang-chu-r-gio trang-chu-r-28-0" checked><input type="radio" id="tc-m28-1" name="tc-m28" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-28-1"><input type="radio" id="tc-m28-2" name="tc-m28" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-28-2"><input type="radio" id="tc-m28-3" name="tc-m28" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-28-3"><input type="radio" id="tc-m28-4" name="tc-m28" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-28-4"><input type="radio" id="tc-m28-5" name="tc-m28" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-28-5">
+  <input type="radio" id="tc-m29-0" name="tc-m29" class="trang-chu-r-gio trang-chu-r-29-0" checked><input type="radio" id="tc-m29-1" name="tc-m29" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-29-1"><input type="radio" id="tc-m29-2" name="tc-m29" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-29-2"><input type="radio" id="tc-m29-3" name="tc-m29" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-29-3"><input type="radio" id="tc-m29-4" name="tc-m29" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-29-4"><input type="radio" id="tc-m29-5" name="tc-m29" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-29-5">
+  <input type="radio" id="tc-m30-0" name="tc-m30" class="trang-chu-r-gio trang-chu-r-30-0" checked><input type="radio" id="tc-m30-1" name="tc-m30" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-30-1"><input type="radio" id="tc-m30-2" name="tc-m30" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-30-2"><input type="radio" id="tc-m30-3" name="tc-m30" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-30-3"><input type="radio" id="tc-m30-4" name="tc-m30" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-30-4"><input type="radio" id="tc-m30-5" name="tc-m30" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-30-5">
+  <input type="radio" id="tc-m31-0" name="tc-m31" class="trang-chu-r-gio trang-chu-r-31-0" checked><input type="radio" id="tc-m31-1" name="tc-m31" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-31-1"><input type="radio" id="tc-m31-2" name="tc-m31" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-31-2"><input type="radio" id="tc-m31-3" name="tc-m31" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-31-3"><input type="radio" id="tc-m31-4" name="tc-m31" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-31-4"><input type="radio" id="tc-m31-5" name="tc-m31" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-31-5">
+  <input type="radio" id="tc-m32-0" name="tc-m32" class="trang-chu-r-gio trang-chu-r-32-0" checked><input type="radio" id="tc-m32-1" name="tc-m32" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-32-1"><input type="radio" id="tc-m32-2" name="tc-m32" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-32-2"><input type="radio" id="tc-m32-3" name="tc-m32" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-32-3"><input type="radio" id="tc-m32-4" name="tc-m32" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-32-4"><input type="radio" id="tc-m32-5" name="tc-m32" class="trang-chu-r-gio trang-chu-r-co trang-chu-r-32-5">
+
+
+
+  <header class="dau-trang" data-frame="02">
+    <div class="khung dau-trang-noi-dung">
+      <div class="dau-trang-trai">
+        <a class="logo-mam" href="../index.html"><img src="../images/dung-chung/logo-mam-trang.png" alt="Măm!"></a>
+        <a class="o-dia-chi" href="../tai-khoan (Hiệu)/chon-dia-chi.html">
+          <img src="../images/tai-khoan/ghim-a.svg" alt="">
+          <span>Giao đến<strong>96A Trần Phú, Hà Đông</strong></span>
+          <img src="../images/tai-khoan/xuong-trang.svg" alt="">
+        </a>
+      </div>
+      <a class="o-tim-kiem" href="../index.html">
+        <img src="../images/dung-chung/tim-a.svg" alt="">
+        <span>Chọn món hoặc quán bên dưới</span>
+        <img src="../images/dung-chung/dong.svg" alt="">
+      </a>
+      <nav class="nhom-phai-header">
+        <a class="link-header" href="dang-nhap.html"><img src="../images/tai-khoan/dang-nhap-trang.svg" alt="">Đăng nhập</a>
+        <a class="link-header" data-muc="don" href="../don-va-thanh-toan (Dũng)/don-hang-cua-toi.html"><img src="../images/dat-hang/don-a.svg" alt="">Đơn hàng</a>
+        <a class="nut-gio-header" href="#gio-06"><img src="../images/dat-hang/gio.svg" alt=""><span>Giỏ hàng</span><span class="so-luong-gio trang-chu-dem-gio"></span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="trang-chu-khung trang-chu-tim">
+  <form>
+    <!-- Hai nhóm radio đứng trước danh sách để CSS lọc đồng thời -->
+    <input class="an-di trang-chu-m0" type="radio" name="m" id="tc-m0" checked>
+    <input class="an-di trang-chu-m1" type="radio" name="m" id="tc-m1">
+    <input class="an-di trang-chu-m2" type="radio" name="m" id="tc-m2">
+    <input class="an-di trang-chu-m3" type="radio" name="m" id="tc-m3">
+    <input class="an-di trang-chu-m4" type="radio" name="m" id="tc-m4">
+    <input class="an-di trang-chu-m5" type="radio" name="m" id="tc-m5">
+    <input class="an-di trang-chu-q0" type="radio" name="q" id="tc-q0" checked>
+    <input class="an-di trang-chu-q1" type="radio" name="q" id="tc-q1">
+    <input class="an-di trang-chu-q2" type="radio" name="q" id="tc-q2">
+    <input class="an-di trang-chu-q3" type="radio" name="q" id="tc-q3">
+    <input class="an-di trang-chu-q4" type="radio" name="q" id="tc-q4">
+    <input class="an-di trang-chu-q5" type="radio" name="q" id="tc-q5">
+    <div class="trang-chu-bo-cuc">
+      <aside class="trang-chu-cot">
+        <h2>Danh mục</h2>
+        <label class="trang-chu-chon-m0" for="tc-m0">Tất cả<span>32</span></label>
+        <label class="trang-chu-chon-m1" for="tc-m1">Combo<span>6</span></label>
+        <label class="trang-chu-chon-m2" for="tc-m2">Burger<span>7</span></label>
+        <label class="trang-chu-chon-m3" for="tc-m3">Gà rán<span>6</span></label>
+        <label class="trang-chu-chon-m4" for="tc-m4">Ăn kèm<span>6</span></label>
+        <label class="trang-chu-chon-m5" for="tc-m5">Đồ uống<span>7</span></label>
+        <hr>
+        <h3>Khuyến mãi</h3>
+        <a class="trang-chu-ma" href="../mon-va-gio-hang (Đức)/khuyen-mai.html">Giảm 20.000đ<span>Combo từ 149.000đ</span>Xem ưu đãi  →</a>
+        <a class="trang-chu-link-yeu-thich" href="yeu-thich.html">♥ Xem món yêu thích</a>
+      </aside>
+      <section class="trang-chu-ket-qua">
+        <button type="reset">Xóa bộ lọc</button>
+        <h1>Khám phá thực đơn</h1>
+        <div class="trang-chu-dem"><span class="trang-chu-dem-0-0">32 món</span><span class="trang-chu-dem-0-1">12 món</span><span class="trang-chu-dem-0-2">5 món</span><span class="trang-chu-dem-0-3">5 món</span><span class="trang-chu-dem-0-4">5 món</span><span class="trang-chu-dem-0-5">5 món</span><span class="trang-chu-dem-1-0">6 món</span><span class="trang-chu-dem-1-1">2 món</span><span class="trang-chu-dem-1-2">1 món</span><span class="trang-chu-dem-1-3">1 món</span><span class="trang-chu-dem-1-4">1 món</span><span class="trang-chu-dem-1-5">1 món</span><span class="trang-chu-dem-2-0">7 món</span><span class="trang-chu-dem-2-1">3 món</span><span class="trang-chu-dem-2-2">1 món</span><span class="trang-chu-dem-2-3">1 món</span><span class="trang-chu-dem-2-4">1 món</span><span class="trang-chu-dem-2-5">1 món</span><span class="trang-chu-dem-3-0">6 món</span><span class="trang-chu-dem-3-1">2 món</span><span class="trang-chu-dem-3-2">1 món</span><span class="trang-chu-dem-3-3">1 món</span><span class="trang-chu-dem-3-4">1 món</span><span class="trang-chu-dem-3-5">1 món</span><span class="trang-chu-dem-4-0">6 món</span><span class="trang-chu-dem-4-1">2 món</span><span class="trang-chu-dem-4-2">1 món</span><span class="trang-chu-dem-4-3">1 món</span><span class="trang-chu-dem-4-4">1 món</span><span class="trang-chu-dem-4-5">1 món</span><span class="trang-chu-dem-5-0">7 món</span><span class="trang-chu-dem-5-1">3 món</span><span class="trang-chu-dem-5-2">1 món</span><span class="trang-chu-dem-5-3">1 món</span><span class="trang-chu-dem-5-4">1 món</span><span class="trang-chu-dem-5-5">1 món</span></div>
+        <nav class="trang-chu-quan">
+        <label class="trang-chu-chon-q0" for="tc-q0">Tất cả quán</label>
+        <label class="trang-chu-chon-q1" for="tc-q1">Măm!</label>
+        <label class="trang-chu-chon-q2" for="tc-q2">KFC</label>
+        <label class="trang-chu-chon-q3" for="tc-q3">McDonald’s</label>
+        <label class="trang-chu-chon-q4" for="tc-q4">Burger King</label>
+        <label class="trang-chu-chon-q5" for="tc-q5">Jollibee</label>
+        </nav>
+        <!-- Tim và nút đặt hàng độc lập với liên kết chi tiết -->
+        <div class="trang-chu-luoi">
+        <article class="trang-chu-the-mon trang-chu-loai-2 trang-chu-hang-2">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/kfc-burger-zinger.html" class="trang-chu-xem">
+            <img src="../images/mon-an/01-kfc-burger-zinger.jpg" alt="Burger Zinger · KFC">
+            <span class="trang-chu-ban-chay">Bán chạy</span><h3>Burger Zinger</h3>
+            <div class="trang-chu-gia">59.000đ<span>KFC</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-0" class="an-di trang-chu-thich">
+          <label for="tc-tim-0" aria-label="Yêu thích Burger Zinger"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-13-0" for="tc-m13-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-13-1" for="tc-m13-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-13-2" for="tc-m13-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-13-3" for="tc-m13-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-13-4" for="tc-m13-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-13-5" for="tc-m13-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-2 trang-chu-hang-3">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/mcdonalds-burger-big-mac.html" class="trang-chu-xem">
+            <img src="../images/mon-an/02-mcdonalds-burger-big-mac.jpg" alt="Burger Big Mac · McDonald’s">
+            <h3>Burger Big Mac</h3>
+            <div class="trang-chu-gia">79.000đ<span>McDonald’s</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-1" class="an-di trang-chu-thich">
+          <label for="tc-tim-1" aria-label="Yêu thích Burger Big Mac"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-14-0" for="tc-m14-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-14-1" for="tc-m14-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-14-2" for="tc-m14-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-14-3" for="tc-m14-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-14-4" for="tc-m14-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-14-5" for="tc-m14-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-2 trang-chu-hang-4">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/burger-king-burger-whopper.html" class="trang-chu-xem">
+            <img src="../images/mon-an/03-burger-king-burger-whopper.jpg" alt="Burger Whopper · Burger King">
+            <h3>Burger Whopper</h3>
+            <div class="trang-chu-gia">119.000đ<span>Burger King</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-2" class="an-di trang-chu-thich">
+          <label for="tc-tim-2" aria-label="Yêu thích Burger Whopper"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-15-0" for="tc-m15-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-15-1" for="tc-m15-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-15-2" for="tc-m15-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-15-3" for="tc-m15-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-15-4" for="tc-m15-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-15-5" for="tc-m15-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-2 trang-chu-hang-5">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/jollibee-burger-ga-gion.html" class="trang-chu-xem">
+            <img src="../images/mon-an/04-jollibee-burger-ga-gion.jpg" alt="Burger gà giòn · Jollibee">
+            <h3>Burger gà giòn</h3>
+            <div class="trang-chu-gia">39.000đ<span>Jollibee</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-3" class="an-di trang-chu-thich">
+          <label for="tc-tim-3" aria-label="Yêu thích Burger gà giòn"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-16-0" for="tc-m16-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-16-1" for="tc-m16-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-16-2" for="tc-m16-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-16-3" for="tc-m16-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-16-4" for="tc-m16-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-16-5" for="tc-m16-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-3 trang-chu-hang-2">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/kfc-canh-ga-hot-wings.html" class="trang-chu-xem">
+            <img src="../images/mon-an/05-kfc-canh-ga-hot-wings.jpg" alt="Cánh gà Hot Wings · KFC" loading="lazy" decoding="async">
+            <h3>Cánh gà Hot Wings</h3>
+            <div class="trang-chu-gia">55.000đ<span>KFC</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-4" class="an-di trang-chu-thich">
+          <label for="tc-tim-4" aria-label="Yêu thích Cánh gà Hot Wings"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-17-0" for="tc-m17-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-17-1" for="tc-m17-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-17-2" for="tc-m17-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-17-3" for="tc-m17-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-17-4" for="tc-m17-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-17-5" for="tc-m17-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-3 trang-chu-hang-3">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/mcdonalds-ga-ran-gion-cay.html" class="trang-chu-xem">
+            <img src="../images/mon-an/06-mcdonalds-ga-ran-gion-cay.jpg" alt="Gà rán giòn cay · McDonald’s" loading="lazy" decoding="async">
+            <span class="trang-chu-ban-chay">Bán chạy</span><h3>Gà rán giòn cay</h3>
+            <div class="trang-chu-gia">69.000đ<span>McDonald’s</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-5" class="an-di trang-chu-thich">
+          <label for="tc-tim-5" aria-label="Yêu thích Gà rán giòn cay"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-18-0" for="tc-m18-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-18-1" for="tc-m18-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-18-2" for="tc-m18-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-18-3" for="tc-m18-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-18-4" for="tc-m18-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-18-5" for="tc-m18-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-3 trang-chu-hang-4">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/burger-king-canh-ga-chien-gion.html" class="trang-chu-xem">
+            <img src="../images/mon-an/07-burger-king-canh-ga-chien-gion.jpg" alt="Cánh gà chiên giòn · Burger King" loading="lazy" decoding="async">
+            <h3>Cánh gà chiên giòn</h3>
+            <div class="trang-chu-gia">65.000đ<span>Burger King</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-6" class="an-di trang-chu-thich">
+          <label for="tc-tim-6" aria-label="Yêu thích Cánh gà chiên giòn"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-19-0" for="tc-m19-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-19-1" for="tc-m19-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-19-2" for="tc-m19-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-19-3" for="tc-m19-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-19-4" for="tc-m19-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-19-5" for="tc-m19-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-3 trang-chu-hang-5">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/jollibee-ga-xot-cay.html" class="trang-chu-xem">
+            <img src="../images/mon-an/08-jollibee-ga-xot-cay.jpg" alt="Gà xốt cay · Jollibee" loading="lazy" decoding="async">
+            <h3>Gà xốt cay</h3>
+            <div class="trang-chu-gia">79.000đ<span>Jollibee</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-7" class="an-di trang-chu-thich">
+          <label for="tc-tim-7" aria-label="Yêu thích Gà xốt cay"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-20-0" for="tc-m20-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-20-1" for="tc-m20-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-20-2" for="tc-m20-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-20-3" for="tc-m20-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-20-4" for="tc-m20-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-20-5" for="tc-m20-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-1 trang-chu-hang-2">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/kfc-combo-zinger.html" class="trang-chu-xem">
+            <img src="../images/mon-an/09-kfc-combo-zinger.jpg" alt="Combo Zinger · KFC" loading="lazy" decoding="async">
+            <h3>Combo Zinger</h3>
+            <div class="trang-chu-gia">89.000đ<span>KFC</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-8" class="an-di trang-chu-thich">
+          <label for="tc-tim-8" aria-label="Yêu thích Combo Zinger"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-21-0" for="tc-m21-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-21-1" for="tc-m21-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-21-2" for="tc-m21-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-21-3" for="tc-m21-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-21-4" for="tc-m21-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-21-5" for="tc-m21-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-1 trang-chu-hang-3">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/mcdonalds-combo-big-mac.html" class="trang-chu-xem">
+            <img src="../images/mon-an/10-mcdonalds-combo-big-mac.jpg" alt="Combo Big Mac · McDonald’s" loading="lazy" decoding="async">
+            <span class="trang-chu-ban-chay">Bán chạy</span><h3>Combo Big Mac</h3>
+            <div class="trang-chu-gia">109.000đ<span>McDonald’s</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-9" class="an-di trang-chu-thich">
+          <label for="tc-tim-9" aria-label="Yêu thích Combo Big Mac"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-22-0" for="tc-m22-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-22-1" for="tc-m22-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-22-2" for="tc-m22-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-22-3" for="tc-m22-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-22-4" for="tc-m22-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-22-5" for="tc-m22-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-1 trang-chu-hang-4">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/burger-king-combo-whopper.html" class="trang-chu-xem">
+            <img src="../images/mon-an/11-burger-king-combo-whopper.jpg" alt="Combo Whopper · Burger King" loading="lazy" decoding="async">
+            <h3>Combo Whopper</h3>
+            <div class="trang-chu-gia">154.000đ<span>Burger King</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-10" class="an-di trang-chu-thich">
+          <label for="tc-tim-10" aria-label="Yêu thích Combo Whopper"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-23-0" for="tc-m23-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-23-1" for="tc-m23-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-23-2" for="tc-m23-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-23-3" for="tc-m23-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-23-4" for="tc-m23-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-23-5" for="tc-m23-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-1 trang-chu-hang-5">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/jollibee-combo-burger-ga.html" class="trang-chu-xem">
+            <img src="../images/mon-an/12-jollibee-combo-burger-ga.jpg" alt="Combo burger gà · Jollibee" loading="lazy" decoding="async">
+            <h3>Combo burger gà</h3>
+            <div class="trang-chu-gia">85.000đ<span>Jollibee</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-11" class="an-di trang-chu-thich">
+          <label for="tc-tim-11" aria-label="Yêu thích Combo burger gà"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-24-0" for="tc-m24-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-24-1" for="tc-m24-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-24-2" for="tc-m24-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-24-3" for="tc-m24-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-24-4" for="tc-m24-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-24-5" for="tc-m24-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-4 trang-chu-hang-3">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/mcdonalds-ga-vien-mcnuggets.html" class="trang-chu-xem">
+            <img src="../images/mon-an/13-mcdonalds-ga-vien-mcnuggets.jpg" alt="Gà viên McNuggets · McDonald’s" loading="lazy" decoding="async">
+            <h3>Gà viên McNuggets</h3>
+            <div class="trang-chu-gia">59.000đ<span>McDonald’s</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-12" class="an-di trang-chu-thich">
+          <label for="tc-tim-12" aria-label="Yêu thích Gà viên McNuggets"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-25-0" for="tc-m25-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-25-1" for="tc-m25-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-25-2" for="tc-m25-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-25-3" for="tc-m25-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-25-4" for="tc-m25-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-25-5" for="tc-m25-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-4 trang-chu-hang-4">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/burger-king-hanh-tay-chien-vong.html" class="trang-chu-xem">
+            <img src="../images/mon-an/14-burger-king-hanh-tay-chien-vong.jpg" alt="Hành tây chiên vòng · Burger King" loading="lazy" decoding="async">
+            <h3>Hành tây chiên vòng</h3>
+            <div class="trang-chu-gia">39.000đ<span>Burger King</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-13" class="an-di trang-chu-thich">
+          <label for="tc-tim-13" aria-label="Yêu thích Hành tây chiên vòng"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-26-0" for="tc-m26-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-26-1" for="tc-m26-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-26-2" for="tc-m26-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-26-3" for="tc-m26-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-26-4" for="tc-m26-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-26-5" for="tc-m26-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-4 trang-chu-hang-2">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/kfc-salad-bap-cai.html" class="trang-chu-xem">
+            <img src="../images/mon-an/15-kfc-salad-bap-cai.jpg" alt="Salad bắp cải · KFC" loading="lazy" decoding="async">
+            <h3>Salad bắp cải</h3>
+            <div class="trang-chu-gia">22.000đ<span>KFC</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-14" class="an-di trang-chu-thich">
+          <label for="tc-tim-14" aria-label="Yêu thích Salad bắp cải"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-27-0" for="tc-m27-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-27-1" for="tc-m27-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-27-2" for="tc-m27-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-27-3" for="tc-m27-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-27-4" for="tc-m27-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-27-5" for="tc-m27-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-4 trang-chu-hang-5">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/jollibee-banh-xoai-dao.html" class="trang-chu-xem">
+            <img src="../images/mon-an/16-jollibee-banh-xoai-dao.jpg" alt="Bánh xoài đào · Jollibee" loading="lazy" decoding="async">
+            <h3>Bánh xoài đào</h3>
+            <div class="trang-chu-gia">20.000đ<span>Jollibee</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-15" class="an-di trang-chu-thich">
+          <label for="tc-tim-15" aria-label="Yêu thích Bánh xoài đào"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-28-0" for="tc-m28-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-28-1" for="tc-m28-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-28-2" for="tc-m28-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-28-3" for="tc-m28-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-28-4" for="tc-m28-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-28-5" for="tc-m28-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-5 trang-chu-hang-2">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/kfc-tra-dao.html" class="trang-chu-xem">
+            <img src="../images/mon-an/17-kfc-tra-dao.jpg" alt="Trà đào · KFC" loading="lazy" decoding="async">
+            <h3>Trà đào</h3>
+            <div class="trang-chu-gia">25.000đ<span>KFC</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-16" class="an-di trang-chu-thich">
+          <label for="tc-tim-16" aria-label="Yêu thích Trà đào"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-29-0" for="tc-m29-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-29-1" for="tc-m29-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-29-2" for="tc-m29-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-29-3" for="tc-m29-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-29-4" for="tc-m29-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-29-5" for="tc-m29-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-5 trang-chu-hang-5">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/jollibee-ca-cao-da.html" class="trang-chu-xem">
+            <img src="../images/mon-an/18-jollibee-ca-cao-da.jpg" alt="Ca cao đá · Jollibee" loading="lazy" decoding="async">
+            <h3>Ca cao đá</h3>
+            <div class="trang-chu-gia">25.000đ<span>Jollibee</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-17" class="an-di trang-chu-thich">
+          <label for="tc-tim-17" aria-label="Yêu thích Ca cao đá"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-30-0" for="tc-m30-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-30-1" for="tc-m30-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-30-2" for="tc-m30-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-30-3" for="tc-m30-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-30-4" for="tc-m30-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-30-5" for="tc-m30-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-5 trang-chu-hang-3">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/mcdonalds-ca-phe-den-da.html" class="trang-chu-xem">
+            <img src="../images/mon-an/19-mcdonalds-ca-phe-den-da.jpg" alt="Cà phê đen đá · McDonald’s" loading="lazy" decoding="async">
+            <h3>Cà phê đen đá</h3>
+            <div class="trang-chu-gia">29.000đ<span>McDonald’s</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-18" class="an-di trang-chu-thich">
+          <label for="tc-tim-18" aria-label="Yêu thích Cà phê đen đá"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-31-0" for="tc-m31-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-31-1" for="tc-m31-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-31-2" for="tc-m31-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-31-3" for="tc-m31-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-31-4" for="tc-m31-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-31-5" for="tc-m31-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-5 trang-chu-hang-4">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/burger-king-coca-cola.html" class="trang-chu-xem">
+            <img src="../images/mon-an/20-burger-king-coca-cola.jpg" alt="Coca-Cola · Burger King" loading="lazy" decoding="async">
+            <h3>Coca-Cola</h3>
+            <div class="trang-chu-gia">19.000đ<span>Burger King</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-19" class="an-di trang-chu-thich">
+          <label for="tc-tim-19" aria-label="Yêu thích Coca-Cola"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-32-0" for="tc-m32-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-32-1" for="tc-m32-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-32-2" for="tc-m32-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-32-3" for="tc-m32-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-32-4" for="tc-m32-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-32-5" for="tc-m32-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-1 trang-chu-hang-1">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/combo-bo-doi-tim-kiem.html" class="trang-chu-xem">
+            <img src="../images/mon-an/21-mam-combo-bo-doi.jpg" alt="Combo bò đôi · Măm!" loading="lazy" decoding="async">
+            <span class="trang-chu-ban-chay">Bán chạy</span><h3>Combo bò đôi</h3>
+            <div class="trang-chu-gia">79.000đ<span>Măm!</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-20" class="an-di trang-chu-thich">
+          <label for="tc-tim-20" aria-label="Yêu thích Combo bò đôi"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-1-0" for="tc-m1-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-1-1" for="tc-m1-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-1-2" for="tc-m1-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-1-3" for="tc-m1-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-1-4" for="tc-m1-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-1-5" for="tc-m1-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-3 trang-chu-hang-1">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/ga-gion-nguyen-vi.html" class="trang-chu-xem">
+            <img src="../images/mon-an/22-mam-ga-gion-nguyen-vi.jpg" alt="Gà giòn nguyên vị · Măm!" loading="lazy" decoding="async">
+            <h3>Gà giòn nguyên vị</h3>
+            <div class="trang-chu-gia">69.000đ<span>Măm!</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-21" class="an-di trang-chu-thich">
+          <label for="tc-tim-21" aria-label="Yêu thích Gà giòn nguyên vị"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-2-0" for="tc-m2-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-2-1" for="tc-m2-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-2-2" for="tc-m2-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-2-3" for="tc-m2-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-2-4" for="tc-m2-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-2-5" for="tc-m2-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-2 trang-chu-hang-1">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/burger-ga-gion.html" class="trang-chu-xem">
+            <img src="../images/mon-an/23-mam-burger-ga-gion.jpg" alt="Burger gà giòn · Măm!" loading="lazy" decoding="async">
+            <h3>Burger gà giòn</h3>
+            <div class="trang-chu-gia">45.000đ<span>Măm!</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-22" class="an-di trang-chu-thich">
+          <label for="tc-tim-22" aria-label="Yêu thích Burger gà giòn"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-3-0" for="tc-m3-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-3-1" for="tc-m3-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-3-2" for="tc-m3-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-3-3" for="tc-m3-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-3-4" for="tc-m3-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-3-5" for="tc-m3-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-4 trang-chu-hang-1">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/khoai-tay-phu-pho-mai.html" class="trang-chu-xem">
+            <img src="../images/mon-an/24-mam-khoai-tay-phu-pho-mai.jpg" alt="Khoai tây phủ phô mai · Măm!" loading="lazy" decoding="async">
+            <h3>Khoai tây phủ phô mai</h3>
+            <div class="trang-chu-gia">29.000đ<span>Măm!</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-23" class="an-di trang-chu-thich">
+          <label for="tc-tim-23" aria-label="Yêu thích Khoai tây phủ phô mai"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-4-0" for="tc-m4-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-4-1" for="tc-m4-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-4-2" for="tc-m4-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-4-3" for="tc-m4-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-4-4" for="tc-m4-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-4-5" for="tc-m4-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-2 trang-chu-hang-1">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/burger-bo-pho-mai.html" class="trang-chu-xem">
+            <img src="../images/mon-an/25-mam-burger-bo-pho-mai.jpg" alt="Burger bò phô mai · Măm!" loading="lazy" decoding="async">
+            <h3>Burger bò phô mai</h3>
+            <div class="trang-chu-gia">59.000đ<span>Măm!</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-24" class="an-di trang-chu-thich">
+          <label for="tc-tim-24" aria-label="Yêu thích Burger bò phô mai"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-5-0" for="tc-m5-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-5-1" for="tc-m5-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-5-2" for="tc-m5-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-5-3" for="tc-m5-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-5-4" for="tc-m5-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-5-5" for="tc-m5-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-3 trang-chu-hang-1">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/canh-ga-xot-cay.html" class="trang-chu-xem">
+            <img src="../images/mon-an/26-mam-canh-ga-xot-cay.jpg" alt="Cánh gà xốt cay · Măm!" loading="lazy" decoding="async">
+            <h3>Cánh gà xốt cay</h3>
+            <div class="trang-chu-gia">65.000đ<span>Măm!</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-25" class="an-di trang-chu-thich">
+          <label for="tc-tim-25" aria-label="Yêu thích Cánh gà xốt cay"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-6-0" for="tc-m6-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-6-1" for="tc-m6-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-6-2" for="tc-m6-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-6-3" for="tc-m6-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-6-4" for="tc-m6-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-6-5" for="tc-m6-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-1 trang-chu-hang-1">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/combo-ga-gion.html" class="trang-chu-xem">
+            <img src="../images/mon-an/27-mam-combo-ga-gion.jpg" alt="Combo gà giòn · Măm!" loading="lazy" decoding="async">
+            <h3>Combo gà giòn</h3>
+            <div class="trang-chu-gia">75.000đ<span>Măm!</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-26" class="an-di trang-chu-thich">
+          <label for="tc-tim-26" aria-label="Yêu thích Combo gà giòn"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-7-0" for="tc-m7-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-7-1" for="tc-m7-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-7-2" for="tc-m7-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-7-3" for="tc-m7-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-7-4" for="tc-m7-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-7-5" for="tc-m7-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-4 trang-chu-hang-1">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/pho-mai-que.html" class="trang-chu-xem">
+            <img src="../images/mon-an/28-mam-pho-mai-que.jpg" alt="Phô mai que · Măm!" loading="lazy" decoding="async">
+            <h3>Phô mai que</h3>
+            <div class="trang-chu-gia">35.000đ<span>Măm!</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-27" class="an-di trang-chu-thich">
+          <label for="tc-tim-27" aria-label="Yêu thích Phô mai que"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-8-0" for="tc-m8-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-8-1" for="tc-m8-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-8-2" for="tc-m8-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-8-3" for="tc-m8-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-8-4" for="tc-m8-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-8-5" for="tc-m8-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-2 trang-chu-hang-1">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/burger-rau-cu.html" class="trang-chu-xem">
+            <img src="../images/mon-an/29-mam-burger-rau-cu.jpg" alt="Burger rau củ · Măm!" loading="lazy" decoding="async">
+            <h3>Burger rau củ</h3>
+            <div class="trang-chu-gia">39.000đ<span>Măm!</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-28" class="an-di trang-chu-thich">
+          <label for="tc-tim-28" aria-label="Yêu thích Burger rau củ"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-9-0" for="tc-m9-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-9-1" for="tc-m9-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-9-2" for="tc-m9-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-9-3" for="tc-m9-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-9-4" for="tc-m9-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-9-5" for="tc-m9-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-5 trang-chu-hang-1">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/coca-da.html" class="trang-chu-xem">
+            <img src="../images/mon-an/30-mam-coca-da.jpg" alt="Coca đá · Măm!" loading="lazy" decoding="async">
+            <h3>Coca đá</h3>
+            <div class="trang-chu-gia">15.000đ<span>Măm!</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-29" class="an-di trang-chu-thich">
+          <label for="tc-tim-29" aria-label="Yêu thích Coca đá"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-10-0" for="tc-m10-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-10-1" for="tc-m10-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-10-2" for="tc-m10-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-10-3" for="tc-m10-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-10-4" for="tc-m10-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-10-5" for="tc-m10-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-5 trang-chu-hang-1">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/tra-dao-mam.html" class="trang-chu-xem">
+            <img src="../images/mon-an/31-mam-tra-dao.jpg" alt="Trà đào · Măm!" loading="lazy" decoding="async">
+            <h3>Trà đào</h3>
+            <div class="trang-chu-gia">25.000đ<span>Măm!</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-30" class="an-di trang-chu-thich">
+          <label for="tc-tim-30" aria-label="Yêu thích Trà đào"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-11-0" for="tc-m11-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-11-1" for="tc-m11-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-11-2" for="tc-m11-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-11-3" for="tc-m11-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-11-4" for="tc-m11-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-11-5" for="tc-m11-5">Đặt hàng</label>
+        </article>
+        <article class="trang-chu-the-mon trang-chu-loai-5 trang-chu-hang-1">
+          <a href="../mon-va-gio-hang (Đức)/chi-tiet/chanh-tuoi-bac-ha.html" class="trang-chu-xem">
+            <img src="../images/mon-an/32-mam-chanh-tuoi-bac-ha.jpg" alt="Chanh tươi bạc hà · Măm!" loading="lazy" decoding="async">
+            <h3>Chanh tươi bạc hà</h3>
+            <div class="trang-chu-gia">22.000đ<span>Măm!</span></div>
+            <div class="trang-chu-diem"><span>4,5 (2)</span>20–30 phút</div>
+          </a>
+          <input type="checkbox" id="tc-tim-31" class="an-di trang-chu-thich">
+          <label for="tc-tim-31" aria-label="Yêu thích Chanh tươi bạc hà"><img src="../images/dung-chung/yeu-thich.svg" alt=""><span class="trang-chu-do">♥</span></label>
+          <label class="trang-chu-dat trang-chu-dat-12-0" for="tc-m12-1">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-12-1" for="tc-m12-2">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-12-2" for="tc-m12-3">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-12-3" for="tc-m12-4">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-12-4" for="tc-m12-5">Đặt hàng</label><label class="trang-chu-dat trang-chu-dat-12-5" for="tc-m12-5">Đặt hàng</label>
+        </article>
+        </div>
+      </section>
+    </div>
+  </form>
+  </main>
+
+  <!-- Popup Giỏ hàng đa món thuần CSS (#gio-06): tăng/giảm số lượng 1–5 & tự cộng tổng tiền -->
+  <div id="gio-06" class="lop-phu gio-lop-phu">
+    <a href="#gio-dong" class="gio-nen-dong" title="Đóng giỏ hàng"></a>
+    <div class="hop-noi-trang gio-hop">
+      <div class="dau-hop-noi">
+        <h2>Giỏ hàng của bạn</h2>
+        <a href="#gio-dong" class="nut-dong-hop" title="Đóng giỏ hàng">×</a>
+      </div>
+      <div class="trang-chu-gio-trong">
+        <p class="gio-trong-tieu-de">Bạn chưa chọn món nào.</p>
+        <p class="gio-trong-mo-ta">Bấm nút + trên món ăn để thêm vào giỏ hàng.</p>
+        <a href="#gio-dong" class="gio-nut-chinh gio-nut-day">Tiếp tục chọn món</a>
+      </div>
+      <div class="trang-chu-gio-co-mon">
+        <div class="trang-chu-gio-ds">
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-1">
+            <img src="../images/mon-an/21-mam-combo-bo-doi.jpg" alt="Combo bò đôi" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Combo bò đôi</p>
+              <p class="gio-phu-mon">Măm!</p>
+              <div class="gio-hop-sl"><label for="tc-m1-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m1-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m1-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m1-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m1-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m1-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m1-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m1-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m1-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">79.000đ</span><span class="trang-chu-p trang-chu-p2">158.000đ</span><span class="trang-chu-p trang-chu-p3">237.000đ</span><span class="trang-chu-p trang-chu-p4">316.000đ</span><span class="trang-chu-p trang-chu-p5">395.000đ</span></span>
+              <label for="tc-m1-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-2">
+            <img src="../images/mon-an/22-mam-ga-gion-nguyen-vi.jpg" alt="Gà giòn nguyên vị" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Gà giòn nguyên vị</p>
+              <p class="gio-phu-mon">Măm!</p>
+              <div class="gio-hop-sl"><label for="tc-m2-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m2-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m2-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m2-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m2-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m2-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m2-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m2-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m2-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">69.000đ</span><span class="trang-chu-p trang-chu-p2">138.000đ</span><span class="trang-chu-p trang-chu-p3">207.000đ</span><span class="trang-chu-p trang-chu-p4">276.000đ</span><span class="trang-chu-p trang-chu-p5">345.000đ</span></span>
+              <label for="tc-m2-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-3">
+            <img src="../images/mon-an/23-mam-burger-ga-gion.jpg" alt="Burger gà giòn" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Burger gà giòn</p>
+              <p class="gio-phu-mon">Măm!</p>
+              <div class="gio-hop-sl"><label for="tc-m3-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m3-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m3-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m3-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m3-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m3-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m3-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m3-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m3-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">45.000đ</span><span class="trang-chu-p trang-chu-p2">90.000đ</span><span class="trang-chu-p trang-chu-p3">135.000đ</span><span class="trang-chu-p trang-chu-p4">180.000đ</span><span class="trang-chu-p trang-chu-p5">225.000đ</span></span>
+              <label for="tc-m3-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-4">
+            <img src="../images/mon-an/24-mam-khoai-tay-phu-pho-mai.jpg" alt="Khoai tây phủ phô mai" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Khoai tây phủ phô mai</p>
+              <p class="gio-phu-mon">Măm!</p>
+              <div class="gio-hop-sl"><label for="tc-m4-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m4-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m4-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m4-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m4-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m4-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m4-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m4-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m4-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">29.000đ</span><span class="trang-chu-p trang-chu-p2">58.000đ</span><span class="trang-chu-p trang-chu-p3">87.000đ</span><span class="trang-chu-p trang-chu-p4">116.000đ</span><span class="trang-chu-p trang-chu-p5">145.000đ</span></span>
+              <label for="tc-m4-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-5">
+            <img src="../images/mon-an/25-mam-burger-bo-pho-mai.jpg" alt="Burger bò phô mai" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Burger bò phô mai</p>
+              <p class="gio-phu-mon">Măm!</p>
+              <div class="gio-hop-sl"><label for="tc-m5-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m5-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m5-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m5-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m5-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m5-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m5-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m5-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m5-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">59.000đ</span><span class="trang-chu-p trang-chu-p2">118.000đ</span><span class="trang-chu-p trang-chu-p3">177.000đ</span><span class="trang-chu-p trang-chu-p4">236.000đ</span><span class="trang-chu-p trang-chu-p5">295.000đ</span></span>
+              <label for="tc-m5-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-6">
+            <img src="../images/mon-an/26-mam-canh-ga-xot-cay.jpg" alt="Cánh gà xốt cay" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Cánh gà xốt cay</p>
+              <p class="gio-phu-mon">Măm!</p>
+              <div class="gio-hop-sl"><label for="tc-m6-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m6-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m6-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m6-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m6-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m6-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m6-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m6-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m6-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">65.000đ</span><span class="trang-chu-p trang-chu-p2">130.000đ</span><span class="trang-chu-p trang-chu-p3">195.000đ</span><span class="trang-chu-p trang-chu-p4">260.000đ</span><span class="trang-chu-p trang-chu-p5">325.000đ</span></span>
+              <label for="tc-m6-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-7">
+            <img src="../images/mon-an/27-mam-combo-ga-gion.jpg" alt="Combo gà giòn" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Combo gà giòn</p>
+              <p class="gio-phu-mon">Măm!</p>
+              <div class="gio-hop-sl"><label for="tc-m7-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m7-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m7-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m7-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m7-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m7-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m7-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m7-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m7-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">75.000đ</span><span class="trang-chu-p trang-chu-p2">150.000đ</span><span class="trang-chu-p trang-chu-p3">225.000đ</span><span class="trang-chu-p trang-chu-p4">300.000đ</span><span class="trang-chu-p trang-chu-p5">375.000đ</span></span>
+              <label for="tc-m7-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-8">
+            <img src="../images/mon-an/28-mam-pho-mai-que.jpg" alt="Phô mai que" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Phô mai que</p>
+              <p class="gio-phu-mon">Măm!</p>
+              <div class="gio-hop-sl"><label for="tc-m8-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m8-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m8-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m8-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m8-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m8-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m8-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m8-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m8-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">35.000đ</span><span class="trang-chu-p trang-chu-p2">70.000đ</span><span class="trang-chu-p trang-chu-p3">105.000đ</span><span class="trang-chu-p trang-chu-p4">140.000đ</span><span class="trang-chu-p trang-chu-p5">175.000đ</span></span>
+              <label for="tc-m8-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-9">
+            <img src="../images/mon-an/29-mam-burger-rau-cu.jpg" alt="Burger rau củ" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Burger rau củ</p>
+              <p class="gio-phu-mon">Măm!</p>
+              <div class="gio-hop-sl"><label for="tc-m9-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m9-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m9-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m9-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m9-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m9-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m9-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m9-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m9-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">39.000đ</span><span class="trang-chu-p trang-chu-p2">78.000đ</span><span class="trang-chu-p trang-chu-p3">117.000đ</span><span class="trang-chu-p trang-chu-p4">156.000đ</span><span class="trang-chu-p trang-chu-p5">195.000đ</span></span>
+              <label for="tc-m9-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-10">
+            <img src="../images/mon-an/30-mam-coca-da.jpg" alt="Coca đá" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Coca đá</p>
+              <p class="gio-phu-mon">Măm!</p>
+              <div class="gio-hop-sl"><label for="tc-m10-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m10-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m10-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m10-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m10-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m10-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m10-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m10-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m10-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">15.000đ</span><span class="trang-chu-p trang-chu-p2">30.000đ</span><span class="trang-chu-p trang-chu-p3">45.000đ</span><span class="trang-chu-p trang-chu-p4">60.000đ</span><span class="trang-chu-p trang-chu-p5">75.000đ</span></span>
+              <label for="tc-m10-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-11">
+            <img src="../images/mon-an/31-mam-tra-dao.jpg" alt="Trà đào" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Trà đào</p>
+              <p class="gio-phu-mon">Măm!</p>
+              <div class="gio-hop-sl"><label for="tc-m11-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m11-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m11-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m11-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m11-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m11-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m11-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m11-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m11-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">25.000đ</span><span class="trang-chu-p trang-chu-p2">50.000đ</span><span class="trang-chu-p trang-chu-p3">75.000đ</span><span class="trang-chu-p trang-chu-p4">100.000đ</span><span class="trang-chu-p trang-chu-p5">125.000đ</span></span>
+              <label for="tc-m11-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-12">
+            <img src="../images/mon-an/32-mam-chanh-tuoi-bac-ha.jpg" alt="Chanh tươi bạc hà" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Chanh tươi bạc hà</p>
+              <p class="gio-phu-mon">Măm!</p>
+              <div class="gio-hop-sl"><label for="tc-m12-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m12-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m12-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m12-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m12-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m12-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m12-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m12-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m12-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">22.000đ</span><span class="trang-chu-p trang-chu-p2">44.000đ</span><span class="trang-chu-p trang-chu-p3">66.000đ</span><span class="trang-chu-p trang-chu-p4">88.000đ</span><span class="trang-chu-p trang-chu-p5">110.000đ</span></span>
+              <label for="tc-m12-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-13">
+            <img src="../images/mon-an/01-kfc-burger-zinger.jpg" alt="Burger Zinger" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Burger Zinger</p>
+              <p class="gio-phu-mon">KFC</p>
+              <div class="gio-hop-sl"><label for="tc-m13-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m13-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m13-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m13-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m13-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m13-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m13-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m13-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m13-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">59.000đ</span><span class="trang-chu-p trang-chu-p2">118.000đ</span><span class="trang-chu-p trang-chu-p3">177.000đ</span><span class="trang-chu-p trang-chu-p4">236.000đ</span><span class="trang-chu-p trang-chu-p5">295.000đ</span></span>
+              <label for="tc-m13-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-14">
+            <img src="../images/mon-an/02-mcdonalds-burger-big-mac.jpg" alt="Burger Big Mac" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Burger Big Mac</p>
+              <p class="gio-phu-mon">McDonald’s</p>
+              <div class="gio-hop-sl"><label for="tc-m14-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m14-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m14-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m14-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m14-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m14-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m14-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m14-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m14-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">79.000đ</span><span class="trang-chu-p trang-chu-p2">158.000đ</span><span class="trang-chu-p trang-chu-p3">237.000đ</span><span class="trang-chu-p trang-chu-p4">316.000đ</span><span class="trang-chu-p trang-chu-p5">395.000đ</span></span>
+              <label for="tc-m14-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-15">
+            <img src="../images/mon-an/03-burger-king-burger-whopper.jpg" alt="Burger Whopper" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Burger Whopper</p>
+              <p class="gio-phu-mon">Burger King</p>
+              <div class="gio-hop-sl"><label for="tc-m15-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m15-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m15-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m15-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m15-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m15-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m15-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m15-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m15-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">119.000đ</span><span class="trang-chu-p trang-chu-p2">238.000đ</span><span class="trang-chu-p trang-chu-p3">357.000đ</span><span class="trang-chu-p trang-chu-p4">476.000đ</span><span class="trang-chu-p trang-chu-p5">595.000đ</span></span>
+              <label for="tc-m15-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-16">
+            <img src="../images/mon-an/04-jollibee-burger-ga-gion.jpg" alt="Burger gà giòn" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Burger gà giòn</p>
+              <p class="gio-phu-mon">Jollibee</p>
+              <div class="gio-hop-sl"><label for="tc-m16-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m16-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m16-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m16-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m16-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m16-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m16-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m16-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m16-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">39.000đ</span><span class="trang-chu-p trang-chu-p2">78.000đ</span><span class="trang-chu-p trang-chu-p3">117.000đ</span><span class="trang-chu-p trang-chu-p4">156.000đ</span><span class="trang-chu-p trang-chu-p5">195.000đ</span></span>
+              <label for="tc-m16-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-17">
+            <img src="../images/mon-an/05-kfc-canh-ga-hot-wings.jpg" alt="Cánh gà Hot Wings" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Cánh gà Hot Wings</p>
+              <p class="gio-phu-mon">KFC</p>
+              <div class="gio-hop-sl"><label for="tc-m17-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m17-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m17-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m17-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m17-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m17-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m17-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m17-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m17-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">55.000đ</span><span class="trang-chu-p trang-chu-p2">110.000đ</span><span class="trang-chu-p trang-chu-p3">165.000đ</span><span class="trang-chu-p trang-chu-p4">220.000đ</span><span class="trang-chu-p trang-chu-p5">275.000đ</span></span>
+              <label for="tc-m17-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-18">
+            <img src="../images/mon-an/06-mcdonalds-ga-ran-gion-cay.jpg" alt="Gà rán giòn cay" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Gà rán giòn cay</p>
+              <p class="gio-phu-mon">McDonald’s</p>
+              <div class="gio-hop-sl"><label for="tc-m18-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m18-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m18-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m18-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m18-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m18-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m18-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m18-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m18-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">69.000đ</span><span class="trang-chu-p trang-chu-p2">138.000đ</span><span class="trang-chu-p trang-chu-p3">207.000đ</span><span class="trang-chu-p trang-chu-p4">276.000đ</span><span class="trang-chu-p trang-chu-p5">345.000đ</span></span>
+              <label for="tc-m18-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-19">
+            <img src="../images/mon-an/07-burger-king-canh-ga-chien-gion.jpg" alt="Cánh gà chiên giòn" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Cánh gà chiên giòn</p>
+              <p class="gio-phu-mon">Burger King</p>
+              <div class="gio-hop-sl"><label for="tc-m19-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m19-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m19-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m19-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m19-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m19-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m19-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m19-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m19-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">65.000đ</span><span class="trang-chu-p trang-chu-p2">130.000đ</span><span class="trang-chu-p trang-chu-p3">195.000đ</span><span class="trang-chu-p trang-chu-p4">260.000đ</span><span class="trang-chu-p trang-chu-p5">325.000đ</span></span>
+              <label for="tc-m19-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-20">
+            <img src="../images/mon-an/08-jollibee-ga-xot-cay.jpg" alt="Gà xốt cay" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Gà xốt cay</p>
+              <p class="gio-phu-mon">Jollibee</p>
+              <div class="gio-hop-sl"><label for="tc-m20-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m20-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m20-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m20-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m20-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m20-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m20-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m20-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m20-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">79.000đ</span><span class="trang-chu-p trang-chu-p2">158.000đ</span><span class="trang-chu-p trang-chu-p3">237.000đ</span><span class="trang-chu-p trang-chu-p4">316.000đ</span><span class="trang-chu-p trang-chu-p5">395.000đ</span></span>
+              <label for="tc-m20-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-21">
+            <img src="../images/mon-an/09-kfc-combo-zinger.jpg" alt="Combo Zinger" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Combo Zinger</p>
+              <p class="gio-phu-mon">KFC</p>
+              <div class="gio-hop-sl"><label for="tc-m21-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m21-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m21-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m21-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m21-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m21-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m21-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m21-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m21-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">89.000đ</span><span class="trang-chu-p trang-chu-p2">178.000đ</span><span class="trang-chu-p trang-chu-p3">267.000đ</span><span class="trang-chu-p trang-chu-p4">356.000đ</span><span class="trang-chu-p trang-chu-p5">445.000đ</span></span>
+              <label for="tc-m21-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-22">
+            <img src="../images/mon-an/10-mcdonalds-combo-big-mac.jpg" alt="Combo Big Mac" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Combo Big Mac</p>
+              <p class="gio-phu-mon">McDonald’s</p>
+              <div class="gio-hop-sl"><label for="tc-m22-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m22-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m22-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m22-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m22-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m22-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m22-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m22-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m22-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">109.000đ</span><span class="trang-chu-p trang-chu-p2">218.000đ</span><span class="trang-chu-p trang-chu-p3">327.000đ</span><span class="trang-chu-p trang-chu-p4">436.000đ</span><span class="trang-chu-p trang-chu-p5">545.000đ</span></span>
+              <label for="tc-m22-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-23">
+            <img src="../images/mon-an/11-burger-king-combo-whopper.jpg" alt="Combo Whopper" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Combo Whopper</p>
+              <p class="gio-phu-mon">Burger King</p>
+              <div class="gio-hop-sl"><label for="tc-m23-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m23-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m23-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m23-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m23-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m23-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m23-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m23-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m23-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">154.000đ</span><span class="trang-chu-p trang-chu-p2">308.000đ</span><span class="trang-chu-p trang-chu-p3">462.000đ</span><span class="trang-chu-p trang-chu-p4">616.000đ</span><span class="trang-chu-p trang-chu-p5">770.000đ</span></span>
+              <label for="tc-m23-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-24">
+            <img src="../images/mon-an/12-jollibee-combo-burger-ga.jpg" alt="Combo burger gà" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Combo burger gà</p>
+              <p class="gio-phu-mon">Jollibee</p>
+              <div class="gio-hop-sl"><label for="tc-m24-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m24-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m24-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m24-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m24-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m24-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m24-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m24-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m24-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">85.000đ</span><span class="trang-chu-p trang-chu-p2">170.000đ</span><span class="trang-chu-p trang-chu-p3">255.000đ</span><span class="trang-chu-p trang-chu-p4">340.000đ</span><span class="trang-chu-p trang-chu-p5">425.000đ</span></span>
+              <label for="tc-m24-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-25">
+            <img src="../images/mon-an/13-mcdonalds-ga-vien-mcnuggets.jpg" alt="Gà viên McNuggets" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Gà viên McNuggets</p>
+              <p class="gio-phu-mon">McDonald’s</p>
+              <div class="gio-hop-sl"><label for="tc-m25-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m25-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m25-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m25-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m25-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m25-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m25-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m25-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m25-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">59.000đ</span><span class="trang-chu-p trang-chu-p2">118.000đ</span><span class="trang-chu-p trang-chu-p3">177.000đ</span><span class="trang-chu-p trang-chu-p4">236.000đ</span><span class="trang-chu-p trang-chu-p5">295.000đ</span></span>
+              <label for="tc-m25-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-26">
+            <img src="../images/mon-an/14-burger-king-hanh-tay-chien-vong.jpg" alt="Hành tây chiên vòng" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Hành tây chiên vòng</p>
+              <p class="gio-phu-mon">Burger King</p>
+              <div class="gio-hop-sl"><label for="tc-m26-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m26-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m26-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m26-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m26-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m26-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m26-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m26-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m26-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">39.000đ</span><span class="trang-chu-p trang-chu-p2">78.000đ</span><span class="trang-chu-p trang-chu-p3">117.000đ</span><span class="trang-chu-p trang-chu-p4">156.000đ</span><span class="trang-chu-p trang-chu-p5">195.000đ</span></span>
+              <label for="tc-m26-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-27">
+            <img src="../images/mon-an/15-kfc-salad-bap-cai.jpg" alt="Salad bắp cải" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Salad bắp cải</p>
+              <p class="gio-phu-mon">KFC</p>
+              <div class="gio-hop-sl"><label for="tc-m27-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m27-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m27-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m27-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m27-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m27-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m27-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m27-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m27-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">22.000đ</span><span class="trang-chu-p trang-chu-p2">44.000đ</span><span class="trang-chu-p trang-chu-p3">66.000đ</span><span class="trang-chu-p trang-chu-p4">88.000đ</span><span class="trang-chu-p trang-chu-p5">110.000đ</span></span>
+              <label for="tc-m27-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-28">
+            <img src="../images/mon-an/16-jollibee-banh-xoai-dao.jpg" alt="Bánh xoài đào" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Bánh xoài đào</p>
+              <p class="gio-phu-mon">Jollibee</p>
+              <div class="gio-hop-sl"><label for="tc-m28-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m28-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m28-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m28-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m28-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m28-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m28-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m28-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m28-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">20.000đ</span><span class="trang-chu-p trang-chu-p2">40.000đ</span><span class="trang-chu-p trang-chu-p3">60.000đ</span><span class="trang-chu-p trang-chu-p4">80.000đ</span><span class="trang-chu-p trang-chu-p5">100.000đ</span></span>
+              <label for="tc-m28-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-29">
+            <img src="../images/mon-an/17-kfc-tra-dao.jpg" alt="Trà đào" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Trà đào</p>
+              <p class="gio-phu-mon">KFC</p>
+              <div class="gio-hop-sl"><label for="tc-m29-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m29-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m29-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m29-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m29-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m29-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m29-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m29-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m29-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">25.000đ</span><span class="trang-chu-p trang-chu-p2">50.000đ</span><span class="trang-chu-p trang-chu-p3">75.000đ</span><span class="trang-chu-p trang-chu-p4">100.000đ</span><span class="trang-chu-p trang-chu-p5">125.000đ</span></span>
+              <label for="tc-m29-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-30">
+            <img src="../images/mon-an/18-jollibee-ca-cao-da.jpg" alt="Ca cao đá" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Ca cao đá</p>
+              <p class="gio-phu-mon">Jollibee</p>
+              <div class="gio-hop-sl"><label for="tc-m30-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m30-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m30-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m30-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m30-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m30-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m30-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m30-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m30-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">25.000đ</span><span class="trang-chu-p trang-chu-p2">50.000đ</span><span class="trang-chu-p trang-chu-p3">75.000đ</span><span class="trang-chu-p trang-chu-p4">100.000đ</span><span class="trang-chu-p trang-chu-p5">125.000đ</span></span>
+              <label for="tc-m30-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-31">
+            <img src="../images/mon-an/19-mcdonalds-ca-phe-den-da.jpg" alt="Cà phê đen đá" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Cà phê đen đá</p>
+              <p class="gio-phu-mon">McDonald’s</p>
+              <div class="gio-hop-sl"><label for="tc-m31-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m31-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m31-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m31-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m31-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m31-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m31-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m31-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m31-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">29.000đ</span><span class="trang-chu-p trang-chu-p2">58.000đ</span><span class="trang-chu-p trang-chu-p3">87.000đ</span><span class="trang-chu-p trang-chu-p4">116.000đ</span><span class="trang-chu-p trang-chu-p5">145.000đ</span></span>
+              <label for="tc-m31-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+          <div class="gio-hang-mon trang-chu-gio-dong trang-chu-gio-dong-32">
+            <img src="../images/mon-an/20-burger-king-coca-cola.jpg" alt="Coca-Cola" class="gio-anh-mon" loading="lazy" decoding="async">
+            <div class="gio-thong-tin-mon">
+              <p class="gio-ten-mon">Coca-Cola</p>
+              <p class="gio-phu-mon">Burger King</p>
+              <div class="gio-hop-sl"><label for="tc-m32-0" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Xóa khỏi giỏ">−</label><label for="tc-m32-1" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Giảm số lượng">−</label><label for="tc-m32-2" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Giảm số lượng">−</label><label for="tc-m32-3" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Giảm số lượng">−</label><label for="tc-m32-4" class="gio-nut-sl trang-chu-q trang-chu-q5" title="Giảm số lượng">−</label><span class="gio-so-sl trang-chu-q trang-chu-q1">1</span><span class="gio-so-sl trang-chu-q trang-chu-q2">2</span><span class="gio-so-sl trang-chu-q trang-chu-q3">3</span><span class="gio-so-sl trang-chu-q trang-chu-q4">4</span><span class="gio-so-sl trang-chu-q trang-chu-q5">5</span><label for="tc-m32-2" class="gio-nut-sl trang-chu-q trang-chu-q1" title="Tăng số lượng">+</label><label for="tc-m32-3" class="gio-nut-sl trang-chu-q trang-chu-q2" title="Tăng số lượng">+</label><label for="tc-m32-4" class="gio-nut-sl trang-chu-q trang-chu-q3" title="Tăng số lượng">+</label><label for="tc-m32-5" class="gio-nut-sl trang-chu-q trang-chu-q4" title="Tăng số lượng">+</label><span class="gio-nut-sl gio-nut-khoa trang-chu-q trang-chu-q5" title="Tối đa 5 phần">+</span></div>
+            </div>
+            <div class="gio-cot-gia">
+              <span class="gia-tien gio-gia-mon"><span class="trang-chu-p trang-chu-p1">19.000đ</span><span class="trang-chu-p trang-chu-p2">38.000đ</span><span class="trang-chu-p trang-chu-p3">57.000đ</span><span class="trang-chu-p trang-chu-p4">76.000đ</span><span class="trang-chu-p trang-chu-p5">95.000đ</span></span>
+              <label for="tc-m32-0" class="gio-nut-xoa trang-chu-gio-xoa">Xóa</label>
+            </div>
+          </div>
+        </div>
+        <hr class="gio-duong-ke">
+        <div class="gio-dong-tong">
+          <span>Tạm tính</span>
+          <span class="gia-tien trang-chu-tong-tien"></span>
+        </div>
+        <p class="gio-ghi-chu">Phí giao hàng được tính theo địa chỉ nhận.</p>
+        <div class="gio-nhom-nut">
+          <a href="#gio-dong" class="gio-nut-phu">Chọn thêm</a>
+          <a href="../mon-va-gio-hang (Đức)/xac-nhan-don.html" class="gio-nut-chinh">Tiến hành đặt hàng</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="../js/du-lieu.js"></script>
+  <script src="../js/kho-luu-tru.js"></script>
+  <script src="../js/giao-dien.js"></script>
+  <script src="../js/ung-dung.js"></script>
+</body>
+</html>

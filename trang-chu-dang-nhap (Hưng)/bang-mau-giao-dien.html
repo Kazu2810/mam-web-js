@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bảng mẫu giao diện (Design System) | Măm!</title>
+  <link rel="stylesheet" href="../css/chung.css">
+  <link rel="stylesheet" href="../css/trang-chu-dang-nhap (Hưng).css">
+</head>
+<body>
+  <a class="bo-qua" href="#noi-dung">Bỏ qua, đến nội dung chính</a>
+  <div id="gio-dong" class="gio-neo-dong"></div>
+
+  <header class="dau-trang" data-frame="01">
+    <div class="khung dau-trang-noi-dung">
+      <div class="dau-trang-trai">
+        <a class="logo-mam" href="../index.html"><img src="../images/dung-chung/logo-mam-trang.png" alt="Măm!"></a>
+        <a class="o-dia-chi" href="../tai-khoan (Hiệu)/chon-dia-chi.html">
+          <img src="../images/tai-khoan/ghim-a.svg" alt="">
+          <span>Giao đến<strong>96A Trần Phú, Hà Đông</strong></span>
+          <img src="../images/tai-khoan/xuong-trang.svg" alt="">
+        </a>
+      </div>
+      <a class="o-tim-kiem" href="tim-kiem.html">
+        <img src="../images/dung-chung/tim-a.svg" alt="">
+        <span>Tìm món hoặc quán</span>
+        <img src="../images/dung-chung/xuong-den.svg" alt="">
+      </a>
+      <nav class="nhom-phai-header">
+        <a class="link-header" href="dang-nhap.html"><img src="../images/tai-khoan/dang-nhap-trang.svg" alt="">Đăng nhập</a>
+        <a class="link-header" data-muc="don" href="../don-va-thanh-toan (Dũng)/don-hang-cua-toi.html"><img src="../images/dat-hang/don-a.svg" alt="">Đơn hàng</a>
+        <a class="nut-gio-header" href="#gio-06"><img src="../images/dat-hang/gio.svg" alt=""><span>Giỏ hàng</span><span class="so-luong-gio">0</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="noi-dung" class="trang-chu-gt-khung">
+    <section class="trang-chu-gt-hero">
+      <span class="trang-chu-gt-nhan">Hệ thống thiết kế Măm! · 100% HTML &amp; CSS thuần</span>
+      <h1>Bảng mẫu giao diện &amp; Thành phần dùng chung</h1>
+      <p>Tổng hợp bảng màu thương hiệu, phông chữ Be Vietnam Pro offline, bộ nút bấm và lối tắt kiểm thử nhanh mọi trang trạng thái của dự án.</p>
+    </section>
+
+    <section class="trang-chu-gt-muc">
+      <h2>1. Bảng màu thương hiệu</h2>
+      <div class="trang-chu-ds-mau">
+        <div class="trang-chu-ds-o"><div class="trang-chu-ds-sac trang-chu-ds-do"></div><div class="trang-chu-ds-thong-tin"><strong>Đỏ chính</strong><span>#991C12</span></div></div>
+        <div class="trang-chu-ds-o"><div class="trang-chu-ds-sac trang-chu-ds-do-dam"></div><div class="trang-chu-ds-thong-tin"><strong>Đỏ hover</strong><span>#7D160E</span></div></div>
+        <div class="trang-chu-ds-o"><div class="trang-chu-ds-sac trang-chu-ds-vang"></div><div class="trang-chu-ds-thong-tin"><strong>Vàng giỏ hàng</strong><span>#FFDC71</span></div></div>
+        <div class="trang-chu-ds-o"><div class="trang-chu-ds-sac trang-chu-ds-sao"></div><div class="trang-chu-ds-thong-tin"><strong>Vàng sao</strong><span>#F4A900</span></div></div>
+        <div class="trang-chu-ds-o"><div class="trang-chu-ds-sac trang-chu-ds-xanh"></div><div class="trang-chu-ds-thong-tin"><strong>Xanh thành công</strong><span>#127449</span></div></div>
+        <div class="trang-chu-ds-o"><div class="trang-chu-ds-sac trang-chu-ds-chu"></div><div class="trang-chu-ds-thong-tin"><strong>Chữ chính</strong><span>#24221F</span></div></div>
+        <div class="trang-chu-ds-o"><div class="trang-chu-ds-sac trang-chu-ds-phu"></div><div class="trang-chu-ds-thong-tin"><strong>Chữ phụ</strong><span>#68635E</span></div></div>
+        <div class="trang-chu-ds-o"><div class="trang-chu-ds-sac trang-chu-ds-vien"></div><div class="trang-chu-ds-thong-tin"><strong>Đường viền</strong><span>#E8E5E0</span></div></div>
+        <div class="trang-chu-ds-o"><div class="trang-chu-ds-sac trang-chu-ds-kem"></div><div class="trang-chu-ds-thong-tin"><strong>Nền nhấn ấm</strong><span>#FFF2EA</span></div></div>
+        <div class="trang-chu-ds-o"><div class="trang-chu-ds-sac trang-chu-ds-xam"></div><div class="trang-chu-ds-thong-tin"><strong>Nền phụ</strong><span>#F6F5F2</span></div></div>
+      </div>
+    </section>
+
+    <section class="trang-chu-gt-muc">
+      <h2>2. Bộ nút bấm &amp; ô nhập chuẩn</h2>
+      <div class="trang-chu-ds-hang">
+        <a href="../index.html" class="nut nut-chinh">Nút chính (.nut-chinh)</a>
+        <a href="tim-kiem.html" class="nut nut-phu">Nút phụ (.nut-phu)</a>
+        <a href="gioi-thieu.html" class="nut nut-vien">Nút viền (.nut-vien)</a>
+        <span class="nut nut-khoa">Nút khóa (.nut-khoa)</span>
+      </div>
+    </section>
+
+    <section class="trang-chu-gt-muc">
+      <h2>3. Lối tắt kiểm thử các trang trạng thái &amp; mở rộng</h2>
+      <div class="trang-chu-loi-luoi">
+        <a class="trang-chu-loi-the" href="gioi-thieu.html"><strong>Giới thiệu Măm!</strong><span>gioi-thieu.html · Thương hiệu &amp; cam kết</span></a>
+        <a class="trang-chu-loi-the" href="tim-kiem.html"><strong>Tìm kiếm &amp; lọc 2 chiều</strong><span>tim-kiem.html · Lọc danh mục × quán</span></a>
+        <a class="trang-chu-loi-the" href="quen-mat-khau.html"><strong>Quên mật khẩu</strong><span>Gửi mã khôi phục thuần CSS</span></a>
+        <a class="trang-chu-loi-the" href="yeu-thich.html"><strong>Món yêu thích</strong><span>Bỏ thích từng món + trạng thái trống</span></a>
+        <a class="trang-chu-loi-the" href="../don-va-thanh-toan (Dũng)/tra-cuu-don.html"><strong>Tra cứu đơn hàng</strong><span>Tra nhanh 3 mã đơn không cần đăng nhập</span></a>
+        <a class="trang-chu-loi-the" href="../tong-hop-trang.html"><strong>Mục lục đủ 97 trang</strong><span>tong-hop-trang.html · Phân theo 4 thành viên</span></a>
+      </div>
+    </section>
+  </main>
+
+  <div id="gio-06" class="lop-phu gio-lop-phu">
+    <a href="#gio-dong" class="gio-nen-dong" title="Đóng giỏ hàng"></a>
+    <div class="hop-noi-trang gio-hop">
+      <div class="dau-hop-noi">
+        <h2>Giỏ hàng của bạn</h2>
+        <a href="#gio-dong" class="nut-dong-hop" title="Đóng giỏ hàng">×</a>
+      </div>
+      <p class="gio-trong-tieu-de">Bạn chưa chọn món nào.</p>
+      <p class="gio-trong-mo-ta">Chọn món trong thực đơn để thêm vào giỏ.</p>
+      <a href="../index.html" class="gio-nut-chinh gio-nut-day">Tiếp tục chọn món</a>
+    </div>
+  </div>
+  <script src="../js/du-lieu.js"></script>
+  <script src="../js/kho-luu-tru.js"></script>
+  <script src="../js/giao-dien.js"></script>
+  <script src="../js/ung-dung.js"></script>
+</body>
+</html>

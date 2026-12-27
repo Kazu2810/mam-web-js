@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đặt hàng (đã đăng nhập Minh Anh) | Măm!</title>
+  <link rel="stylesheet" href="../css/chung.css">
+  <link rel="stylesheet" href="../css/don-va-thanh-toan (Dũng).css">
+</head>
+<body>
+  <div id="gio-dong" class="gio-neo-dong"></div>
+  <!-- Header B (đã đăng nhập Minh Anh + menu Frame 17 bằng thẻ details) -->
+  <!-- Radio ẩn đồng bộ số lượng (1 <-> 2) và mã giảm giá trên xac-nhan-thanh-vien.html -->
+  <input type="radio" id="dh-sl-1" name="dh-sl" class="an-di don-hang-sl-1" checked>
+  <input type="radio" id="dh-sl-2" name="dh-sl" class="an-di don-hang-sl-2">
+  <input type="radio" id="dh-ma-khong" name="dh-ma" class="an-di don-hang-ma-khong" checked>
+  <input type="radio" id="dh-ma-mam10" name="dh-ma" class="an-di don-hang-ma-mam10">
+  <input type="radio" id="dh-ma-free" name="dh-ma" class="an-di don-hang-ma-free">
+  <input type="radio" id="dh-ma-c20" name="dh-ma" class="an-di don-hang-ma-c20">
+  <header class="dau-trang" data-frame="18" data-kieu="tai-khoan">
+    <div class="khung dau-trang-noi-dung">
+      <div class="dau-trang-trai">
+        <a class="logo-mam" href="../trang-chu-dang-nhap (Hưng)/trang-chu-thanh-vien.html"><img src="../images/dung-chung/logo-mam-trang-54.png" alt="Măm!"></a>
+        <a class="o-dia-chi" href="../tai-khoan (Hiệu)/chon-dia-chi.html">
+          <img src="../images/tai-khoan/ghim.svg" alt="">
+          <span>Giao đến<strong>96A Trần Phú, Hà Đông</strong></span>
+          <img src="../images/tai-khoan/xuong-trang.svg" alt="">
+        </a>
+      </div>
+      <a class="o-tim-kiem" href="../trang-chu-dang-nhap (Hưng)/tim-kiem.html">
+        <img src="../images/dung-chung/tim.svg" alt="">
+        <span>Tìm nhanh theo nhóm món</span>
+        <img src="../images/dung-chung/xuong-xam.svg" alt="">
+      </a>
+      <nav class="nhom-phai-header">
+        <a class="link-header" data-muc="don" href="don-hang-thanh-vien.html"><img src="../images/dat-hang/don.svg" alt="">Đơn hàng</a>
+        <details class="menu-tai-khoan">
+          <summary><span class="avatar-nho">MA</span><span>Minh Anh</span><img src="../images/tai-khoan/xuong-trang.svg" alt=""></summary>
+          <div class="hop-menu-tk">
+            <a class="hop-menu-tk-dau" href="../tai-khoan (Hiệu)/thong-tin-tai-khoan.html">
+              <span class="avatar-nho">MA</span>
+              <span>Nguyễn Minh Anh<small>0901 234 567</small></span>
+            </a>
+            <hr>
+            <a href="../tai-khoan (Hiệu)/thong-tin-tai-khoan.html"><img src="../images/tai-khoan/ho-so.svg" alt="">Thông tin tài khoản</a>
+            <a href="../mon-va-gio-hang (Đức)/kho-voucher.html"><img src="../images/dat-hang/voucher.svg" alt="">Kho Voucher</a>
+            <a href="../mon-va-gio-hang (Đức)/mam-xu.html"><img src="../images/dat-hang/tien.svg" alt="">Măm! Xu</a>
+            <a href="../trang-chu-dang-nhap (Hưng)/yeu-thich.html"><img src="../images/dung-chung/yeu-thich.svg" alt="">Món yêu thích</a>
+            <a href="../tai-khoan (Hiệu)/so-dia-chi.html"><img src="../images/tai-khoan/so-dia-chi.svg" alt="">Sổ địa chỉ</a>
+            <a href="thanh-toan.html"><img src="../images/dat-hang/the.svg" alt="">Thanh toán</a>
+            <a href="../tai-khoan (Hiệu)/cai-dat.html"><img src="../images/tai-khoan/cai-dat.svg" alt="">Cài đặt</a>
+            <hr>
+            <a class="hop-menu-tk-xuat" href="../index.html"><img src="../images/tai-khoan/dang-xuat.svg" alt="">Đăng xuất</a>
+          </div>
+        </details>
+        <a class="nut-gio-header" href="#gio-09"><img src="../images/dat-hang/gio.svg" alt=""><span>Giỏ hàng</span><span class="so-luong-gio"><span class="don-hang-hien-1">1</span><span class="don-hang-hien-2">2</span></span></a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Khu vực nội dung chính -->
+  <!-- Phụ trách: Dũng · CSS riêng: css/don-va-thanh-toan (Dũng).css -->
+  <main class="khung don-hang-trang">
+    <a class="don-hang-quay-lai" href="#gio-09"><img class="don-hang-icon don-hang-icon-trai" src="../images/dat-hang/mui-ten-phai.svg" alt=""> Giỏ hàng</a>
+
+    <div class="don-hang-dau-trang">
+      <h1 class="don-hang-tieu-de">Xác nhận đơn hàng</h1>
+      <div class="don-hang-tien-trinh">
+        <span>Giỏ hàng</span>
+        <img class="don-hang-icon" src="../images/dat-hang/mui-ten-phai.svg" alt="">
+        <span class="don-hang-tien-trinh-dang-o">Thông tin giao hàng</span>
+        <img class="don-hang-icon" src="../images/dat-hang/mui-ten-phai.svg" alt="">
+        <span>Hoàn tất</span>
+      </div>
+    </div>
+
+    <div class="don-hang-hai-cot">
+
+      <!-- Cột trái: thông tin giao hàng -->
+      <section>
+        <div class="don-hang-dau-muc">
+          <img class="don-hang-icon" src="../images/tai-khoan/ghim-dia-chi.svg" alt="">
+          <h2 class="don-hang-tieu-de-muc">Địa chỉ giao hàng</h2>
+          <a class="don-hang-chu-do don-hang-sang-phai" href="../tai-khoan (Hiệu)/chon-dia-chi-thanh-vien.html">Đổi địa chỉ</a>
+        </div>
+
+        <div class="don-hang-o-dia-chi">
+          <div class="don-hang-nguoi-nhan">
+            <span class="don-hang-nguoi-nhan-ten">Nguyễn Minh Anh</span>
+            <span>· &nbsp;0901 234 567</span>
+            <span class="don-hang-loai-dia-chi">Nhà riêng</span>
+            <a class="don-hang-chu-do don-hang-nut-sua" href="../tai-khoan (Hiệu)/them-dia-chi-thanh-vien.html"><img class="don-hang-icon" src="../images/tai-khoan/sua.svg" alt=""> Sửa</a>
+          </div>
+          <p>96A Trần Phú, Hà Đông</p>
+          <p class="don-hang-ghi-chu-dia-chi">Cổng chính</p>
+          <p class="don-hang-thoi-gian"><img class="don-hang-icon" src="../images/dat-hang/du-kien-giao.svg" alt=""> Dự kiến giao trong <strong>20–30 phút</strong></p>
+        </div>
+
+        <div class="don-hang-ghi-chu">
+          <label class="don-hang-ghi-chu-nhan" for="ghi-chu">Ghi chú cho tài xế (không bắt buộc)</label>
+          <input class="o-nhap don-hang-ghi-chu-o" id="ghi-chu" type="text" placeholder="Ví dụ, gọi cho mình trước khi đến">
+        </div>
+
+        <h2 class="don-hang-tieu-de-muc">Phương thức thanh toán</h2>
+        <div class="don-hang-thanh-toan don-hang-thanh-toan-chon">
+          <img class="don-hang-icon" src="../images/dat-hang/tien-mat.svg" alt="">
+          Tiền mặt
+          <a class="nut don-hang-nut don-hang-nut-nhat don-hang-nut-doi" href="thanh-toan.html">Đổi phương thức</a>
+        </div>
+      </section>
+
+      <!-- Cột phải: đơn hàng của bạn -->
+            <aside>
+        <div class="don-hang-gio">
+          <div class="don-hang-dong">
+            <h2 class="don-hang-tieu-de-muc">Đơn hàng của bạn</h2>
+            <a class="don-hang-chu-do" href="#gio-09">Sửa giỏ hàng</a>
+          </div>
+
+          <div class="don-hang-gio-mon">
+            <img class="don-hang-gio-anh" src="../images/mon-an/21-mam-combo-bo-doi.jpg" alt="Combo bò đôi">
+            <div>
+              <h3 class="don-hang-gio-ten">Combo bò đôi</h3>
+              <div class="don-hang-sl-nho">
+                <span class="don-hang-sl-nut don-hang-sl-nut-khoa don-hang-hien-1">−</span>
+                <label for="dh-sl-1" class="don-hang-sl-nut don-hang-hien-2" title="Giảm số lượng">−</label>
+                <span class="don-hang-sl-so don-hang-hien-1">1</span>
+                <span class="don-hang-sl-so don-hang-hien-2">2</span>
+                <label for="dh-sl-2" class="don-hang-sl-nut don-hang-hien-1" title="Tăng số lượng">+</label>
+                <span class="don-hang-sl-nut don-hang-sl-nut-khoa don-hang-hien-2">+</span>
+              </div>
+            </div>
+            <strong class="don-hang-sang-phai"><span class="don-hang-hien-1">79.000đ</span><span class="don-hang-hien-2">158.000đ</span></strong>
+          </div>
+
+          <div class="don-hang-gio-tien">
+            <div class="don-hang-dong"><span>Tạm tính</span><span><span class="don-hang-hien-1">79.000đ</span><span class="don-hang-hien-2">158.000đ</span></span></div>
+            <div class="don-hang-dong"><span>Phí giao hàng</span><span>15.000đ</span></div>
+            <div class="don-hang-dong-giam don-hang-giam-1-mam10"><span>Giảm giá (MAM10 · 10%)</span><span>−7.900đ</span></div>
+            <div class="don-hang-dong-giam don-hang-giam-2-mam10"><span>Giảm giá (MAM10 · 10%)</span><span>−15.800đ</span></div>
+            <div class="don-hang-dong-giam don-hang-giam-free"><span>Miễn phí giao (FREESHIP)</span><span>−15.000đ</span></div>
+            <div class="don-hang-dong-giam don-hang-giam-2-c20"><span>Giảm giá (COMBO20)</span><span>−20.000đ</span></div>
+            <p class="don-hang-canh-bao-ma don-hang-canh-bao-c20">Mã COMBO20 áp dụng cho đơn từ 149.000đ — tăng số lượng lên 2 để giảm 20.000đ.</p>
+          </div>
+
+          <div class="don-hang-dong don-hang-tong-cong">
+            <span>Tổng cộng</span>
+            <span class="don-hang-tong-cong-tien">
+              <span class="don-hang-tong-val don-hang-t-1-khong">94.000đ</span>
+              <span class="don-hang-tong-val don-hang-t-1-mam10">86.100đ</span>
+              <span class="don-hang-tong-val don-hang-t-1-free">79.000đ</span>
+              <span class="don-hang-tong-val don-hang-t-1-c20">94.000đ</span>
+              <span class="don-hang-tong-val don-hang-t-2-khong">173.000đ</span>
+              <span class="don-hang-tong-val don-hang-t-2-mam10">157.200đ</span>
+              <span class="don-hang-tong-val don-hang-t-2-free">158.000đ</span>
+              <span class="don-hang-tong-val don-hang-t-2-c20">153.000đ</span>
+            </span>
+          </div>
+
+          <a class="nut nut-chinh don-hang-nut don-hang-nut-rong" href="thanh-cong-thanh-vien.html">Đặt hàng <img class="don-hang-icon don-hang-icon-trang" src="../images/dat-hang/mui-ten.svg" alt=""></a>
+        </div>
+
+        <details class="don-hang-hop-chon-ma">
+          <summary class="don-hang-hop-chon-dau">
+            <span class="don-hang-ma-nhan don-hang-mn-khong">Chọn mã giảm giá</span>
+            <span class="don-hang-ma-nhan don-hang-mn-mam10">MAM10 · Giảm 10%</span>
+            <span class="don-hang-ma-nhan don-hang-mn-free">FREESHIP · Miễn phí giao</span>
+            <span class="don-hang-ma-nhan don-hang-mn-c20">COMBO20 · Giảm 20.000đ</span>
+          </summary>
+          <div class="don-hang-hop-chon-ds">
+            <label for="dh-ma-khong" class="don-hang-dong-radio don-hang-opt-khong"><span><strong>Không dùng mã</strong><span class="don-hang-dong-radio-mo-ta">Đơn giữ nguyên giá</span></span></label>
+            <label for="dh-ma-mam10" class="don-hang-dong-radio don-hang-opt-mam10"><span><strong>MAM10</strong><span class="don-hang-dong-radio-mo-ta">Giảm 10% giá món · Đơn tối thiểu 0đ</span></span></label>
+            <label for="dh-ma-free" class="don-hang-dong-radio don-hang-opt-free"><span><strong>FREESHIP</strong><span class="don-hang-dong-radio-mo-ta">Miễn phí giao tối đa 15.000đ · Đơn từ 79.000đ</span></span></label>
+            <label for="dh-ma-c20" class="don-hang-dong-radio don-hang-opt-c20"><span><strong>COMBO20</strong><span class="don-hang-dong-radio-mo-ta">Giảm 20.000đ cho combo từ 149.000đ · HSD 31/01/2027</span></span></label>
+            <a class="don-hang-link-phu-chon" href="../mon-va-gio-hang (Đức)/khuyen-mai.html">Xem tất cả khuyến mãi →</a>
+          </div>
+        </details>
+      </aside>
+
+    </div>
+  </main>
+
+
+  <!-- Popup Giỏ hàng trống (#gio-06) phủ trên nền trang hiện tại -->
+  <div id="gio-06" class="lop-phu gio-lop-phu">
+    <a href="#gio-dong" class="gio-nen-dong" title="Đóng giỏ hàng"></a>
+    <div class="hop-noi-trang gio-hop">
+      <div class="dau-hop-noi">
+        <h2>Giỏ hàng của bạn</h2>
+        <a href="#gio-dong" class="nut-dong-hop" title="Đóng giỏ hàng">×</a>
+      </div>
+      <p class="gio-trong-tieu-de">Bạn chưa chọn món nào.</p>
+      <p class="gio-trong-mo-ta">Chọn món trong thực đơn để thêm vào giỏ.</p>
+      <a href="../trang-chu-dang-nhap (Hưng)/trang-chu-thanh-vien.html" class="gio-nut-chinh gio-nut-day">Tiếp tục chọn món</a>
+    </div>
+  </div>
+  <!-- Popup Giỏ hàng nhanh (#gio-09) phủ trên nền trang hiện tại -->
+  <div id="gio-09" class="lop-phu gio-lop-phu">
+    <a href="#gio-dong" class="gio-nen-dong" title="Đóng giỏ hàng"></a>
+    <div class="hop-noi-trang gio-hop">
+      <div class="dau-hop-noi">
+        <h2>Giỏ hàng của bạn</h2>
+        <a href="#gio-dong" class="nut-dong-hop" title="Đóng giỏ hàng">×</a>
+      </div>
+      <div class="gio-hang-mon">
+        <img src="../images/mon-an/21-mam-combo-bo-doi.jpg" alt="Combo bò đôi" class="gio-anh-mon">
+        <div class="gio-thong-tin-mon">
+          <p class="gio-ten-mon">Combo bò đôi</p>
+          <p class="gio-phu-mon">Măm! · Số lượng 1</p>
+        </div>
+        <div class="gio-cot-gia">
+          <span class="gia-tien gio-gia-mon">79.000đ</span>
+          <a href="#gio-06" class="gio-nut-xoa">Xóa</a>
+        </div>
+      </div>
+      <hr class="gio-duong-ke">
+      <div class="gio-dong-tong">
+        <span>Tạm tính</span>
+        <span class="gia-tien">79.000đ</span>
+      </div>
+      <p class="gio-ghi-chu">Phí giao hàng được tính theo địa chỉ nhận.</p>
+      <div class="gio-nhom-nut">
+        <a href="../trang-chu-dang-nhap (Hưng)/trang-chu-thanh-vien.html" class="gio-nut-phu">Chọn thêm</a>
+        <a href="#gio-dong" class="gio-nut-chinh">Tiến hành đặt hàng</a>
+      </div>
+    </div>
+  </div>
+  <script src="../js/du-lieu.js"></script>
+  <script src="../js/kho-luu-tru.js"></script>
+  <script src="../js/giao-dien.js"></script>
+  <script src="../js/ung-dung.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+Hiệu: 22 biểu tượng SVG tài khoản & địa chỉ hiện có
+
+1. cai-dat.svg (đồng bộ từ Mam-Header — dùng trong Menu 17)
+2. chon-dia-chi.svg (lưu ý: hình thực tế là dấu đóng × #24221F)
+3. cong-ty.svg
+4. dang-nhap-trang.svg (icon người dùng trắng — dùng trên Header A/A*)
+5. dang-nhap.svg (bản tối #24221F)
+6. dang-xuat.svg (đồng bộ từ Mam-Header — dùng trong Menu 17)
+7. dong.svg
+8. ghim-a.svg (ghim địa chỉ trắng — dùng trên Header A 01/02)
+9. ghim-dia-chi-trang.svg (ghim địa chỉ trắng #FFFFFF)
+10. ghim-dia-chi.svg (ghim địa chỉ đỏ #991C12)
+11. ghim.svg (ghim địa chỉ trắng — dùng trên Header A*/B)
+12. goi-y-dia-chi.svg
+13. ho-so.svg (icon hồ sơ — dùng trong Menu 17)
+14. mo-rong.svg
+15. nha-rieng.svg
+16. phi-giao-hang.svg
+17. so-dia-chi.svg (icon sổ địa chỉ — dùng trong Menu 17)
+18. sua.svg
+19. tai-khoan.svg
+20. them-dia-chi.svg
+21. tim-kiem.svg
+22. xuong-trang.svg (mũi tên xuống trắng — dùng trên Header A/A*/B)

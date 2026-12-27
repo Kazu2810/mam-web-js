@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng nhập nhanh trong lúc đặt hàng | Măm!</title>
+  <!-- Nạp đúng 2 file CSS: chung.css trước, CSS riêng chủ trang sau -->
+  <link rel="stylesheet" href="../css/chung.css">
+  <link rel="stylesheet" href="../css/tai-khoan (Hiệu).css">
+</head>
+<body class="trang-hop-noi">
+  <!-- Trang hộp nổi độc lập (nền xám #8F8A87) -->
+  <main class="hop-noi-trang tai-khoan-hop-dn">
+    <!-- Đầu hộp nổi: tiêu đề và nút đóng -->
+    <div class="dau-hop-noi tai-khoan-dau-hop-dn">
+      <h1 class="tai-khoan-tieu-de-dn">Đăng nhập</h1>
+      <a href="xac-nhan-chua-co-dia-chi.html" class="nut-dong-hop tai-khoan-nut-dong-dn">×</a>
+    </div>
+
+    <!-- Biểu mẫu đăng nhập nhanh (đổi SĐT <-> Email thuần CSS bằng checkbox) -->
+    <form class="tai-khoan-bieu-mau-dn" action="../don-va-thanh-toan (Dũng)/xac-nhan-thanh-vien.html" method="get">
+      <input type="checkbox" id="tk-doi-email" class="an-di tai-khoan-doi-email">
+      <div class="tai-khoan-nhom-truong">
+        <label class="tai-khoan-nhan" for="tk-dn-tai-khoan">Số điện thoại hoặc email</label>
+        <div class="tai-khoan-o-dn-tai-khoan">
+          <input class="tai-khoan-o-nhap-trong tai-khoan-o-nhap-sdt" type="tel" id="tk-dn-tai-khoan" name="tai_khoan" value="0901 234 567" required>
+          <input class="tai-khoan-o-nhap-trong tai-khoan-o-nhap-email" type="email" id="tk-dn-email" name="email_dn" value="minhanh@example.com" aria-label="Email đăng nhập">
+          <label for="tk-doi-email" class="tai-khoan-chu-dung-email">Dùng email</label>
+          <label for="tk-doi-email" class="tai-khoan-chu-dung-sdt">Dùng SĐT</label>
+        </div>
+      </div>
+
+      <div class="tai-khoan-nhom-truong">
+        <label class="tai-khoan-nhan" for="tk-dn-mat-khau">Mật khẩu</label>
+        <input class="tai-khoan-o-nhap" type="password" id="tk-dn-mat-khau" name="mat_khau" value="12345678" required>
+      </div>
+
+      <a href="../don-va-thanh-toan (Dũng)/xac-nhan-thanh-vien.html" class="tai-khoan-nut-dn-chinh">Đăng nhập</a>
+    </form>
+
+    <!-- Dòng ghi chú & nút tiếp tục với tư cách khách -->
+    <p class="tai-khoan-ghi-chu-dn">Sau khi đăng nhập, bạn sẽ trở lại đơn hàng này.</p>
+
+    <div class="tai-khoan-chan-dn">
+      <a href="xac-nhan-chua-co-dia-chi.html" class="tai-khoan-link-khach">Tiếp tục với tư cách khách</a>
+    </div>
+  </main>
+  <script src="../js/du-lieu.js"></script>
+  <script src="../js/kho-luu-tru.js"></script>
+  <script src="../js/giao-dien.js"></script>
+  <script src="../js/ung-dung.js"></script>
+</body>
+</html>

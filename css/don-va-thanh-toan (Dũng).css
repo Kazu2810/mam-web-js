@@ -1,0 +1,1496 @@
+/* ==========================================================================
+   CSS RIÊNG - DŨNG (ĐẶT HÀNG, THEO DÕI ĐƠN, THANH TOÁN)
+   Phụ trách 9 trang: 12, 13, 25, 26, 27, 28, 29, 30, 31
+
+   Tiền tố class được phép dùng:
+   - .don-hang-  (Đặt hàng, thành công & theo dõi đơn: 12, 13, 25*, 26*, 27*, 28*, 29*, 30*)
+   - .thanh-toan-  (Phương thức thanh toán & quản lý thẻ: 31*)
+
+   Lưu ý: KHÔNG style thẻ trần (div, p, h1, a, button...) để tránh đè CSS chung.
+
+   MỤC LỤC
+   0. Phông chữ Be Vietnam Pro
+   1. Dùng chung cho các trang đặt hàng
+   2. Bảng tóm tắt đơn (12, 13, 26, 28)
+   3. Đặt hàng thành công (12, 26)
+   4. Theo dõi đơn (13, 28)
+   5. Danh sách đơn hàng (27)
+   6. Xác nhận đơn & đơn hoàn tất, 2 cột (25, 29, 30)
+   7. Phương thức thanh toán (31)
+   8. Màn hình nhỏ
+   ========================================================================== */
+
+/* ==================== 1. DÙNG CHUNG ==================== */
+
+/* Khung trang: rộng bằng thanh đầu trang */
+.don-hang-trang {
+  max-width: 1080px;
+  padding-bottom: 60px;
+  font-size: 14px;
+}
+
+.don-hang-tieu-de {
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.5;
+  letter-spacing: -0.5px;
+}
+
+.don-hang-chu-phu {
+  color: #68635E;
+}
+
+.don-hang-chu-do {
+  color: #991C12;
+  font-weight: 600;
+}
+
+.don-hang-chu-do:hover {
+  text-decoration: underline;
+}
+
+/* Nút: dùng kèm .nut của CSS chung */
+.don-hang-nut {
+  height: 45px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+/* Nút nền cam nhạt, chữ đỏ */
+.don-hang-nut-nhat {
+  background-color: #FFF2EA;
+  color: #991C12;
+}
+
+.don-hang-nut-nhat:hover {
+  background-color: #FFE4D5;
+}
+
+/* Biểu tượng */
+.don-hang-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+/* Đổi biểu tượng sang màu trắng (đặt trên nút đỏ) */
+.don-hang-icon-trang {
+  filter: brightness(0) invert(1);
+}
+
+/* Đổi biểu tượng sang màu đen */
+.don-hang-icon-den {
+  filter: brightness(0);
+  opacity: 0.85;
+}
+
+/* Đổi biểu tượng sang màu xám */
+.don-hang-icon-xam {
+  filter: grayscale(1);
+  opacity: 0.75;
+}
+
+/* Vòng tròn lớn chứa biểu tượng ở giữa trang */
+.don-hang-vong-tron {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+}
+
+.don-hang-vong-tron-xanh {
+  background-color: #E4F7ED;
+}
+
+.don-hang-vong-tron-cam {
+  background-color: #FFF2EA;
+}
+
+.don-hang-icon-lon {
+  width: 34px;
+  height: 34px;
+}
+
+
+/* ==================== 2. BẢNG TÓM TẮT ĐƠN (12, 13, 26, 28) ==================== */
+
+.don-hang-tom-tat {
+  padding: 13px 22px;
+  border-radius: 6px;
+  background-color: #F6F5F2;
+  list-style: none;
+}
+
+.don-hang-tom-tat-dong {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  height: 38px;
+  color: #68635E;
+}
+
+.don-hang-tom-tat-gia-tri {
+  margin-left: auto;
+  color: #24221F;
+  font-weight: 700;
+}
+
+.don-hang-tom-tat-tien {
+  color: #991C12;
+  font-size: 16px;
+}
+
+
+/* ==================== 3. ĐẶT HÀNG THÀNH CÔNG (12, 26) ==================== */
+
+.don-hang-thanh-cong {
+  max-width: 581px;
+  padding-top: 143px;
+  text-align: center;
+}
+
+.don-hang-thanh-cong-mo-ta {
+  margin: 4px 0 21px;
+  color: #68635E;
+}
+
+/* Hai nút nằm cạnh nhau */
+.don-hang-hai-nut {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+  margin-top: 22px;
+}
+
+
+/* ==================== 4. THEO DÕI ĐƠN (13, 28) ==================== */
+
+/* Nút quay lại danh sách đơn hàng (chỉ có ở 28) */
+.don-hang-ve-danh-sach {
+  width: 212px;
+  height: 43px;
+  margin-top: 33px;
+}
+
+/* Ba cột: các bước giao | thông tin đơn | món đã đặt */
+.don-hang-ba-cot {
+  display: grid;
+  grid-template-columns: 248px 1fr 230px;
+  gap: 20px;
+  align-items: end;
+  padding-top: 116px;
+}
+
+.don-hang-ve-danh-sach + .don-hang-ba-cot {
+  padding-top: 43px;
+}
+
+/* Cột trái: các bước giao hàng */
+.don-hang-theo-doi {
+  padding: 18px 19px;
+  border: 1px solid #E8E5E0;
+  border-radius: 14px;
+}
+
+.don-hang-theo-doi-tieu-de {
+  margin-bottom: 14px;
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.don-hang-cac-buoc {
+  list-style: none;
+}
+
+.don-hang-buoc {
+  position: relative;
+  display: flex;
+  gap: 10px;
+  height: 65px;
+}
+
+/* Đường kẻ dọc nối bước này với bước sau */
+.don-hang-buoc::before {
+  content: "";
+  position: absolute;
+  top: 24px;
+  left: 11px;
+  width: 2px;
+  height: 41px;
+  background-color: #EEE6E2;
+}
+
+.don-hang-buoc:last-child::before {
+  display: none;
+}
+
+.don-hang-buoc-so {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: #EEE6E2;
+  color: #68635E;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 24px;
+  text-align: center;
+}
+
+.don-hang-buoc-ten {
+  color: #68635E;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.don-hang-buoc-mo-ta {
+  color: #68635E;
+  font-size: 12px;
+}
+
+/* Bước đã xong */
+.don-hang-buoc-xong .don-hang-buoc-so,
+.don-hang-buoc-xong::before {
+  background-color: #991C12;
+  color: #FFFFFF;
+}
+
+.don-hang-buoc-xong .don-hang-buoc-ten {
+  color: #24221F;
+}
+
+/* Bước đang làm */
+.don-hang-buoc-dang-lam .don-hang-buoc-so {
+  background-color: #991C12;
+  color: #FFFFFF;
+}
+
+.don-hang-buoc-dang-lam .don-hang-buoc-ten {
+  color: #991C12;
+}
+
+.don-hang-tai-xe {
+  padding-top: 13px;
+  border-top: 1px solid #E8E5E0;
+  font-weight: 600;
+}
+
+.don-hang-nut-ho-tro {
+  width: 100%;
+  height: 41px;
+  margin-top: 10px;
+}
+
+/* Cột giữa: thông tin đơn */
+.don-hang-thong-tin-don {
+  text-align: center;
+}
+
+.don-hang-thong-tin-don .don-hang-tom-tat {
+  margin-top: 20px;
+}
+
+.don-hang-thong-bao {
+  margin: 11px 0 22px;
+  padding: 9px 16px;
+  border-radius: 6px;
+  background-color: #FFF2EA;
+  color: #991C12;
+  font-weight: 600;
+  text-align: left;
+}
+
+.don-hang-nut-ve-thuc-don {
+  width: 228px;
+  margin-bottom: 8px;
+}
+
+/* Cột phải: món đã đặt */
+.don-hang-mon-da-dat {
+  height: 270px;
+  padding: 16px 14px;
+  border-radius: 6px;
+  background-color: #F6F5F2;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.don-hang-mon-da-dat-tieu-de {
+  margin-bottom: 12px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+
+/* ==================== 5. DANH SÁCH ĐƠN HÀNG (27) ==================== */
+
+.don-hang-danh-sach {
+  padding-top: 26px;
+  font-size: 15px;
+}
+
+.don-hang-danh-sach-mo-ta {
+  color: #68635E;
+  font-size: 16px;
+}
+
+/* Tab lọc đơn: mỗi tab là nhãn của một ô chọn (radio) đã ẩn bằng .an-di */
+.don-hang-cac-tab {
+  display: flex;
+  gap: 20px;
+  margin: 18px 0 27px;
+  border-bottom: 1px solid #E8E5E0;
+}
+
+.don-hang-tab {
+  margin-bottom: -1px;
+  padding: 0 23px 13px 0;
+  border-bottom: 3px solid transparent;
+  color: #68635E;
+  font-size: 16px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* Tô đỏ tab đang chọn */
+#dh-loc-tat-ca:checked ~ .don-hang-cac-tab .don-hang-tab-tat-ca,
+#dh-loc-dang-xu-ly:checked ~ .don-hang-cac-tab .don-hang-tab-dang-xu-ly,
+#dh-loc-hoan-thanh:checked ~ .don-hang-cac-tab .don-hang-tab-hoan-thanh {
+  border-bottom-color: #991C12;
+  color: #991C12;
+  font-weight: 700;
+}
+
+/* Ẩn đơn không thuộc tab đang chọn */
+#dh-loc-dang-xu-ly:checked ~ .don-hang-don-hoan-thanh,
+#dh-loc-hoan-thanh:checked ~ .don-hang-don-dang-xu-ly {
+  display: none;
+}
+
+/* Thẻ đơn hàng */
+.don-hang-don {
+  margin-bottom: 17px;
+  padding: 21px 24px 22px 26px;
+  border: 1px solid #E8E5E0;
+  border-radius: 14px;
+}
+
+.don-hang-don-dau {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.don-hang-don-ma {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.don-hang-trang-thai {
+  width: 135px;
+  border-radius: 7px;
+  font-weight: 600;
+  line-height: 29px;
+  text-align: center;
+}
+
+.don-hang-trang-thai-chuan-bi {
+  background-color: #FFCB51;
+  color: #6B3A08;
+}
+
+.don-hang-trang-thai-xong {
+  background-color: #DAF4E7;
+  color: #127449;
+}
+
+.don-hang-cho-giao {
+  width: 126px;
+  margin-left: auto;
+  border-radius: 7px;
+  background-color: #FFF2EA;
+  color: #991C12;
+  font-weight: 600;
+  line-height: 34px;
+  text-align: center;
+}
+
+.don-hang-don-ngay {
+  margin-top: 3px;
+  color: #68635E;
+  font-size: 14px;
+}
+
+.don-hang-don-mon {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-height: 61px;
+  margin: 12px 0;
+  border-top: 1px solid #E8E5E0;
+  border-bottom: 1px solid #E8E5E0;
+  font-weight: 600;
+}
+
+.don-hang-don-so-luong {
+  color: #68635E;
+  font-weight: 400;
+}
+
+.don-hang-don-gia {
+  margin-left: auto;
+}
+
+.don-hang-don-cuoi {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.don-hang-don-nhan {
+  color: #68635E;
+  font-size: 14px;
+}
+
+.don-hang-don-dia-chi {
+  font-weight: 600;
+}
+
+.don-hang-don-tong {
+  color: #991C12;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.don-hang-don-nut {
+  display: flex;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+/* Các nút chia đều chiều ngang */
+.don-hang-don-nut .don-hang-nut {
+  flex: 1;
+  height: 43px;
+  font-size: 15px;
+}
+
+.don-hang-nut-vien-do {
+  border-color: #991C12;
+  color: #991C12;
+}
+
+/* Hộp đánh giá đơn (mở bằng :target, dùng .lop-phu của CSS chung) */
+.don-hang-danh-gia-sao {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.don-hang-danh-gia-gui {
+  width: 100%;
+  margin-top: 14px;
+}
+
+
+/* ==================== 6. XÁC NHẬN ĐƠN & ĐƠN HOÀN TẤT (25, 29, 30) ==================== */
+
+.don-hang-quay-lai {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 29px;
+  color: #68635E;
+  font-weight: 500;
+}
+
+/* Quay ngược mũi tên phải thành mũi tên trái */
+.don-hang-icon-trai {
+  transform: rotate(180deg);
+}
+
+/* Tiêu đề bên trái, các bước đặt hàng bên phải */
+.don-hang-dau-trang {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin: 17px 0 25px;
+}
+
+.don-hang-tien-trinh {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: #68635E;
+  font-size: 13px;
+}
+
+.don-hang-tien-trinh-dang-o {
+  padding-bottom: 5px;
+  border-bottom: 2px solid #991C12;
+  color: #991C12;
+  font-weight: 700;
+}
+
+/* Hai cột: thông tin giao hàng | tóm tắt đơn */
+.don-hang-hai-cot {
+  display: grid;
+  grid-template-columns: 1fr 377px;
+  gap: 50px;
+  align-items: start;
+}
+
+.don-hang-tieu-de-muc {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* Một dòng: nội dung bên trái, nút hoặc số tiền bên phải */
+.don-hang-dong {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* --- Cột trái --- */
+.don-hang-dau-muc {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 16px;
+}
+
+.don-hang-sang-phai {
+  margin-left: auto;
+}
+
+.don-hang-o-dia-chi {
+  padding: 16px 20px;
+  border: 1px solid #E8E5E0;
+  border-radius: 8px;
+}
+
+.don-hang-nguoi-nhan {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 3px;
+}
+
+.don-hang-nguoi-nhan-ten {
+  font-weight: 700;
+}
+
+.don-hang-loai-dia-chi {
+  padding: 2px 9px;
+  border-radius: 4px;
+  background-color: #FFF2EA;
+  color: #991C12;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.don-hang-nut-sua {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.don-hang-ghi-chu-dia-chi {
+  margin-top: 2px;
+  color: #68635E;
+  font-size: 13px;
+}
+
+.don-hang-thoi-gian {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 13px;
+  padding-top: 12px;
+  border-top: 1px solid #E8E5E0;
+  color: #68635E;
+}
+
+.don-hang-ghi-chu {
+  margin: 23px 0;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #E8E5E0;
+}
+
+.don-hang-ghi-chu-nhan {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.don-hang-ghi-chu-o {
+  height: 44px;
+  margin-top: 5px;
+  border-color: #D3CEC6;
+  border-radius: 6px;
+}
+
+.don-hang-thanh-toan {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  height: 54px;
+  margin-top: 13px;
+  padding: 0 19px 0 16px;
+  border: 1px solid #E8E5E0;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.don-hang-thanh-toan-chon {
+  border-color: #991C12;
+  background-color: #FFF9F5;
+}
+
+.don-hang-nut-doi {
+  height: 36px;
+  margin-left: auto;
+}
+
+/* --- Cột trái của trang 30 --- */
+.don-hang-da-dat {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 21px;
+  border-bottom: 1px solid #E8E5E0;
+}
+
+.don-hang-vong-tron-nho {
+  width: 53px;
+  height: 53px;
+  margin: 0;
+}
+
+.don-hang-giao-den {
+  padding: 20px 0 14px;
+  border-bottom: 1px solid #E8E5E0;
+}
+
+.don-hang-giao-den .don-hang-nguoi-nhan {
+  margin-top: 11px;
+}
+
+.don-hang-dong-thong-tin {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 56px;
+  border-bottom: 1px solid #E8E5E0;
+  color: #68635E;
+}
+
+.don-hang-muc-thanh-toan {
+  padding-top: 20px;
+}
+
+/* --- Cột phải: đơn hàng của bạn --- */
+.don-hang-gio {
+  padding: 23px;
+  border: 1px solid #E8E5E0;
+  border-radius: 10px;
+}
+
+.don-hang-gio-mon {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 18px;
+  padding-bottom: 19px;
+}
+
+.don-hang-gio-anh {
+  width: 75px;
+  height: 56px;
+  border-radius: 7px;
+  object-fit: cover;
+}
+
+.don-hang-gio-ten {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.don-hang-gio-so-luong {
+  color: #68635E;
+  font-size: 12px;
+}
+
+.don-hang-gio-tien {
+  padding: 8px 0;
+  border-top: 1px solid #E8E5E0;
+  border-bottom: 1px solid #E8E5E0;
+}
+
+.don-hang-gio-tien .don-hang-dong {
+  height: 37px;
+}
+
+.don-hang-tong-cong {
+  height: 65px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.don-hang-tong-cong-tien {
+  color: #991C12;
+  font-size: 21px;
+}
+
+.don-hang-nut-rong {
+  width: 100%;
+}
+
+.don-hang-ma-giam-gia {
+  margin-top: 69px;
+}
+
+.don-hang-ve-thuc-don {
+  display: block;
+  margin: 12px 0 2px;
+  text-align: center;
+}
+
+
+/* ==================== 7. PHƯƠNG THỨC THANH TOÁN (31) ==================== */
+
+.thanh-toan-trang {
+  max-width: 1080px;
+  font-size: 14px;
+}
+
+.thanh-toan-tieu-de-trang {
+  margin: 17px 0 25px;
+}
+
+/* Hai cột: menu tài khoản | phương thức thanh toán */
+.thanh-toan-bo-cuc {
+  display: grid;
+  grid-template-columns: 256px 694px;
+  gap: 63px;
+  max-width: 1080px;
+  padding: 0 20px 60px;
+}
+
+/* Cột trái: bỏ khung, chỉ giữ đường kẻ bên phải như Figma */
+.thanh-toan-cot-trai {
+  width: auto;
+  height: 245px;
+  padding: 0 21px 0 0;
+  border: none;
+  border-right: 1px solid #E8E5E0;
+  border-radius: 0;
+}
+
+.thanh-toan-nguoi-dung {
+  margin-bottom: 11px;
+  padding-bottom: 12px;
+}
+
+.thanh-toan-avatar {
+  width: 43px;
+  height: 43px;
+  background-color: #FFE7CA;
+  color: #991C12;
+  font-size: 16px;
+}
+
+.thanh-toan-cot-trai .thanh-toan-muc {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 40px;
+  padding: 0 11px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.thanh-toan-cot-trai .muc-dang-chon {
+  font-weight: 600;
+}
+
+.thanh-toan-dau {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: -6px 0 17px;
+}
+
+.thanh-toan-tieu-de {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.thanh-toan-nut-them {
+  width: 153px;
+  height: 40px;
+  border-radius: 6px;
+}
+
+/* Dòng "Thanh toán mặc định" */
+.thanh-toan-mac-dinh {
+  display: grid;
+  grid-template-columns: 453px 1fr;
+  align-items: center;
+  height: 50px;
+  margin-bottom: 18px;
+  padding: 0 16px;
+  border-radius: 8px;
+  background-color: #FFF2EA;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.thanh-toan-mac-dinh-ten {
+  color: #991C12;
+}
+
+/* Bấm "Đặt mặc định" sẽ mở
+   đúng dòng của phương thức đó bằng :target và ẩn dòng mặc định ban đầu */
+.thanh-toan-mac-dinh-vi {
+  display: none;
+}
+
+.thanh-toan-mac-dinh-vi:target {
+  display: grid;
+}
+
+.thanh-toan-mac-dinh-vi:target ~ .thanh-toan-mac-dinh-goc {
+  display: none;
+}
+
+/* Khi đã chọn ví thì bỏ đánh dấu ở thẻ cũ */
+.thanh-toan-mac-dinh-vi:target ~ .thanh-toan-dong-dang-chon {
+  border-color: #E8E5E0;
+  background-color: #FFFFFF;
+}
+
+.thanh-toan-mac-dinh-vi:target ~ .thanh-toan-dong-dang-chon .thanh-toan-dang-dung {
+  visibility: hidden;
+}
+
+/* Mỗi phương thức: nhãn | tên | mô tả | đặt mặc định | xóa */
+.thanh-toan-dong {
+  display: grid;
+  grid-template-columns: 97px 180px 209px 139px 1fr;
+  align-items: center;
+  height: 50px;
+  margin-bottom: 8px;
+  padding: 0 10px;
+  border: 1px solid #E8E5E0;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* Thẻ đang được chọn làm mặc định */
+.thanh-toan-dong-dang-chon {
+  border-color: #991C12;
+  background-color: #FFF9F5;
+}
+
+.thanh-toan-nhan {
+  width: 80px;
+  height: 33px;
+  border-radius: 6px;
+  object-fit: contain;
+}
+
+.thanh-toan-ten {
+  font-weight: 600;
+}
+
+.thanh-toan-mo-ta {
+  color: #68635E;
+  font-size: 13px;
+}
+
+.thanh-toan-dat-mac-dinh {
+  color: #991C12;
+  font-weight: 600;
+}
+
+.thanh-toan-xoa {
+  color: #68635E;
+  font-weight: 600;
+}
+
+.thanh-toan-dat-mac-dinh:hover,
+.thanh-toan-xoa:hover {
+  text-decoration: underline;
+}
+
+.thanh-toan-dang-dung {
+  color: #127449;
+  font-weight: 600;
+}
+
+
+/* ==================== 8. MÀN HÌNH NHỎ ==================== */
+
+@media (max-width: 1024px) {
+  .don-hang-trang {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  .don-hang-ba-cot,
+  .don-hang-ve-danh-sach + .don-hang-ba-cot {
+    grid-template-columns: 1fr;
+    padding-top: 32px;
+  }
+
+  /* Đưa thông tin đơn lên đầu */
+  .don-hang-thong-tin-don {
+    order: -1;
+  }
+
+  .don-hang-mon-da-dat {
+    height: auto;
+  }
+
+  .don-hang-hai-cot {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .don-hang-ma-giam-gia {
+    margin-top: 16px;
+  }
+
+  .thanh-toan-bo-cuc {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .thanh-toan-cot-trai {
+    height: auto;
+    padding-right: 0;
+    border-right: none;
+  }
+
+  .thanh-toan-mac-dinh {
+    grid-template-columns: 1fr auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .don-hang-thanh-cong {
+    padding-top: 48px;
+  }
+
+  .don-hang-dau-trang,
+  .don-hang-nguoi-nhan,
+  .don-hang-don-dau {
+    flex-wrap: wrap;
+    gap: 8px 12px;
+  }
+
+  .don-hang-cac-tab {
+    gap: 16px;
+  }
+
+  .don-hang-tab {
+    padding-right: 0;
+  }
+
+  .thanh-toan-dong {
+    grid-template-columns: 92px 1fr auto;
+    height: auto;
+    row-gap: 6px;
+    padding: 10px;
+  }
+
+  .thanh-toan-mo-ta {
+    grid-row: 2;
+    grid-column: 2;
+  }
+
+  .thanh-toan-xoa {
+    grid-row: 2;
+    grid-column: 3;
+    text-align: right;
+  }
+}
+
+
+/* Neo nền cố định đóng hộp :target không giật trang */
+.don-hang-neo { position: fixed; top: 0; left: 0; }
+
+/* ==================== 9. NÂNG CẤP TƯƠNG TÁC THUẦN CSS (25*, 27*, 29*, 31*) ==================== */
+
+/* Hộp chọn phương thức thanh toán & mã giảm giá dùng <details> tại chỗ (25*, 29*) */
+.don-hang-hop-chon {
+  border: 1px solid #991C12;
+  border-radius: 12px;
+  background-color: #FFFFFF;
+}
+
+.don-hang-hop-chon-ma {
+  margin-top: 16px;
+  border: 1px solid #E8E5E0;
+  border-radius: 12px;
+  background-color: #FFF2EA;
+}
+
+.don-hang-hop-chon-dau {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 54px;
+  padding: 12px 16px;
+  list-style: none;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: #24221F;
+}
+
+.don-hang-hop-chon-dau::-webkit-details-marker {
+  display: none;
+}
+
+.don-hang-hop-chon-ma .don-hang-hop-chon-dau {
+  justify-content: center;
+  color: #991C12;
+  font-weight: 700;
+}
+
+.don-hang-hop-chon-trai {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.don-hang-hop-chon-ds {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 16px 14px;
+  border-top: 1px solid #E8E5E0;
+  background-color: #FFFFFF;
+  border-radius: 0 0 12px 12px;
+}
+
+.don-hang-dong-radio {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 8px 10px;
+  border: 1px solid #E8E5E0;
+  border-radius: 8px;
+  font-size: 13.5px;
+  color: #24221F;
+  cursor: pointer;
+}
+
+.don-hang-dong-radio:hover {
+  border-color: #991C12;
+  background-color: #FFF9F5;
+}
+
+.don-hang-dong-radio input {
+  margin-top: 3px;
+  accent-color: #991C12;
+}
+
+.don-hang-dong-radio-mo-ta {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: #68635E;
+}
+
+.don-hang-ghi-chu-chon {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #68635E;
+}
+
+.don-hang-link-phu-chon {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #991C12;
+}
+
+.don-hang-link-phu-chon:hover {
+  text-decoration: underline;
+}
+
+/* Chọn 1-5 sao tương tác trong popup #danh-gia của 27.html / 27-tk.html */
+.don-hang-chon-sao {
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  gap: 8px;
+  margin: 10px 0 14px;
+}
+
+.don-hang-sao-nhan {
+  font-size: 32px;
+  line-height: 1;
+  color: #DFDBD5;
+  cursor: pointer;
+}
+
+.don-hang-sao-nhan:hover,
+.don-hang-sao-nhan:hover ~ .don-hang-sao-nhan,
+.don-hang-sao-input:checked ~ .don-hang-sao-nhan {
+  color: #F4A900;
+}
+
+/* Frame 31*: đổi phương thức mặc định thuần CSS (cập nhật đồng thời banner + viền đỏ + nhãn ✓) */
+.thanh-toan-mac-dinh-item {
+  display: none;
+}
+
+.thanh-toan-dong .thanh-toan-dang-dung {
+  display: none;
+}
+
+.thanh-toan-dong .thanh-toan-dat-mac-dinh {
+  display: inline;
+  cursor: pointer;
+}
+
+.thanh-toan-r-visa:checked ~ .thanh-toan-md-visa,
+.thanh-toan-r-mc:checked ~ .thanh-toan-md-mc,
+.thanh-toan-r-9012:checked ~ .thanh-toan-md-9012,
+.thanh-toan-r-cod:checked ~ .thanh-toan-md-cod,
+.thanh-toan-r-momo:checked ~ .thanh-toan-md-momo,
+.thanh-toan-r-zalo:checked ~ .thanh-toan-md-zalo,
+.thanh-toan-r-vqr:checked ~ .thanh-toan-md-vqr {
+  display: grid;
+}
+
+.thanh-toan-r-visa:checked ~ .thanh-toan-dong-visa,
+.thanh-toan-r-mc:checked ~ .thanh-toan-dong-mc,
+.thanh-toan-r-9012:checked ~ .thanh-toan-dong-9012,
+.thanh-toan-r-cod:checked ~ .thanh-toan-dong-cod,
+.thanh-toan-r-momo:checked ~ .thanh-toan-dong-momo,
+.thanh-toan-r-zalo:checked ~ .thanh-toan-dong-zalo,
+.thanh-toan-r-vqr:checked ~ .thanh-toan-dong-vqr {
+  border-color: #991C12;
+  background-color: #FFF9F5;
+}
+
+.thanh-toan-r-visa:checked ~ .thanh-toan-dong-visa .thanh-toan-dang-dung,
+.thanh-toan-r-mc:checked ~ .thanh-toan-dong-mc .thanh-toan-dang-dung,
+.thanh-toan-r-9012:checked ~ .thanh-toan-dong-9012 .thanh-toan-dang-dung,
+.thanh-toan-r-cod:checked ~ .thanh-toan-dong-cod .thanh-toan-dang-dung,
+.thanh-toan-r-momo:checked ~ .thanh-toan-dong-momo .thanh-toan-dang-dung,
+.thanh-toan-r-zalo:checked ~ .thanh-toan-dong-zalo .thanh-toan-dang-dung,
+.thanh-toan-r-vqr:checked ~ .thanh-toan-dong-vqr .thanh-toan-dang-dung {
+  display: inline;
+}
+
+.thanh-toan-r-visa:checked ~ .thanh-toan-dong-visa .thanh-toan-dat-mac-dinh,
+.thanh-toan-r-mc:checked ~ .thanh-toan-dong-mc .thanh-toan-dat-mac-dinh,
+.thanh-toan-r-9012:checked ~ .thanh-toan-dong-9012 .thanh-toan-dat-mac-dinh,
+.thanh-toan-r-cod:checked ~ .thanh-toan-dong-cod .thanh-toan-dat-mac-dinh,
+.thanh-toan-r-momo:checked ~ .thanh-toan-dong-momo .thanh-toan-dat-mac-dinh,
+.thanh-toan-r-zalo:checked ~ .thanh-toan-dong-zalo .thanh-toan-dat-mac-dinh,
+.thanh-toan-r-vqr:checked ~ .thanh-toan-dong-vqr .thanh-toan-dat-mac-dinh {
+  display: none;
+}
+
+/* Tính tiền trực tiếp theo số lượng (1 <-> 2) & mã giảm giá trên 25, 25-ct, 29, 29-ct */
+.don-hang-sl-nho {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-top: 6px;
+  height: 26px;
+  padding: 0 3px;
+  border: 1px solid #E8E5E0;
+  border-radius: 6px;
+  background-color: #FFFFFF;
+}
+
+.don-hang-sl-nut {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+  color: #24221F;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.don-hang-sl-nut:hover {
+  background-color: #F6F5F2;
+}
+
+.don-hang-sl-nut-khoa {
+  color: #C9C4BE;
+  cursor: default;
+}
+
+.don-hang-sl-so {
+  min-width: 16px;
+  text-align: center;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #24221F;
+}
+
+.don-hang-dong-giam {
+  display: none;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #127449;
+}
+
+.don-hang-canh-bao-ma {
+  display: none;
+  margin-top: 10px;
+  padding: 8px 10px;
+  border-radius: 6px;
+  background-color: #FFF2EA;
+  color: #991C12;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.don-hang-ma-nhan,
+.don-hang-tong-val {
+  display: none;
+}
+
+.don-hang-sl-1:checked ~ .dau-trang .don-hang-hien-2,
+.don-hang-sl-1:checked ~ .don-hang-trang .don-hang-hien-2,
+.don-hang-sl-1:checked ~ .gio-lop-phu .gio-hien-2 {
+  display: none;
+}
+
+.don-hang-sl-2:checked ~ .dau-trang .don-hang-hien-1,
+.don-hang-sl-2:checked ~ .don-hang-trang .don-hang-hien-1,
+.don-hang-sl-2:checked ~ .gio-lop-phu .gio-hien-1 {
+  display: none;
+}
+
+.don-hang-ma-khong:checked ~ .don-hang-trang .don-hang-mn-khong,
+.don-hang-ma-mam10:checked ~ .don-hang-trang .don-hang-mn-mam10,
+.don-hang-ma-free:checked ~ .don-hang-trang .don-hang-mn-free,
+.don-hang-ma-c20:checked ~ .don-hang-trang .don-hang-mn-c20 {
+  display: inline;
+}
+
+.don-hang-ma-khong:checked ~ .don-hang-trang .don-hang-opt-khong,
+.don-hang-ma-mam10:checked ~ .don-hang-trang .don-hang-opt-mam10,
+.don-hang-ma-free:checked ~ .don-hang-trang .don-hang-opt-free,
+.don-hang-ma-c20:checked ~ .don-hang-trang .don-hang-opt-c20 {
+  border-color: #991C12;
+  background-color: #FFF8F4;
+}
+
+.don-hang-sl-1:checked ~ .don-hang-ma-mam10:checked ~ .don-hang-trang .don-hang-giam-1-mam10,
+.don-hang-sl-2:checked ~ .don-hang-ma-mam10:checked ~ .don-hang-trang .don-hang-giam-2-mam10,
+.don-hang-ma-free:checked ~ .don-hang-trang .don-hang-giam-free,
+.don-hang-sl-2:checked ~ .don-hang-ma-c20:checked ~ .don-hang-trang .don-hang-giam-2-c20 {
+  display: flex;
+}
+
+.don-hang-sl-1:checked ~ .don-hang-ma-c20:checked ~ .don-hang-trang .don-hang-canh-bao-c20 {
+  display: block;
+}
+
+.don-hang-sl-1:checked ~ .don-hang-ma-khong:checked ~ .don-hang-trang .don-hang-t-1-khong,
+.don-hang-sl-1:checked ~ .don-hang-ma-mam10:checked ~ .don-hang-trang .don-hang-t-1-mam10,
+.don-hang-sl-1:checked ~ .don-hang-ma-free:checked ~ .don-hang-trang .don-hang-t-1-free,
+.don-hang-sl-1:checked ~ .don-hang-ma-c20:checked ~ .don-hang-trang .don-hang-t-1-c20,
+.don-hang-sl-2:checked ~ .don-hang-ma-khong:checked ~ .don-hang-trang .don-hang-t-2-khong,
+.don-hang-sl-2:checked ~ .don-hang-ma-mam10:checked ~ .don-hang-trang .don-hang-t-2-mam10,
+.don-hang-sl-2:checked ~ .don-hang-ma-free:checked ~ .don-hang-trang .don-hang-t-2-free,
+.don-hang-sl-2:checked ~ .don-hang-ma-c20:checked ~ .don-hang-trang .don-hang-t-2-c20 {
+  display: inline;
+}
+
+@media (max-width: 600px) {
+  .don-hang-trang {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .don-hang-buoc {
+    flex-wrap: wrap;
+    gap: 6px 10px;
+  }
+
+  .don-hang-hang-nut {
+    flex-direction: column;
+  }
+
+  .don-hang-hang-nut .don-hang-nut {
+    width: 100%;
+  }
+
+  .thanh-toan-dong {
+    grid-template-columns: 74px 1fr auto;
+    height: auto;
+    row-gap: 6px;
+    padding: 10px;
+  }
+
+  .thanh-toan-nhan {
+    width: 66px;
+    height: 28px;
+  }
+
+  .thanh-toan-dau {
+    flex-wrap: wrap;
+  }
+}
+
+/* === TRANG TRA CỨU ĐƠN HÀNG NHANH (don-va-thanh-toan (Dũng)/tra-cuu-don.html) === */
+.don-hang-tc-khung {
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 32px 16px 56px;
+}
+
+.don-hang-tc-dau {
+  margin-bottom: 22px;
+}
+
+.don-hang-tc-dau h1 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #24221F;
+  margin-bottom: 6px;
+}
+
+.don-hang-tc-dau p {
+  color: #68635E;
+  font-size: 14.5px;
+}
+
+.don-hang-tc-hop-tim {
+  padding: 20px;
+  border: 1px solid #E8E5E0;
+  border-radius: 14px;
+  background-color: #FFFFFF;
+  margin-bottom: 20px;
+}
+
+.don-hang-tc-goi-y {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.don-hang-tc-goi-y span {
+  font-size: 13px;
+  color: #68635E;
+}
+
+.don-hang-tc-chip {
+  padding: 6px 12px;
+  border: 1px solid #E8E5E0;
+  border-radius: 8px;
+  background-color: #F6F5F2;
+  color: #24221F;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.don-hang-tc-chip:hover {
+  border-color: #991C12;
+  background-color: #FFF2EA;
+  color: #991C12;
+}
+
+.don-hang-tc-ket-qua {
+  display: none;
+  padding: 22px;
+  border: 1px solid #E8E5E0;
+  border-radius: 14px;
+  background-color: #FFFFFF;
+}
+
+.don-hang-tc-r1:checked ~ .don-hang-tc-hop-tim .don-hang-tc-c1,
+.don-hang-tc-r2:checked ~ .don-hang-tc-hop-tim .don-hang-tc-c2,
+.don-hang-tc-r3:checked ~ .don-hang-tc-hop-tim .don-hang-tc-c3 {
+  border-color: #991C12;
+  background-color: #991C12;
+  color: #FFFFFF;
+}
+
+.don-hang-tc-r1:checked ~ .don-hang-tc-kq1,
+.don-hang-tc-r2:checked ~ .don-hang-tc-kq2,
+.don-hang-tc-r3:checked ~ .don-hang-tc-kq3 {
+  display: block;
+}
+
+.don-hang-tc-buoc {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin: 18px 0;
+}
+
+.don-hang-tc-o-buoc {
+  padding: 12px;
+  border: 1px solid #E8E5E0;
+  border-radius: 10px;
+  background-color: #FAF9F6;
+  font-size: 12.5px;
+  color: #68635E;
+}
+
+.don-hang-tc-o-buoc strong {
+  display: block;
+  color: #24221F;
+  font-size: 13px;
+  margin-bottom: 2px;
+}
+
+.don-hang-tc-xong {
+  border-color: #127449;
+  background-color: #E4F7ED;
+}
+
+.don-hang-tc-xong strong {
+  color: #127449;
+}
+
+.don-hang-tc-dang {
+  border-color: #991C12;
+  background-color: #FFF2EA;
+}
+
+.don-hang-tc-dang strong {
+  color: #991C12;
+}
+
+@media (max-width: 640px) {
+  .don-hang-tc-buoc {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
