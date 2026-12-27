@@ -97,7 +97,7 @@ img {
    Dùng data-frame để giữ khác biệt của từng frame. */
 .dau-trang, .dau-trang * { box-sizing: border-box; }
 .dau-trang {
-  --gap: 32.633333px;
+  --gap: 25.6px;
   --pin: 20.7px;
   --lens: 18px;
   --receipt: 18.9px;
@@ -150,26 +150,23 @@ img {
 .link-header[data-muc="don"] { width: 91.1px; }
 .link-header[data-muc="don"] img { width: var(--receipt); height: var(--receipt); }
 [data-frame="01"] [data-muc="don"], [data-frame="02"] [data-muc="don"] {
-  height: 36px; line-height: 19.8px; margin-right: -5.633333px;
+  height: 36px; line-height: 19.8px;
 }
 .dau-trang .nut-gio-header, .dau-trang .nut-dat-moi {
   background: #FFDC71; color: #802707; border-radius: 5.4px;
   justify-content: center; font-weight: 700; padding: 0 16.2px; gap: 8.1px;
 }
-.nut-gio-header { position: relative; width: 124.2px; height: 37.8px; }
+/* Nút giỏ hàng thống nhất trên mọi trang: icon + chữ + số món nằm cùng hàng, không đè chữ */
+.nut-gio-header { position: relative; min-width: 146.5px; width: auto; height: 37.8px; flex-shrink: 0; }
 .nut-gio-header img, .nut-dat-moi img, .hop-menu-tk img { width: 18px; height: 18px; }
-[data-frame="01"] .nut-gio-header, [data-frame="02"] .nut-gio-header {
-  padding: 0; gap: 7.2px; line-height: 19.8px;
-}
-.nut-gio-header > span:first-of-type { width: 61px; }
 .so-luong-gio {
-  position: absolute; top: 1.8px; right: 2.7px; justify-content: center;
-  width: 19.8px; height: 19.8px; border-radius: 18px;
-  background: #FFFFFF; color: #991C12; font-size: 9.9px;
+  position: static; flex: none; justify-content: center;
+  min-width: 18.9px; height: 18.9px; padding: 0 5px; border-radius: 999px;
+  background: #991C12; color: #FFFFFF; font-size: 10.8px; font-weight: 700; line-height: 1;
 }
 /* B và A sao */
 .dau-trang[data-frame="18"], .dau-trang[data-frame="23"], .dau-trang[data-frame="25"] {
-  --pin: 18px; --lens: 16.2px; --receipt: 18px; --gap: 26.92px;
+  --pin: 18px; --lens: 16.2px; --receipt: 18px; --gap: 22.46px;
 }
 .dau-trang[data-frame="23"] { --gap: 39.68px; }
 .dau-trang[data-frame="25"] { --gap: 26.18px; }
@@ -184,11 +181,6 @@ img {
 [data-kieu] .o-dia-chi strong { margin-top: .85px; font-size: 11.7px; line-height: 18.9px; }
 [data-kieu] .o-tim-kiem { font-weight: 400; line-height: 18.9px; }
 [data-kieu] .link-header[data-muc="don"] { width: 90.2px; }
-[data-kieu="khach"] .nut-gio-header { width: 146.5px; }
-[data-kieu="khach"] .so-luong-gio {
-  position: static; width: 18.9px; height: 18.9px; border-radius: 9.45px;
-  background: #991C12; color: #FFFFFF; font-size: 10.8px; line-height: 16.2px;
-}
 .nut-dat-moi { width: 147.5px; min-height: 45px; font-size: 14.4px; line-height: 21.6px; }
 .nut-dat-moi span { width: 89px; }
 [data-frame="26"] .link-header, [data-frame="27"] .link-header { gap: 8.1px; }
