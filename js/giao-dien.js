@@ -58,9 +58,9 @@
 
   function duongDanXacNhan() {
     if (laTrangThanhVien()) {
-      return KHO.duongDan("don-va-thanh-toan (Dũng)/xac-nhan-thanh-vien.html");
+      return KHO.duongDan("don-va-thanh-toan (Dung)/xac-nhan-thanh-vien.html");
     }
-    return KHO.duongDan("mon-va-gio-hang (Đức)/xac-nhan-don.html");
+    return KHO.duongDan("mon-va-gio-hang (Duc)/xac-nhan-don.html");
   }
 
   // ---- MODAL GIỎ HÀNG THẬT TOÀN CỤC ----
@@ -139,7 +139,7 @@
         '<p class="gio-trong-mo-ta">Bấm nút + trên món ăn hoặc tìm nhanh ở thanh tìm kiếm để thêm vào giỏ.</p>' +
         '<div class="gio-nhom-nut">' +
           '<button type="button" class="gio-nut-phu" data-dong-gio="1">Đóng</button>' +
-          '<a href="' + thoatHtml(KHO.duongDan("trang-chu-dang-nhap (Hưng)/tim-kiem.html")) + '" class="gio-nut-chinh">Khám phá thực đơn</a>' +
+          '<a href="' + thoatHtml(KHO.duongDan("trang-chu-dang-nhap (Hung)/tim-kiem.html")) + '" class="gio-nut-chinh">Khám phá thực đơn</a>' +
         '</div>';
       return;
     }
@@ -295,7 +295,7 @@
       }
       html += '</div>';
 
-      var linkTrangTim = KHO.duongDan("trang-chu-dang-nhap (Hưng)/tim-kiem.html") +
+      var linkTrangTim = KHO.duongDan("trang-chu-dang-nhap (Hung)/tim-kiem.html") +
         (kw ? "?q=" + encodeURIComponent(kw) : "");
       html +=
         '<a class="js-goi-y-tat-ca" href="' + thoatHtml(linkTrangTim) + '">Xem toàn bộ ' + ketQua.length + ' kết quả trên trang tìm kiếm →</a>';
@@ -342,7 +342,7 @@
         hopGoiY.hidden = true;
         document.dispatchEvent(new CustomEvent("mam:tim-kiem", { detail: { tuKhoa: kw } }));
       } else {
-        var dich = KHO.duongDan("trang-chu-dang-nhap (Hưng)/tim-kiem.html") +
+        var dich = KHO.duongDan("trang-chu-dang-nhap (Hung)/tim-kiem.html") +
           (kw ? "?q=" + encodeURIComponent(kw) : "");
         global.location.href = dich;
       }

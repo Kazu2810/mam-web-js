@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kho Voucher của tôi | Măm!</title>
+  <!-- 100% HTML/CSS tĩnh, áp dụng quy chuẩn unslop, nhúng cục bộ font Be Vietnam Pro -->
+  <link rel="stylesheet" href="../css/chung.css">
+  <link rel="stylesheet" href="../css/mon-va-gio-hang (Duc).css">
+</head>
+<body class="voucher-nen-trang">
+  <div id="gio-dong" class="gio-neo-dong"></div>
+  <!-- Neo nền cố định giúp đóng hộp điều kiện :target không giật trang -->
+  <div id="vc-nen" class="voucher-neo-nen"></div>
+
+  <!-- Header B (đã đăng nhập Minh Anh + menu xổ xuống có Kho Voucher) -->
+  <div class="voucher-header-co-dinh">
+    <header class="dau-trang" data-frame="18" data-kieu="tai-khoan">
+      <div class="khung dau-trang-noi-dung">
+        <div class="dau-trang-trai">
+          <a class="logo-mam" href="../trang-chu-dang-nhap (Hung)/trang-chu-thanh-vien.html"><img src="../images/dung-chung/logo-mam-trang-54.png" alt="Măm!"></a>
+          <a class="o-dia-chi" href="#dia-chi">
+            <img src="../images/tai-khoan/ghim.svg" alt="">
+            <span>Giao đến<strong>96A Trần Phú, Hà Đông</strong></span>
+            <img src="../images/tai-khoan/xuong-trang.svg" alt="">
+          </a>
+        </div>
+        <a class="o-tim-kiem" href="../trang-chu-dang-nhap (Hung)/tim-kiem.html">
+          <img src="../images/dung-chung/tim.svg" alt="">
+          <span>Tìm món hoặc quán</span>
+          <img src="../images/dung-chung/xuong-xam.svg" alt="">
+        </a>
+        <nav class="nhom-phai-header">
+          <a class="link-header" data-muc="don" href="../don-va-thanh-toan (Dung)/don-hang-thanh-vien.html"><img src="../images/dat-hang/don.svg" alt="">Đơn hàng</a>
+          <details class="menu-tai-khoan">
+            <summary><span class="avatar-nho">MA</span><span>Minh Anh</span><img src="../images/tai-khoan/xuong-trang.svg" alt=""></summary>
+            <div class="hop-menu-tk">
+              <a class="hop-menu-tk-dau" href="../tai-khoan (Hieu)/thong-tin-tai-khoan.html">
+                <span class="avatar-nho">MA</span>
+                <span>Nguyễn Minh Anh<small>0901 234 567</small></span>
+              </a>
+              <hr>
+              <a href="../tai-khoan (Hieu)/thong-tin-tai-khoan.html"><img src="../images/tai-khoan/ho-so.svg" alt="">Thông tin tài khoản</a>
+              <a href=""><img src="../images/dat-hang/voucher.svg" alt="">Kho Voucher</a>
+              <a href="mam-xu.html"><img src="../images/dat-hang/tien.svg" alt="">Măm! Xu</a>
+              <a href="../trang-chu-dang-nhap (Hung)/yeu-thich.html"><img src="../images/dung-chung/yeu-thich.svg" alt="">Món yêu thích</a>
+              <a href="../tai-khoan (Hieu)/so-dia-chi.html"><img src="../images/tai-khoan/so-dia-chi.svg" alt="">Sổ địa chỉ</a>
+              <a href="../don-va-thanh-toan (Dung)/thanh-toan.html"><img src="../images/dat-hang/the.svg" alt="">Thanh toán</a>
+              <a href="../tai-khoan (Hieu)/cai-dat.html"><img src="../images/tai-khoan/cai-dat.svg" alt="">Cài đặt</a>
+              <hr>
+              <a class="hop-menu-tk-xuat" href="../index.html"><img src="../images/tai-khoan/dang-xuat.svg" alt="">Đăng xuất</a>
+            </div>
+          </details>
+          <a class="nut-gio-header" href="#gio-06"><img src="../images/dat-hang/gio.svg" alt=""><span>Giỏ hàng</span><span class="so-luong-gio">0</span></a>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <!-- Nội dung chính -->
+  <main class="khung voucher-trang">
+    <!-- 1. Điều hướng phụ -->
+    <div class="voucher-dieu-huong-phu">
+      <a href="../trang-chu-dang-nhap (Hung)/trang-chu-thanh-vien.html" class="voucher-nut-quay-lai">‹ Thực đơn</a>
+      <nav class="voucher-breadcrumb" aria-label="Vị trí trang">
+        <a href="../trang-chu-dang-nhap (Hung)/trang-chu-thanh-vien.html">Trang chủ</a>
+        <span>/</span>
+        <a href="../tai-khoan (Hieu)/thong-tin-tai-khoan.html">Tài khoản</a>
+        <span>/</span>
+        <strong>Kho Voucher</strong>
+      </nav>
+    </div>
+
+    <!-- 2. Đầu khung Kho Voucher -->
+    <section class="voucher-dau-trang">
+      <div class="voucher-dau-trai">
+        <span class="voucher-nhan-phu">Tài khoản Minh Anh</span>
+        <h1 class="voucher-tieu-de">Kho Voucher của tôi</h1>
+        <p class="voucher-mo-ta">Quản lý mã giảm giá, miễn phí giao hàng và ưu đãi đối tác. Áp dụng tối đa 1 mã mỗi đơn tại bước xác nhận đơn hàng.</p>
+      </div>
+      <div class="voucher-dau-phai">
+        <a href="khuyen-mai.html" class="voucher-nut-phu">Khuyến mãi và ưu đãi</a>
+        <a href="mam-xu.html" class="voucher-nut-phu">Măm! Xu</a>
+      </div>
+    </section>
+
+    <!-- 3. Hàng 4 ô thống kê nhanh -->
+    <section class="voucher-kpi-luoi">
+      <article class="voucher-kpi-the">
+        <p class="voucher-kpi-nhan">Mã đang khả dụng</p>
+        <p class="voucher-kpi-so">6 mã</p>
+        <p class="voucher-kpi-phu">Mốc hôm nay · 26/12/2026</p>
+      </article>
+      <article class="voucher-kpi-the voucher-kpi-xanh">
+        <p class="voucher-kpi-nhan">Miễn phí giao hàng</p>
+        <p class="voucher-kpi-so">1 mã</p>
+        <p class="voucher-kpi-phu">Hỗ trợ tối đa 15.000đ phí giao</p>
+      </article>
+      <article class="voucher-kpi-the voucher-kpi-canh-bao">
+        <p class="voucher-kpi-nhan">Hết hạn trong 2 ngày</p>
+        <p class="voucher-kpi-so">1 mã</p>
+        <p class="voucher-kpi-phu">KFC25 · HSD 28/12/2026</p>
+      </article>
+      <article class="voucher-kpi-the">
+        <p class="voucher-kpi-nhan">Tiết kiệm tháng 12</p>
+        <p class="voucher-kpi-so">30.000đ</p>
+        <p class="voucher-kpi-phu">Từ NOEL2026 · #MAM0820</p>
+      </article>
+    </section>
+
+    <!-- 4. Thanh nhập mã voucher -->
+    <section class="voucher-thanh-nhap">
+      <div class="voucher-hang-nhap">
+        <label for="vc-ma-nhap" class="voucher-nhan-nhap">Mã Voucher</label>
+        <input id="vc-ma-nhap" type="text" class="voucher-o-nhap-ma" placeholder="Nhập mã voucher">
+        <a href="#vc-thong-bao-luu" class="voucher-nut-luu">Lưu</a>
+      </div>
+      <div class="voucher-hang-goi-y">
+        <span>Mã phổ biến</span>
+        <a href="#dk-combo20" class="voucher-chip-goi-y">COMBO20</a>
+        <a href="#dk-mam10" class="voucher-chip-goi-y">MAM10</a>
+        <a href="#dk-freeship" class="voucher-chip-goi-y">FREESHIP</a>
+      </div>
+    </section>
+
+    <!-- 5. Thanh tab lọc ngang 6 mục (CSS thuần :checked + ~) -->
+    <input type="radio" id="vc-tab-tat-ca" name="vc-tab" class="an-di" checked>
+    <input type="radio" id="vc-tab-giam" name="vc-tab" class="an-di">
+    <input type="radio" id="vc-tab-freeship" name="vc-tab" class="an-di">
+    <input type="radio" id="vc-tab-doi-tac" name="vc-tab" class="an-di">
+    <input type="radio" id="vc-tab-sap-het" name="vc-tab" class="an-di">
+    <input type="radio" id="vc-tab-lich-su" name="vc-tab" class="an-di">
+
+    <nav class="voucher-thanh-tab" aria-label="Lọc voucher">
+      <label for="vc-tab-tat-ca" class="voucher-tab voucher-lbl-tat-ca">Tất cả <span class="voucher-tab-so">6</span></label>
+      <label for="vc-tab-giam" class="voucher-tab voucher-lbl-giam">Giảm giá món <span class="voucher-tab-so">2</span></label>
+      <label for="vc-tab-freeship" class="voucher-tab voucher-lbl-freeship">Freeship <span class="voucher-tab-so">1</span></label>
+      <label for="vc-tab-doi-tac" class="voucher-tab voucher-lbl-doi-tac">Đối tác quán <span class="voucher-tab-so">3</span></label>
+      <label for="vc-tab-sap-het" class="voucher-tab voucher-lbl-sap-het">Sắp hết hạn <span class="voucher-tab-so">1</span></label>
+      <label for="vc-tab-lich-su" class="voucher-tab voucher-lbl-lich-su">Đã dùng · Hết hạn <span class="voucher-tab-so">2</span></label>
+    </nav>
+
+    <!-- 6. Nhóm 1: Voucher đang có hiệu lực (6 vé · 3 hàng × 2 cột) -->
+    <section class="voucher-nhom voucher-nhom-hieu-luc">
+      <div class="voucher-nhom-dau">
+        <h2 class="voucher-nhom-tieu-de">Voucher đang có hiệu lực</h2>
+        <span class="voucher-nhom-phu">6 vé · Mốc 26/12/2026</span>
+      </div>
+      <div class="voucher-luoi-ve">
+        <!-- Vé 1: COMBO20 -->
+        <article class="voucher-ve voucher-loai-giam">
+          <span class="voucher-ruy-bang voucher-ruy-bang-do">Có hạn</span>
+          <div class="voucher-cuong voucher-cuong-mam">
+            <div class="voucher-logo-hop"><img src="../images/dung-chung/logo-mam-tron.png" alt="Logo Măm!"></div>
+            <span class="voucher-cuong-ten">Măm!</span>
+          </div>
+          <div class="voucher-than">
+            <div>
+              <h3 class="voucher-tieu-de-ve">Giảm 20.000đ cho Combo</h3>
+              <p class="voucher-dieu-kien-ve">Đơn tối thiểu 149.000đ</p>
+              <div class="voucher-nhom-nhan">
+                <span class="voucher-nhan-ma">COMBO20</span>
+                <span class="voucher-nhan-pham-vi">Combo Măm!</span>
+              </div>
+            </div>
+            <div>
+              <div class="voucher-tien-do-khe">
+                <div class="voucher-tien-do-hang">
+                  <div class="voucher-thanh-tien-do"><span class="voucher-tien-do-fill voucher-pct-78"></span></div>
+                  <span class="voucher-tien-do-chu">Đã dùng 78%</span>
+                </div>
+              </div>
+              <p class="voucher-han-dung">HSD 31/01/2027 · còn 36 ngày</p>
+            </div>
+          </div>
+          <div class="voucher-cot-hanh-dong">
+            <a href="xac-nhan-don.html" class="voucher-nut-dung">Dùng ngay ›</a>
+            <a href="#dk-combo20" class="voucher-link-dk">Điều kiện</a>
+          </div>
+        </article>
+
+        <!-- Vé 2: FREESHIP -->
+        <article class="voucher-ve voucher-loai-freeship">
+          <span class="voucher-ruy-bang voucher-ruy-bang-xanh">Phổ biến</span>
+          <div class="voucher-cuong voucher-cuong-freeship">
+            <div class="voucher-logo-hop voucher-logo-hop-icon"><img src="../images/dat-hang/xe-giao-hang.svg" alt="Giao nhanh"></div>
+            <span class="voucher-cuong-ten">Giao nhanh</span>
+          </div>
+          <div class="voucher-than">
+            <div>
+              <h3 class="voucher-tieu-de-ve">Miễn phí giao tối đa 15.000đ</h3>
+              <p class="voucher-dieu-kien-ve">Đơn tối thiểu 79.000đ</p>
+              <div class="voucher-nhom-nhan">
+                <span class="voucher-nhan-ma">FREESHIP</span>
+                <span class="voucher-nhan-pham-vi">Toàn hệ thống</span>
+              </div>
+            </div>
+            <div>
+              <div class="voucher-tien-do-khe">
+                <div class="voucher-tien-do-hang">
+                  <div class="voucher-thanh-tien-do"><span class="voucher-tien-do-fill voucher-tien-do-xanh voucher-pct-64"></span></div>
+                  <span class="voucher-tien-do-chu">Đã dùng 64%</span>
+                </div>
+              </div>
+              <p class="voucher-han-dung">HSD 31/01/2027 · còn 36 ngày</p>
+            </div>
+          </div>
+          <div class="voucher-cot-hanh-dong">
+            <a href="xac-nhan-don.html" class="voucher-nut-dung">Dùng ngay ›</a>
+            <a href="#dk-freeship" class="voucher-link-dk">Điều kiện</a>
+          </div>
+        </article>
+
+        <!-- Vé 3: MAM10 -->
+        <article class="voucher-ve voucher-loai-giam">
+          <span class="voucher-ruy-bang">Khách mới</span>
+          <div class="voucher-cuong voucher-cuong-mam">
+            <div class="voucher-logo-hop"><img src="../images/dung-chung/logo-mam-tron.png" alt="Logo Măm!"></div>
+            <span class="voucher-cuong-ten">Măm!</span>
+          </div>
+          <div class="voucher-than">
+            <div>
+              <h3 class="voucher-tieu-de-ve">Giảm 10% tối đa 30.000đ</h3>
+              <p class="voucher-dieu-kien-ve">Đơn đầu tối thiểu 0đ</p>
+              <div class="voucher-nhom-nhan">
+                <span class="voucher-nhan-ma">MAM10</span>
+                <span class="voucher-nhan-pham-vi">Đơn đầu tiên</span>
+              </div>
+            </div>
+            <div>
+              <div class="voucher-tien-do-khe">
+                <div class="voucher-tien-do-hang">
+                  <div class="voucher-thanh-tien-do"><span class="voucher-tien-do-fill voucher-pct-45"></span></div>
+                  <span class="voucher-tien-do-chu">Đã dùng 45%</span>
+                </div>
+              </div>
+              <p class="voucher-han-dung">HSD 31/01/2027 · còn 36 ngày</p>
+            </div>
+          </div>
+          <div class="voucher-cot-hanh-dong">
+            <a href="xac-nhan-don.html" class="voucher-nut-dung">Dùng ngay ›</a>
+            <a href="#dk-mam10" class="voucher-link-dk">Điều kiện</a>
+          </div>
+        </article>
+
+        <!-- Vé 4: KFC25 -->
+        <article class="voucher-ve voucher-loai-doi-tac voucher-loai-sap-het">
+          <span class="voucher-ruy-bang voucher-ruy-bang-do">Sắp hết hạn</span>
+          <div class="voucher-cuong voucher-cuong-kfc">
+            <div class="voucher-logo-hop"><img src="../images/dung-chung/logo-kfc.jpg" alt="Logo KFC"></div>
+            <span class="voucher-cuong-ten">KFC</span>
+          </div>
+          <div class="voucher-than">
+            <div>
+              <h3 class="voucher-tieu-de-ve">Giảm 25.000đ menu Gà rán</h3>
+              <p class="voucher-dieu-kien-ve">Đơn tối thiểu 129.000đ</p>
+              <div class="voucher-nhom-nhan">
+                <span class="voucher-nhan-ma">KFC25</span>
+                <span class="voucher-nhan-pham-vi">Quán KFC</span>
+              </div>
+            </div>
+            <div>
+              <div class="voucher-tien-do-khe">
+                <div class="voucher-tien-do-hang">
+                  <div class="voucher-thanh-tien-do"><span class="voucher-tien-do-fill voucher-pct-91"></span></div>
+                  <span class="voucher-tien-do-chu">Đã dùng 91%</span>
+                </div>
+              </div>
+              <p class="voucher-han-dung">HSD 28/12/2026 · <strong>còn 2 ngày</strong></p>
+            </div>
+          </div>
+          <div class="voucher-cot-hanh-dong">
+            <a href="../trang-chu-dang-nhap (Hung)/tim-kiem.html" class="voucher-nut-dung">Dùng ngay ›</a>
+            <a href="#dk-kfc25" class="voucher-link-dk">Điều kiện</a>
+          </div>
+        </article>
+
+        <!-- Vé 5: MCD15 -->
+        <article class="voucher-ve voucher-loai-doi-tac">
+          <span class="voucher-ruy-bang">Đối tác</span>
+          <div class="voucher-cuong voucher-cuong-mcd">
+            <div class="voucher-logo-hop"><img src="../images/dung-chung/logo-mcdonalds.jpg" alt="Logo McDonald's"></div>
+            <span class="voucher-cuong-ten">McDonald’s</span>
+          </div>
+          <div class="voucher-than">
+            <div>
+              <h3 class="voucher-tieu-de-ve">Giảm 15% Combo Big Mac</h3>
+              <p class="voucher-dieu-kien-ve">Đơn tối thiểu 99.000đ (tối đa 35k)</p>
+              <div class="voucher-nhom-nhan">
+                <span class="voucher-nhan-ma">MCD15</span>
+                <span class="voucher-nhan-pham-vi">McDonald’s</span>
+              </div>
+            </div>
+            <div>
+              <div class="voucher-tien-do-khe">
+                <div class="voucher-tien-do-hang">
+                  <div class="voucher-thanh-tien-do"><span class="voucher-tien-do-fill voucher-pct-52"></span></div>
+                  <span class="voucher-tien-do-chu">Đã dùng 52%</span>
+                </div>
+              </div>
+              <p class="voucher-han-dung">HSD 10/01/2027 · còn 15 ngày</p>
+            </div>
+          </div>
+          <div class="voucher-cot-hanh-dong">
+            <a href="../trang-chu-dang-nhap (Hung)/tim-kiem.html" class="voucher-nut-dung">Dùng ngay ›</a>
+            <a href="#dk-mcd15" class="voucher-link-dk">Điều kiện</a>
+          </div>
+        </article>
+
+        <!-- Vé 6: BK20K -->
+        <article class="voucher-ve voucher-loai-doi-tac">
+          <span class="voucher-ruy-bang">Mỗi ngày</span>
+          <div class="voucher-cuong voucher-cuong-bk">
+            <div class="voucher-logo-hop"><img src="../images/dung-chung/logo-burger-king.jpg" alt="Logo Burger King"></div>
+            <span class="voucher-cuong-ten">Burger King</span>
+          </div>
+          <div class="voucher-than">
+            <div>
+              <h3 class="voucher-tieu-de-ve">Giảm 20.000đ Burger Whopper</h3>
+              <p class="voucher-dieu-kien-ve">Đơn tối thiểu 110.000đ</p>
+              <div class="voucher-nhom-nhan">
+                <span class="voucher-nhan-ma">BK20K</span>
+                <span class="voucher-nhan-pham-vi">Burger King</span>
+              </div>
+            </div>
+            <div>
+              <div class="voucher-tien-do-khe">
+                <div class="voucher-tien-do-hang">
+                  <div class="voucher-thanh-tien-do"><span class="voucher-tien-do-fill voucher-pct-60"></span></div>
+                  <span class="voucher-tien-do-chu">Đã dùng 60%</span>
+                </div>
+              </div>
+              <p class="voucher-han-dung">HSD 12/01/2027 · còn 17 ngày</p>
+            </div>
+          </div>
+          <div class="voucher-cot-hanh-dong">
+            <a href="../trang-chu-dang-nhap (Hung)/tim-kiem.html" class="voucher-nut-dung">Dùng ngay ›</a>
+            <a href="#dk-bk20k" class="voucher-link-dk">Điều kiện</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. Nhóm 2: Sắp có hiệu lực (2 vé · 1 hàng × 2 cột) -->
+    <section class="voucher-nhom voucher-nhom-sap-co">
+      <div class="voucher-nhom-dau">
+        <h2 class="voucher-nhom-tieu-de">Sắp có hiệu lực</h2>
+        <span class="voucher-nhom-phu">2 vé · Lưu sẵn để dùng khi mở</span>
+      </div>
+      <div class="voucher-luoi-ve">
+        <!-- Vé 7: WEEKEND30 -->
+        <article class="voucher-ve">
+          <span class="voucher-ruy-bang">Sắp mở</span>
+          <div class="voucher-cuong voucher-cuong-sap-mo">
+            <div class="voucher-logo-hop"><img src="../images/dung-chung/logo-mam-tron.png" alt="Logo Măm!"></div>
+            <span class="voucher-cuong-ten">Măm!</span>
+          </div>
+          <div class="voucher-than">
+            <div>
+              <h3 class="voucher-tieu-de-ve">Cuối tuần vui vẻ · Giảm 30%</h3>
+              <p class="voucher-dieu-kien-ve">Áp dụng các món ăn kèm</p>
+              <div class="voucher-nhom-nhan">
+                <span class="voucher-nhan-ma">WEEKEND30</span>
+                <span class="voucher-nhan-pham-vi">Món ăn kèm</span>
+              </div>
+            </div>
+            <div>
+              <div class="voucher-tien-do-khe">
+                <span class="voucher-ghi-chu-khe">Chưa đến thời gian áp dụng</span>
+              </div>
+              <p class="voucher-han-dung">Hiệu lực 02/01/2027 09:00 · còn 7 ngày</p>
+            </div>
+          </div>
+          <div class="voucher-cot-hanh-dong">
+            <a href="khuyen-mai.html" class="voucher-nut-dung voucher-nut-dung-phu">Xem ưu đãi ›</a>
+            <a href="#dk-weekend30" class="voucher-link-dk">Điều kiện</a>
+          </div>
+        </article>
+
+        <!-- Vé 8: FAMILY32 -->
+        <article class="voucher-ve">
+          <span class="voucher-ruy-bang">Sắp mở</span>
+          <div class="voucher-cuong voucher-cuong-sap-mo">
+            <div class="voucher-logo-hop"><img src="../images/dung-chung/logo-mam-tron.png" alt="Logo Măm!"></div>
+            <span class="voucher-cuong-ten">Măm!</span>
+          </div>
+          <div class="voucher-than">
+            <div>
+              <h3 class="voucher-tieu-de-ve">Combo gia đình · Mua 3 trả 2</h3>
+              <p class="voucher-dieu-kien-ve">Áp dụng cho nhóm Combo</p>
+              <div class="voucher-nhom-nhan">
+                <span class="voucher-nhan-ma">FAMILY32</span>
+                <span class="voucher-nhan-pham-vi">Combo Măm!</span>
+              </div>
+            </div>
+            <div>
+              <div class="voucher-tien-do-khe">
+                <span class="voucher-ghi-chu-khe">Chưa đến thời gian áp dụng</span>
+              </div>
+              <p class="voucher-han-dung">Hiệu lực 08/01/2027 09:00 · còn 13 ngày</p>
+            </div>
+          </div>
+          <div class="voucher-cot-hanh-dong">
+            <a href="khuyen-mai.html" class="voucher-nut-dung voucher-nut-dung-phu">Xem ưu đãi ›</a>
+            <a href="#dk-family32" class="voucher-link-dk">Điều kiện</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 8. Nhóm 3: Đã sử dụng & hết hạn (2 vé · 1 hàng × 2 cột + con dấu sentence case) -->
+    <section class="voucher-nhom voucher-nhom-lich-su">
+      <div class="voucher-nhom-dau">
+        <h2 class="voucher-nhom-tieu-de">Đã sử dụng &amp; hết hạn</h2>
+        <span class="voucher-nhom-phu">2 vé · Lưu giữ để đối chiếu đơn</span>
+      </div>
+      <div class="voucher-luoi-ve">
+        <!-- Vé 9: NOEL2026 -->
+        <article class="voucher-ve voucher-ve-tat">
+          <span class="voucher-ruy-bang voucher-ruy-bang-tat">Đã dùng</span>
+          <span class="voucher-dau-trang-thai">Đã sử dụng</span>
+          <div class="voucher-cuong voucher-cuong-tat">
+            <div class="voucher-logo-hop"><img src="../images/dung-chung/logo-mam-tron.png" alt="Logo Măm!"></div>
+            <span class="voucher-cuong-ten">Măm!</span>
+          </div>
+          <div class="voucher-than">
+            <div>
+              <h3 class="voucher-tieu-de-ve">Giảm 30.000đ tiệc Giáng sinh</h3>
+              <p class="voucher-dieu-kien-ve">Đơn tối thiểu 180.000đ</p>
+              <div class="voucher-nhom-nhan">
+                <span class="voucher-nhan-ma">NOEL2026</span>
+                <span class="voucher-nhan-pham-vi">Đơn #MAM0820</span>
+              </div>
+            </div>
+            <div>
+              <div class="voucher-tien-do-khe">
+                <span class="voucher-ghi-chu-khe">Đã tiết kiệm 30.000đ</span>
+              </div>
+              <p class="voucher-han-dung">Đã dùng ngày 24/12/2026</p>
+            </div>
+          </div>
+          <div class="voucher-cot-hanh-dong">
+            <a href="../don-va-thanh-toan (Dung)/don-hang-thanh-vien.html" class="voucher-nut-dung voucher-nut-dung-phu">Xem đơn ›</a>
+            <a href="#dk-noel2026" class="voucher-link-dk">Điều kiện</a>
+          </div>
+        </article>
+
+        <!-- Vé 10: TRUA15K -->
+        <article class="voucher-ve voucher-ve-tat">
+          <span class="voucher-ruy-bang voucher-ruy-bang-tat">Hết hạn</span>
+          <span class="voucher-dau-trang-thai voucher-dau-het-han">Hết hạn</span>
+          <div class="voucher-cuong voucher-cuong-tat">
+            <div class="voucher-logo-hop"><img src="../images/dung-chung/logo-mam-tron.png" alt="Logo Măm!"></div>
+            <span class="voucher-cuong-ten">Măm!</span>
+          </div>
+          <div class="voucher-than">
+            <div>
+              <h3 class="voucher-tieu-de-ve">Giảm 15.000đ khung giờ trưa</h3>
+              <p class="voucher-dieu-kien-ve">Đơn tối thiểu 60.000đ · 11:00–13:30</p>
+              <div class="voucher-nhom-nhan">
+                <span class="voucher-nhan-ma">TRUA15K</span>
+                <span class="voucher-nhan-pham-vi">Khung trưa</span>
+              </div>
+            </div>
+            <div>
+              <div class="voucher-tien-do-khe">
+                <span class="voucher-ghi-chu-khe">Đã quá hạn sử dụng</span>
+              </div>
+              <p class="voucher-han-dung">Hết hạn ngày 20/12/2026</p>
+            </div>
+          </div>
+          <div class="voucher-cot-hanh-dong">
+            <a href="../don-va-thanh-toan (Dung)/don-hang-thanh-vien.html" class="voucher-nut-dung voucher-nut-dung-phu">Xem đơn ›</a>
+            <a href="#dk-trua15k" class="voucher-link-dk">Điều kiện</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 9. Dải hướng dẫn cuối khung -->
+    <section class="voucher-dai-huong-dan">
+      <div class="voucher-hd-trai">
+        <div class="voucher-hd-icon"><img src="../images/dat-hang/voucher.svg" alt=""></div>
+        <p class="voucher-hd-chu">
+          <strong>Lưu ý áp dụng:</strong> Mỗi đơn hàng áp dụng tối đa <strong>1 mã voucher</strong> tại bước xác nhận đơn hàng. Kiểm tra đơn tối thiểu và phạm vi quán trước khi thanh toán.
+        </p>
+      </div>
+      <div class="voucher-hd-phai">
+        <a href="khuyen-mai.html" class="voucher-hd-link">Khuyến mãi và ưu đãi</a>
+        <a href="xac-nhan-don.html" class="voucher-nut-chinh-nho">Đến xác nhận đơn ›</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- 10. Hộp thông báo tĩnh khi bấm Lưu mã -->
+  <div id="vc-thong-bao-luu" class="voucher-lop-phu">
+    <a href="#vc-nen" class="voucher-nen-dong" aria-label="Đóng hộp thông báo"></a>
+    <div class="voucher-hop-dk">
+      <div class="voucher-hop-dk-dau">
+        <h3>Đã ghi nhận mã voucher</h3>
+        <a href="#vc-nen" class="voucher-nut-x" aria-label="Đóng">×</a>
+      </div>
+      <p class="voucher-hop-dk-mo-ta">
+        Bạn có thể kiểm tra và sử dụng ngay các mã đang khả dụng trong Kho Voucher như <strong>COMBO20</strong>, <strong>MAM10</strong> và <strong>FREESHIP</strong>.
+      </p>
+      <div class="voucher-hop-dk-cuoi">
+        <a href="#vc-nen" class="voucher-nut-chinh-nho">Đã hiểu</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 11. Bộ 10 hộp chi tiết điều kiện (:target) khớp 10 vé hiển thị -->
+  <div id="dk-combo20" class="voucher-lop-phu">
+    <a href="#vc-nen" class="voucher-nen-dong" aria-label="Đóng"></a>
+    <div class="voucher-hop-dk">
+      <div class="voucher-hop-dk-dau"><h3>Điều kiện mã COMBO20</h3><a href="#vc-nen" class="voucher-nut-x">×</a></div>
+      <dl class="voucher-bang-dk">
+        <dt>Mã voucher</dt><dd>COMBO20</dd>
+        <dt>Mức giảm</dt><dd>20.000đ</dd>
+        <dt>Đơn tối thiểu</dt><dd>149.000đ</dd>
+        <dt>Hạn sử dụng</dt><dd>31/01/2027 (còn 36 ngày)</dd>
+        <dt>Phạm vi áp dụng</dt><dd>Các món thuộc nhóm Combo tại Măm!</dd>
+      </dl>
+      <div class="voucher-hop-dk-cuoi"><a href="#vc-nen" class="voucher-nut-phu">Đóng</a><a href="xac-nhan-don.html" class="voucher-nut-chinh-nho">Dùng ngay ›</a></div>
+    </div>
+  </div>
+
+  <div id="dk-freeship" class="voucher-lop-phu">
+    <a href="#vc-nen" class="voucher-nen-dong" aria-label="Đóng"></a>
+    <div class="voucher-hop-dk">
+      <div class="voucher-hop-dk-dau"><h3>Điều kiện mã FREESHIP</h3><a href="#vc-nen" class="voucher-nut-x">×</a></div>
+      <dl class="voucher-bang-dk">
+        <dt>Mã voucher</dt><dd>FREESHIP</dd>
+        <dt>Mức giảm</dt><dd>Miễn phí giao hàng tối đa 15.000đ</dd>
+        <dt>Đơn tối thiểu</dt><dd>79.000đ</dd>
+        <dt>Hạn sử dụng</dt><dd>31/01/2027 (còn 36 ngày)</dd>
+        <dt>Phạm vi áp dụng</dt><dd>Toàn hệ thống Măm! và 4 quán đối tác</dd>
+      </dl>
+      <div class="voucher-hop-dk-cuoi"><a href="#vc-nen" class="voucher-nut-phu">Đóng</a><a href="xac-nhan-don.html" class="voucher-nut-chinh-nho">Dùng ngay ›</a></div>
+    </div>
+  </div>
+
+  <div id="dk-mam10" class="voucher-lop-phu">
+    <a href="#vc-nen" class="voucher-nen-dong" aria-label="Đóng"></a>
+    <div class="voucher-hop-dk">
+      <div class="voucher-hop-dk-dau"><h3>Điều kiện mã MAM10</h3><a href="#vc-nen" class="voucher-nut-x">×</a></div>
+      <dl class="voucher-bang-dk">
+        <dt>Mã voucher</dt><dd>MAM10</dd>
+        <dt>Mức giảm</dt><dd>10% tối đa 30.000đ</dd>
+        <dt>Đơn tối thiểu</dt><dd>0đ (đơn hàng đầu tiên)</dd>
+        <dt>Hạn sử dụng</dt><dd>31/01/2027 (còn 36 ngày)</dd>
+        <dt>Phạm vi áp dụng</dt><dd>Toàn bộ thực đơn Măm!</dd>
+      </dl>
+      <div class="voucher-hop-dk-cuoi"><a href="#vc-nen" class="voucher-nut-phu">Đóng</a><a href="xac-nhan-don.html" class="voucher-nut-chinh-nho">Dùng ngay ›</a></div>
+    </div>
+  </div>
+
+  <div id="dk-kfc25" class="voucher-lop-phu">
+    <a href="#vc-nen" class="voucher-nen-dong" aria-label="Đóng"></a>
+    <div class="voucher-hop-dk">
+      <div class="voucher-hop-dk-dau"><h3>Điều kiện mã KFC25</h3><a href="#vc-nen" class="voucher-nut-x">×</a></div>
+      <dl class="voucher-bang-dk">
+        <dt>Mã voucher</dt><dd>KFC25</dd>
+        <dt>Mức giảm</dt><dd>25.000đ</dd>
+        <dt>Đơn tối thiểu</dt><dd>129.000đ</dd>
+        <dt>Hạn sử dụng</dt><dd>28/12/2026 (còn 2 ngày)</dd>
+        <dt>Phạm vi áp dụng</dt><dd>Menu Gà rán tại đối tác KFC</dd>
+      </dl>
+      <div class="voucher-hop-dk-cuoi"><a href="#vc-nen" class="voucher-nut-phu">Đóng</a><a href="../trang-chu-dang-nhap (Hung)/tim-kiem.html" class="voucher-nut-chinh-nho">Dùng ngay ›</a></div>
+    </div>
+  </div>
+
+  <div id="dk-mcd15" class="voucher-lop-phu">
+    <a href="#vc-nen" class="voucher-nen-dong" aria-label="Đóng"></a>
+    <div class="voucher-hop-dk">
+      <div class="voucher-hop-dk-dau"><h3>Điều kiện mã MCD15</h3><a href="#vc-nen" class="voucher-nut-x">×</a></div>
+      <dl class="voucher-bang-dk">
+        <dt>Mã voucher</dt><dd>MCD15</dd>
+        <dt>Mức giảm</dt><dd>15% tối đa 35.000đ</dd>
+        <dt>Đơn tối thiểu</dt><dd>99.000đ</dd>
+        <dt>Hạn sử dụng</dt><dd>10/01/2027 (còn 15 ngày)</dd>
+        <dt>Phạm vi áp dụng</dt><dd>Combo Big Mac tại đối tác McDonald’s</dd>
+      </dl>
+      <div class="voucher-hop-dk-cuoi"><a href="#vc-nen" class="voucher-nut-phu">Đóng</a><a href="../trang-chu-dang-nhap (Hung)/tim-kiem.html" class="voucher-nut-chinh-nho">Dùng ngay ›</a></div>
+    </div>
+  </div>
+
+  <div id="dk-bk20k" class="voucher-lop-phu">
+    <a href="#vc-nen" class="voucher-nen-dong" aria-label="Đóng"></a>
+    <div class="voucher-hop-dk">
+      <div class="voucher-hop-dk-dau"><h3>Điều kiện mã BK20K</h3><a href="#vc-nen" class="voucher-nut-x">×</a></div>
+      <dl class="voucher-bang-dk">
+        <dt>Mã voucher</dt><dd>BK20K</dd>
+        <dt>Mức giảm</dt><dd>20.000đ</dd>
+        <dt>Đơn tối thiểu</dt><dd>110.000đ</dd>
+        <dt>Hạn sử dụng</dt><dd>12/01/2027 (còn 17 ngày)</dd>
+        <dt>Phạm vi áp dụng</dt><dd>Burger Whopper tại đối tác Burger King</dd>
+      </dl>
+      <div class="voucher-hop-dk-cuoi"><a href="#vc-nen" class="voucher-nut-phu">Đóng</a><a href="../trang-chu-dang-nhap (Hung)/tim-kiem.html" class="voucher-nut-chinh-nho">Dùng ngay ›</a></div>
+    </div>
+  </div>
+
+  <div id="dk-weekend30" class="voucher-lop-phu">
+    <a href="#vc-nen" class="voucher-nen-dong" aria-label="Đóng"></a>
+    <div class="voucher-hop-dk">
+      <div class="voucher-hop-dk-dau"><h3>Điều kiện mã WEEKEND30</h3><a href="#vc-nen" class="voucher-nut-x">×</a></div>
+      <dl class="voucher-bang-dk">
+        <dt>Mã voucher</dt><dd>WEEKEND30</dd>
+        <dt>Mức giảm</dt><dd>30% món ăn kèm</dd>
+        <dt>Đơn tối thiểu</dt><dd>Không yêu cầu</dd>
+        <dt>Bắt đầu hiệu lực</dt><dd>02/01/2027 09:00 (còn 7 ngày)</dd>
+        <dt>Phạm vi áp dụng</dt><dd>Chương trình Cuối tuần vui vẻ tại Măm!</dd>
+      </dl>
+      <div class="voucher-hop-dk-cuoi"><a href="#vc-nen" class="voucher-nut-phu">Đóng</a><a href="khuyen-mai.html" class="voucher-nut-chinh-nho">Xem ưu đãi ›</a></div>
+    </div>
+  </div>
+
+  <div id="dk-family32" class="voucher-lop-phu">
+    <a href="#vc-nen" class="voucher-nen-dong" aria-label="Đóng"></a>
+    <div class="voucher-hop-dk">
+      <div class="voucher-hop-dk-dau"><h3>Điều kiện mã FAMILY32</h3><a href="#vc-nen" class="voucher-nut-x">×</a></div>
+      <dl class="voucher-bang-dk">
+        <dt>Mã voucher</dt><dd>FAMILY32</dd>
+        <dt>Mức giảm</dt><dd>Mua 3 combo, tính tiền 2 combo</dd>
+        <dt>Đơn tối thiểu</dt><dd>Tối thiểu 3 combo</dd>
+        <dt>Bắt đầu hiệu lực</dt><dd>08/01/2027 09:00 (còn 13 ngày)</dd>
+        <dt>Phạm vi áp dụng</dt><dd>Chương trình Combo gia đình tại Măm!</dd>
+      </dl>
+      <div class="voucher-hop-dk-cuoi"><a href="#vc-nen" class="voucher-nut-phu">Đóng</a><a href="khuyen-mai.html" class="voucher-nut-chinh-nho">Xem ưu đãi ›</a></div>
+    </div>
+  </div>
+
+  <div id="dk-noel2026" class="voucher-lop-phu">
+    <a href="#vc-nen" class="voucher-nen-dong" aria-label="Đóng"></a>
+    <div class="voucher-hop-dk">
+      <div class="voucher-hop-dk-dau"><h3>Chi tiết mã NOEL2026</h3><a href="#vc-nen" class="voucher-nut-x">×</a></div>
+      <dl class="voucher-bang-dk">
+        <dt>Mã voucher</dt><dd>NOEL2026</dd>
+        <dt>Mức giảm</dt><dd>30.000đ</dd>
+        <dt>Đơn tối thiểu</dt><dd>180.000đ</dd>
+        <dt>Trạng thái</dt><dd>Đã sử dụng ngày 24/12/2026</dd>
+        <dt>Đơn hàng</dt><dd>#MAM0820 · Tiệc Giáng sinh Măm!</dd>
+      </dl>
+      <div class="voucher-hop-dk-cuoi"><a href="#vc-nen" class="voucher-nut-phu">Đóng</a><a href="../don-va-thanh-toan (Dung)/don-hang-thanh-vien.html" class="voucher-nut-chinh-nho">Xem đơn ›</a></div>
+    </div>
+  </div>
+
+  <div id="dk-trua15k" class="voucher-lop-phu">
+    <a href="#vc-nen" class="voucher-nen-dong" aria-label="Đóng"></a>
+    <div class="voucher-hop-dk">
+      <div class="voucher-hop-dk-dau"><h3>Chi tiết mã TRUA15K</h3><a href="#vc-nen" class="voucher-nut-x">×</a></div>
+      <dl class="voucher-bang-dk">
+        <dt>Mã voucher</dt><dd>TRUA15K</dd>
+        <dt>Mức giảm</dt><dd>15.000đ</dd>
+        <dt>Đơn tối thiểu</dt><dd>60.000đ</dd>
+        <dt>Khung giờ</dt><dd>11:00 – 13:30 hằng ngày</dd>
+        <dt>Trạng thái</dt><dd>Hết hạn ngày 20/12/2026</dd>
+      </dl>
+      <div class="voucher-hop-dk-cuoi"><a href="#vc-nen" class="voucher-nut-phu">Đóng</a><a href="../don-va-thanh-toan (Dung)/don-hang-thanh-vien.html" class="voucher-nut-chinh-nho">Xem đơn ›</a></div>
+    </div>
+  </div>
+
+  <!-- 12. Chân trang đồng bộ #301B17 -->
+
+  <!-- Popup Giỏ hàng trống (#gio-06) phủ trên nền trang hiện tại -->
+  <div id="gio-06" class="lop-phu gio-lop-phu">
+    <a href="#gio-dong" class="gio-nen-dong" title="Đóng giỏ hàng"></a>
+    <div class="hop-noi-trang gio-hop">
+      <div class="dau-hop-noi">
+        <h2>Giỏ hàng của bạn</h2>
+        <a href="#gio-dong" class="nut-dong-hop" title="Đóng giỏ hàng">×</a>
+      </div>
+      <p class="gio-trong-tieu-de">Bạn chưa chọn món nào.</p>
+      <p class="gio-trong-mo-ta">Chọn món trong thực đơn để thêm vào giỏ.</p>
+      <a href="../trang-chu-dang-nhap (Hung)/trang-chu-thanh-vien.html" class="gio-nut-chinh gio-nut-day">Tiếp tục chọn món</a>
+    </div>
+  </div>
+
+  <!-- Popup Chọn địa chỉ giao hàng (#dia-chi) phủ trên nền trang hiện tại -->
+  <div id="dia-chi" class="lop-phu dia-chi-lop-phu">
+    <a href="#gio-dong" class="gio-nen-dong" title="Đóng chọn địa chỉ"></a>
+    <div class="hop-noi-trang dia-chi-hop-chon">
+      <div class="dau-hop-noi dia-chi-dau-hop">
+        <h2 class="dia-chi-tieu-de-hop">Chọn địa chỉ giao hàng</h2>
+        <a href="#gio-dong" class="nut-dong-hop dia-chi-nut-dong" title="Đóng">×</a>
+      </div>
+      <div class="dia-chi-danh-sach">
+        <div class="dia-chi-the-dia-chi">
+          <div class="dia-chi-thong-tin-dc">
+            <h3 class="dia-chi-nhan-dc">Nhà riêng</h3>
+            <p class="dia-chi-dia-chi-chi-tiet">96A Trần Phú, Hà Đông</p>
+            <p class="dia-chi-phi-thoi-gian">15.000đ · 20–30 phút</p>
+          </div>
+          <a href="../don-va-thanh-toan (Dung)/xac-nhan-thanh-vien.html" class="dia-chi-nut-chon">Chọn</a>
+        </div>
+        <div class="dia-chi-the-dia-chi">
+          <div class="dia-chi-thong-tin-dc">
+            <h3 class="dia-chi-nhan-dc">Công ty</h3>
+            <p class="dia-chi-dia-chi-chi-tiet">12 Nguyễn Trãi, Hà Nội</p>
+            <p class="dia-chi-phi-thoi-gian">25.000đ · 35–45 phút</p>
+          </div>
+          <a href="../don-va-thanh-toan (Dung)/xac-nhan-thanh-vien-cong-ty.html" class="dia-chi-nut-chon">Chọn</a>
+        </div>
+      </div>
+      <div class="dia-chi-chan-hop">
+        <a href="../tai-khoan (Hieu)/them-dia-chi-thanh-vien.html" class="dia-chi-nut-them-moi">+ Thêm địa chỉ mới</a>
+      </div>
+    </div>
+  </div>
+  <script src="../js/du-lieu.js"></script>
+  <script src="../js/kho-luu-tru.js"></script>
+  <script src="../js/giao-dien.js"></script>
+  <script src="../js/ung-dung.js"></script>
+</body>
+</html>

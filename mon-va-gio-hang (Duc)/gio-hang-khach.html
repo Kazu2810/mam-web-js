@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giỏ hàng: chưa có nơi nhận | Măm!</title>
+  <!-- Frame 08: giỏ nhanh dạng trang hộp nổi độc lập. Chỉ nạp 2 CSS: chung.css rồi mon-va-gio-hang (Duc).css -->
+  <link rel="stylesheet" href="../css/chung.css">
+  <link rel="stylesheet" href="../css/mon-va-gio-hang (Duc).css">
+</head>
+<body class="trang-hop-noi">
+  <!-- Cách 1 (web tĩnh, không JS): giỏ hàng chỉ mô phỏng 1 món mẫu "Combo bò đôi · Măm! · 79.000đ"
+       để khớp xac-nhan-don.html (79.000đ + 15.000đ = 94.000đ) và toàn bộ luồng sau. HTML tĩnh không truyền số lượng/giỏ giữa các trang.
+       gio-hang-khach.html: khách chưa có địa chỉ → Tiến hành đặt hàng sang xac-nhan-chua-co-dia-chi.html -->
+  <main class="hop-noi-trang gio-hop">
+    <div class="dau-hop-noi">
+      <h1>Giỏ hàng của bạn</h1>
+    </div>
+
+        <div class="gio-hang-mon">
+          <img src="../images/mon-an/21-mam-combo-bo-doi.jpg" alt="Combo bò đôi" class="gio-anh-mon">
+          <div class="gio-thong-tin-mon">
+            <p class="gio-ten-mon">Combo bò đôi</p>
+            <p class="gio-phu-mon">Măm! · Số lượng 1</p>
+          </div>
+          <div class="gio-cot-gia">
+            <span class="gia-tien gio-gia-mon">79.000đ</span>
+            <a href="gio-hang-trong.html" class="gio-nut-xoa">Xóa</a>
+          </div>
+        </div>
+
+    <hr class="gio-duong-ke">
+
+    <div class="gio-dong-tong">
+      <span>Tạm tính</span>
+      <span class="gia-tien">79.000đ</span>
+    </div>
+    <p class="gio-ghi-chu">Phí giao hàng được tính theo địa chỉ nhận.</p>
+
+    <div class="gio-nhom-nut">
+      <a href="../index.html" class="gio-nut-phu">Chọn thêm</a>
+      <a href="../tai-khoan (Hieu)/xac-nhan-chua-co-dia-chi.html" class="gio-nut-chinh">Tiến hành đặt hàng</a>
+    </div>
+  </main>
+  <script src="../js/du-lieu.js"></script>
+  <script src="../js/kho-luu-tru.js"></script>
+  <script src="../js/giao-dien.js"></script>
+  <script src="../js/ung-dung.js"></script>
+</body>
+</html>

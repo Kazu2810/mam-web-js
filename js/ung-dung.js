@@ -202,7 +202,7 @@
     locDanhSach();
   }
 
-  // ---- 3. TRANG CHI TIẾT MÓN (35 trang trong mon-va-gio-hang (Đức)/chi-tiet/) ----
+  // ---- 3. TRANG CHI TIẾT MÓN (35 trang trong mon-va-gio-hang (Duc)/chi-tiet/) ----
   function khoiTaoChiTietMon() {
     var sec = document.querySelector(".mon-chi-tiet");
     if (!sec) return;
@@ -367,7 +367,7 @@
     }
   }
 
-  // ---- 4. TRANG MÓN YÊU THÍCH (trang-chu-dang-nhap (Hưng)/yeu-thich.html) ----
+  // ---- 4. TRANG MÓN YÊU THÍCH (trang-chu-dang-nhap (Hung)/yeu-thich.html) ----
   function khoiTaoYeuThich() {
     var trang = document.querySelector(".trang-chu-yt-trang");
     if (!trang) return;
@@ -450,7 +450,7 @@
 
     // Tìm liên kết đích khi bấm Đặt hàng
     var nutDatGoc = hopGio.querySelector('a.nut-chinh, a.xac-nhan-nut-dat');
-    var dichDatHang = nutDatGoc ? nutDatGoc.getAttribute("href") : KHO.duongDan("don-va-thanh-toan (Dũng)/dat-hang-thanh-cong.html");
+    var dichDatHang = nutDatGoc ? nutDatGoc.getAttribute("href") : KHO.duongDan("don-va-thanh-toan (Dung)/dat-hang-thanh-cong.html");
 
     // Ẩn khung chọn mã cũ bên dưới (nếu có) vì bản JS gắn ô nhập + chọn mã trực tiếp trong khối tính tiền
     var hopMaCu = document.querySelector(".don-hang-hop-chon-ma");
@@ -685,7 +685,7 @@
       '<div><strong>Giao đến:</strong> ' + UI.thoatHtml(don.diaChi) + '</div>' +
       '<div><strong>Tổng thanh toán:</strong> <strong class="js-tc-tien">' + DL.dinhDangTien(don.tongCong) + '</strong>' +
       (don.maGiam ? ' (đã áp mã ' + UI.thoatHtml(don.maGiam) + ' −' + DL.dinhDangTien(don.giamGia) + ')' : '') + '</div>' +
-      '<div class="js-tc-link"><a href="' + UI.thoatHtml(KHO.duongDan("don-va-thanh-toan (Dũng)/tra-cuu-don.html?ma=" + encodeURIComponent(don.maDon.replace(/^#/, "")))) + '">Tra cứu tiến trình đơn ' + UI.thoatHtml(don.maDon) + ' →</a></div>';
+      '<div class="js-tc-link"><a href="' + UI.thoatHtml(KHO.duongDan("don-va-thanh-toan (Dung)/tra-cuu-don.html?ma=" + encodeURIComponent(don.maDon.replace(/^#/, "")))) + '">Tra cứu tiến trình đơn ' + UI.thoatHtml(don.maDon) + ' →</a></div>';
 
     var h1 = main.querySelector("h1");
     if (h1 && h1.parentNode) {
@@ -731,7 +731,7 @@
               '<span class="don-hang-don-gia">' + DL.dinhDangTien(cm.gia * cm.soLuong) + '</span>' +
             '</div>';
         }
-        var linkTraCuu = KHO.duongDan("don-va-thanh-toan (Dũng)/tra-cuu-don.html?ma=" + encodeURIComponent(d.maDon.replace(/^#/, "")));
+        var linkTraCuu = KHO.duongDan("don-va-thanh-toan (Dung)/tra-cuu-don.html?ma=" + encodeURIComponent(d.maDon.replace(/^#/, "")));
         html +=
           '<article class="don-hang-don">' +
             '<div class="don-hang-don-dau">' +
@@ -782,7 +782,7 @@
     veDanhSachDon();
   }
 
-  // ---- 8. TRANG TRA CỨU ĐƠN HÀNG THẬT (don-va-thanh-toan (Dũng)/tra-cuu-don.html) ----
+  // ---- 8. TRANG TRA CỨU ĐƠN HÀNG THẬT (don-va-thanh-toan (Dung)/tra-cuu-don.html) ----
   function khoiTaoTraCuuDon() {
     var khung = document.querySelector(".don-hang-tc-khung");
     if (!khung) return;
@@ -964,7 +964,7 @@
         '<p class="gio-ghi-chu">Phí giao hàng được tính theo địa chỉ nhận.</p>' +
         '<div class="gio-nhom-nut">' +
           '<a href="' + UI.thoatHtml(KHO.duongDan("index.html")) + '" class="gio-nut-phu">Chọn thêm</a>' +
-          '<a href="' + UI.thoatHtml(KHO.duongDan("mon-va-gio-hang (Đức)/xac-nhan-don.html")) + '" class="gio-nut-chinh">Tiến hành đặt hàng</a>' +
+          '<a href="' + UI.thoatHtml(KHO.duongDan("mon-va-gio-hang (Duc)/xac-nhan-don.html")) + '" class="gio-nut-chinh">Tiến hành đặt hàng</a>' +
         '</div>';
       noiDungCu.innerHTML = html;
     }

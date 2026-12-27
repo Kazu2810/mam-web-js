@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đặt hàng (chưa chọn địa chỉ) | Măm!</title>
+  <!-- Nạp đúng 2 file CSS: chung.css trước, CSS riêng chủ trang sau -->
+  <link rel="stylesheet" href="../css/chung.css">
+  <link rel="stylesheet" href="../css/tai-khoan (Hieu).css">
+</head>
+<body>
+  <div id="gio-dong" class="gio-neo-dong"></div>
+  <!-- Header A* (Frame 23 - chưa đăng nhập, bước đặt hàng) -->
+  <header class="dau-trang" data-frame="23" data-kieu="khach">
+    <div class="khung dau-trang-noi-dung">
+      <div class="dau-trang-trai">
+        <a class="logo-mam" href="../index.html"><img src="../images/dung-chung/logo-mam-trang-54.png" alt="Măm!"></a>
+        <a class="o-dia-chi" href="them-dia-chi.html">
+          <img src="../images/tai-khoan/ghim.svg" alt="">
+          <span>Giao đến<strong>Chọn địa chỉ</strong></span>
+          <img src="../images/tai-khoan/xuong-trang.svg" alt="">
+        </a>
+      </div>
+      <a class="o-tim-kiem" href="../trang-chu-dang-nhap (Hung)/tim-kiem.html">
+        <img src="../images/dung-chung/tim.svg" alt="">
+        <span>Tìm nhanh theo nhóm món</span>
+        <img src="../images/dung-chung/xuong-xam.svg" alt="">
+      </a>
+      <nav class="nhom-phai-header">
+        <a class="link-header" data-muc="don" href="../don-va-thanh-toan (Dung)/don-hang-cua-toi.html"><img src="../images/dat-hang/don.svg" alt="">Đơn hàng</a>
+        <a class="link-header" href="dang-nhap-khi-dat.html"><img src="../images/tai-khoan/dang-nhap-trang.svg" alt="">Đăng nhập</a>
+        <a class="nut-gio-header" href="#gio-08"><img src="../images/dat-hang/gio.svg" alt=""><span>Giỏ hàng</span><span class="so-luong-gio">1</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Nội dung chính Frame 23: Xác nhận đơn hàng (chưa có địa chỉ) -->
+  <main class="khung tai-khoan-khung-dat">
+    <a href="#gio-08" class="tai-khoan-link-quay-lai">← Giỏ hàng</a>
+
+    <!-- Thanh tiêu đề & tiến trình 3 bước -->
+    <div class="tai-khoan-dau-dat">
+      <h1 class="tai-khoan-tieu-de-trang">Xác nhận đơn hàng</h1>
+      <div class="tai-khoan-tien-trinh">
+        <span class="tai-khoan-buoc-phu">Giỏ hàng</span>
+        <span class="tai-khoan-mui-ten">→</span>
+        <span class="tai-khoan-buoc-hien-tai">Thông tin giao hàng</span>
+        <span class="tai-khoan-mui-ten">→</span>
+        <span class="tai-khoan-buoc-phu">Hoàn tất</span>
+      </div>
+    </div>
+
+    <!-- Bố cục 2 cột: thông tin giao hàng bên trái, tóm tắt đơn bên phải -->
+    <div class="tai-khoan-bo-cuc-dat">
+      <!-- Cột trái -->
+      <div class="tai-khoan-cot-chinh-dat">
+        <section class="tai-khoan-muc-dat">
+          <div class="tai-khoan-tieu-de-bieu-tuong">
+            <img class="tai-khoan-icon-muc" src="../images/tai-khoan/ghim-dia-chi.svg" alt="Địa chỉ giao hàng">
+            <h2 class="tai-khoan-tieu-de-muc-dat">Địa chỉ giao hàng</h2>
+          </div>
+
+          <!-- Hộp viền nét đứt yêu cầu thêm địa chỉ -->
+          <div class="tai-khoan-hop-chua-dc">
+            <a href="them-dia-chi.html" class="tai-khoan-link-them-dc">+ Thêm địa chỉ giao hàng</a>
+            <p class="tai-khoan-goi-y-dang-nhap">
+              Đã có tài khoản? <a href="dang-nhap-khi-dat.html" class="tai-khoan-link-dang-nhap">Đăng nhập</a> để dùng địa chỉ đã lưu.
+            </p>
+          </div>
+
+          <!-- Ghi chú cho tài xế -->
+          <div class="tai-khoan-nhom-ghi-chu">
+            <label class="tai-khoan-nhan" for="tk-ghi-chu-tx">Ghi chú cho tài xế (không bắt buộc)</label>
+            <input class="tai-khoan-o-nhap" type="text" id="tk-ghi-chu-tx" name="ghi_chu" placeholder="Ví dụ, gọi cho mình trước khi đến">
+          </div>
+        </section>
+
+        <hr class="tai-khoan-duong-ke">
+
+        <!-- Phương thức thanh toán -->
+        <section class="tai-khoan-muc-dat">
+          <h2 class="tai-khoan-tieu-de-muc-dat">Phương thức thanh toán</h2>
+
+          <details class="tai-khoan-hop-thanh-toan">
+            <summary class="tai-khoan-summary-tt">
+              <div class="tai-khoan-tt-trai">
+                <img class="tai-khoan-icon-tt" src="../images/dat-hang/tien-mat.svg" alt="Tiền mặt">
+                <span class="tai-khoan-ten-tt">Tiền mặt</span>
+              </div>
+              <span class="tai-khoan-nut-doi-tt">Đổi phương thức</span>
+            </summary>
+            <div class="tai-khoan-ds-tt">
+              <label class="tai-khoan-dong-chon">
+                <input type="radio" name="phuong_thuc" value="cod" checked>
+                <span>Tiền mặt (COD)</span>
+              </label>
+              <label class="tai-khoan-dong-chon">
+                <input type="radio" name="phuong_thuc" value="momo">
+                <span>MoMo</span>
+              </label>
+              <label class="tai-khoan-dong-chon">
+                <input type="radio" name="phuong_thuc" value="zalopay">
+                <span>ZaloPay</span>
+              </label>
+              <label class="tai-khoan-dong-chon">
+                <input type="radio" name="phuong_thuc" value="vietqr">
+                <span>VietQR</span>
+              </label>
+            </div>
+          </details>
+        </section>
+      </div>
+
+      <!-- Cột phải: Tóm tắt đơn hàng & mã giảm giá -->
+      <aside class="tai-khoan-cot-tom-tat">
+        <div class="tai-khoan-hop-tom-tat">
+          <div class="tai-khoan-dau-tom-tat">
+            <h2 class="tai-khoan-tieu-de-tom-tat">Đơn hàng của bạn</h2>
+            <a href="#gio-08" class="tai-khoan-link-sua-gio">Sửa giỏ hàng</a>
+          </div>
+
+          <div class="tai-khoan-mon-tom-tat">
+            <img class="tai-khoan-anh-mon" src="../images/mon-an/21-mam-combo-bo-doi.jpg" alt="Combo bò đôi">
+            <div class="tai-khoan-info-mon">
+              <p class="tai-khoan-ten-mon">Combo bò đôi</p>
+              <p class="tai-khoan-sl-mon">Số lượng 1</p>
+            </div>
+            <span class="tai-khoan-gia-mon">79.000đ</span>
+          </div>
+
+          <hr class="tai-khoan-duong-ke-nho">
+
+          <div class="tai-khoan-dong-tien">
+            <span class="tai-khoan-nhan-tien">Tạm tính</span>
+            <span class="tai-khoan-so-tien">79.000đ</span>
+          </div>
+
+          <div class="tai-khoan-dong-tien">
+            <span class="tai-khoan-nhan-tien">Phí giao hàng</span>
+            <span class="tai-khoan-so-tien">Chưa xác định</span>
+          </div>
+
+          <hr class="tai-khoan-duong-ke-nho">
+
+          <div class="tai-khoan-dong-tong">
+            <span class="tai-khoan-nhan-tong">Tổng cộng</span>
+            <span class="tai-khoan-so-tong">—</span>
+          </div>
+
+          <span class="nut nut-khoa tai-khoan-nut-dat-khoa">Đặt hàng →</span>
+          <p class="tai-khoan-ghi-chu-khoa">Thêm địa chỉ để xem phí giao và tổng tiền.</p>
+        </div>
+
+        <!-- Hộp chọn mã giảm giá -->
+        <details class="tai-khoan-hop-ma">
+          <summary class="tai-khoan-summary-ma">Chọn mã giảm giá</summary>
+          <div class="tai-khoan-ds-ma">
+            <label class="tai-khoan-dong-chon">
+              <input type="radio" name="ma_giam" value="COMBO20">
+              <span><strong>COMBO20</strong> — Giảm 20.000đ cho combo từ 149.000đ</span>
+            </label>
+            <label class="tai-khoan-dong-chon">
+              <input type="radio" name="ma_giam" value="MAM10">
+              <span><strong>MAM10</strong> — Giảm 10% cho khách mới, đơn tối thiểu 0đ</span>
+            </label>
+            <label class="tai-khoan-dong-chon">
+              <input type="radio" name="ma_giam" value="FREESHIP">
+              <span><strong>FREESHIP</strong> — Miễn phí giao tối đa 15.000đ, đơn tối thiểu 79.000đ</span>
+            </label>
+            <p class="tai-khoan-ghi-chu-ma">Chọn mã mẫu để xem ưu đãi. Tổng tiền chưa trừ giảm giá.</p>
+          </div>
+        </details>
+      </aside>
+    </div>
+  </main>
+
+
+  <!-- Popup Giỏ hàng trống (#gio-06) phủ trên nền trang hiện tại -->
+  <div id="gio-06" class="lop-phu gio-lop-phu">
+    <a href="#gio-dong" class="gio-nen-dong" title="Đóng giỏ hàng"></a>
+    <div class="hop-noi-trang gio-hop">
+      <div class="dau-hop-noi">
+        <h2>Giỏ hàng của bạn</h2>
+        <a href="#gio-dong" class="nut-dong-hop" title="Đóng giỏ hàng">×</a>
+      </div>
+      <p class="gio-trong-tieu-de">Bạn chưa chọn món nào.</p>
+      <p class="gio-trong-mo-ta">Chọn món trong thực đơn để thêm vào giỏ.</p>
+      <a href="../index.html" class="gio-nut-chinh gio-nut-day">Tiếp tục chọn món</a>
+    </div>
+  </div>
+  <!-- Popup Giỏ hàng nhanh (#gio-08) phủ trên nền trang hiện tại -->
+  <div id="gio-08" class="lop-phu gio-lop-phu">
+    <a href="#gio-dong" class="gio-nen-dong" title="Đóng giỏ hàng"></a>
+    <div class="hop-noi-trang gio-hop">
+      <div class="dau-hop-noi">
+        <h2>Giỏ hàng của bạn</h2>
+        <a href="#gio-dong" class="nut-dong-hop" title="Đóng giỏ hàng">×</a>
+      </div>
+      <div class="gio-hang-mon">
+        <img src="../images/mon-an/21-mam-combo-bo-doi.jpg" alt="Combo bò đôi" class="gio-anh-mon">
+        <div class="gio-thong-tin-mon">
+          <p class="gio-ten-mon">Combo bò đôi</p>
+          <p class="gio-phu-mon">Măm! · Số lượng 1</p>
+        </div>
+        <div class="gio-cot-gia">
+          <span class="gia-tien gio-gia-mon">79.000đ</span>
+          <a href="#gio-06" class="gio-nut-xoa">Xóa</a>
+        </div>
+      </div>
+      <hr class="gio-duong-ke">
+      <div class="gio-dong-tong">
+        <span>Tạm tính</span>
+        <span class="gia-tien">79.000đ</span>
+      </div>
+      <p class="gio-ghi-chu">Phí giao hàng được tính theo địa chỉ nhận.</p>
+      <div class="gio-nhom-nut">
+        <a href="../index.html" class="gio-nut-phu">Chọn thêm</a>
+        <a href="#gio-dong" class="gio-nut-chinh">Tiến hành đặt hàng</a>
+      </div>
+    </div>
+  </div>
+  <script src="../js/du-lieu.js"></script>
+  <script src="../js/kho-luu-tru.js"></script>
+  <script src="../js/giao-dien.js"></script>
+  <script src="../js/ung-dung.js"></script>
+</body>
+</html>

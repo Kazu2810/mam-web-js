@@ -1,4 +1,4 @@
-Dũng: 30 biểu tượng SVG đơn hàng & thanh toán hiện có
+Dũng & Đức: 31 biểu tượng SVG & hình ảnh đơn hàng, thanh toán, Măm! Xu hiện có
 
 1. cod.svg
 2. dang-chuan-bi.svg
@@ -10,7 +10,7 @@ Dũng: 30 biểu tượng SVG đơn hàng & thanh toán hiện có
 8. don.svg (hóa đơn trắng — dùng trên Header A*/B/C)
 9. du-kien-giao.svg
 10. giao-tan-noi.svg
-11. gio-hang-trang.svg (túi giỏ hàng trắng #FFFFFF — dùng trên nút đỏ 03.html)
+11. gio-hang-trang.svg (túi giỏ hàng trắng #FFFFFF — dùng trên nút đỏ trang chi tiết món)
 12. gio-hang.svg (túi giỏ hàng tối #24221F)
 13. gio.svg (túi giỏ hàng nâu #802707 — dùng trên nút vàng Header)
 14. ho-tro.svg
@@ -19,14 +19,15 @@ Dũng: 30 biểu tượng SVG đơn hàng & thanh toán hiện có
 17. momo.svg
 18. mui-ten-phai.svg (mũi tên phải #68635E)
 19. mui-ten.svg (mũi tên phải #802707 — dùng trên nút Đặt đơn mới Header C)
-20. thanh-cong.svg
-21. thanh-toan.svg
-22. the.svg (biểu tượng thẻ thanh toán — dùng trong Menu 17)
-23. thoi-gian.svg
-24. tien-mat.svg
-25. tien.svg
-26. vietqr.svg
-27. visa.svg
-28. voucher.svg
-29. xe-giao-hang.svg
-30. zalopay.svg
+20. nen-ngay-7.png (nền thẻ điểm danh ngày 7 trang Măm! Xu)
+21. thanh-cong.svg
+22. thanh-toan.svg
+23. the.svg (biểu tượng thẻ thanh toán — dùng trong Menu 17)
+24. thoi-gian.svg
+25. tien-mat.svg
+26. tien.svg
+27. vietqr.svg
+28. visa.svg
+29. voucher.svg
+30. xe-giao-hang.svg
+31. zalopay.svg

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danh sách đơn hàng (đã đăng nhập) | Măm!</title>
+  <link rel="stylesheet" href="../css/chung.css">
+  <link rel="stylesheet" href="../css/don-va-thanh-toan (Dung).css">
+</head>
+<body>
+  <div id="gio-dong" class="gio-neo-dong"></div>
+  <div id="nen-27" class="don-hang-neo"></div>
+  <!-- Header C (Frame 27 - rút gọn sau đặt hàng) -->
+  <header class="dau-trang" data-frame="27">
+    <div class="khung dau-trang-noi-dung">
+      <div class="dau-trang-trai">
+        <a class="logo-mam" href="../trang-chu-dang-nhap (Hung)/trang-chu-thanh-vien.html"><img src="../images/dung-chung/logo-mam-trang-54.png" alt="Măm!"></a>
+      </div>
+      <nav class="nhom-phai-header">
+        <span class="link-header" data-muc="don"><img src="../images/dat-hang/don.svg" alt="">Đơn hàng</span>
+        <a class="nut-dat-moi" href="../trang-chu-dang-nhap (Hung)/trang-chu-thanh-vien.html"><span>Đặt đơn mới</span><img src="../images/dat-hang/mui-ten.svg" alt=""></a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Khu vực nội dung chính -->
+  <!-- Phụ trách: Dũng · CSS riêng: css/don-va-thanh-toan (Dung).css -->
+  <main class="khung don-hang-trang don-hang-danh-sach">
+    <h1 class="don-hang-tieu-de">Đơn hàng của tôi</h1>
+    <p class="don-hang-danh-sach-mo-ta">Theo dõi và quản lý đơn hàng của bạn</p>
+
+    <!-- 3 ô chọn ẩn: CSS dựa vào ô đang chọn để lọc đơn, không cần JavaScript -->
+    <input class="an-di" type="radio" name="dh-loc" id="dh-loc-tat-ca" checked>
+    <input class="an-di" type="radio" name="dh-loc" id="dh-loc-dang-xu-ly">
+    <input class="an-di" type="radio" name="dh-loc" id="dh-loc-hoan-thanh">
+
+    <div class="don-hang-cac-tab">
+      <label class="don-hang-tab don-hang-tab-tat-ca" for="dh-loc-tat-ca">Tất cả</label>
+      <label class="don-hang-tab don-hang-tab-dang-xu-ly" for="dh-loc-dang-xu-ly">Đang xử lý</label>
+      <label class="don-hang-tab don-hang-tab-hoan-thanh" for="dh-loc-hoan-thanh">Đã hoàn thành</label>
+    </div>
+
+    <!-- Đơn #MAM0826 -->
+    <article class="don-hang-don don-hang-don-dang-xu-ly">
+      <div class="don-hang-don-dau">
+        <h2 class="don-hang-don-ma">#MAM0826</h2>
+        <span class="don-hang-trang-thai don-hang-trang-thai-chuan-bi">Đang chuẩn bị</span>
+        <span class="don-hang-cho-giao">20–30 phút</span>
+      </div>
+      <p class="don-hang-don-ngay">24/12/2026 &nbsp;10:30</p>
+
+      <div class="don-hang-don-mon">
+        <span class="don-hang-don-so-luong">1 &nbsp; ×</span>
+        <span>Combo bò đôi · Măm!</span>
+        <span class="don-hang-don-gia">79.000đ</span>
+      </div>
+
+      <div class="don-hang-don-cuoi">
+        <div>
+          <p class="don-hang-don-nhan">Địa chỉ giao hàng</p>
+          <p class="don-hang-don-dia-chi">96A Trần Phú, Hà Đông</p>
+        </div>
+        <div class="so-phai">
+          <p class="don-hang-don-nhan">Tổng cộng</p>
+          <p class="don-hang-don-tong">94.000đ</p>
+        </div>
+      </div>
+
+      <div class="don-hang-don-nut">
+        <a class="nut nut-chinh don-hang-nut" href="chi-tiet-don-thanh-vien.html">Theo dõi đơn hàng</a>
+      </div>
+    </article>
+
+    <!-- Đơn #MAM0825 -->
+    <article class="don-hang-don don-hang-don-hoan-thanh">
+      <div class="don-hang-don-dau">
+        <h2 class="don-hang-don-ma">#MAM0825</h2>
+        <span class="don-hang-trang-thai don-hang-trang-thai-xong">Hoàn thành</span>
+      </div>
+      <p class="don-hang-don-ngay">23/12/2026 &nbsp;18:40</p>
+
+      <div class="don-hang-don-mon">
+        <span class="don-hang-don-so-luong">1 &nbsp; ×</span>
+        <span>Gà giòn nguyên vị</span>
+        <span class="don-hang-don-gia">69.000đ</span>
+      </div>
+
+      <div class="don-hang-don-cuoi">
+        <div>
+          <p class="don-hang-don-nhan">Địa chỉ giao hàng</p>
+          <p class="don-hang-don-dia-chi">96A Trần Phú, Hà Đông</p>
+        </div>
+        <div class="so-phai">
+          <p class="don-hang-don-nhan">Tổng cộng</p>
+          <p class="don-hang-don-tong">84.000đ</p>
+        </div>
+      </div>
+
+      <div class="don-hang-don-nut">
+        <a class="nut nut-chinh don-hang-nut" href="#gio-07">Đặt lại</a>
+        <a class="nut nut-vien don-hang-nut don-hang-nut-vien-do" href="#danh-gia">Đánh giá</a>
+      </div>
+    </article>
+
+    <!-- Đơn #MAM0824 -->
+    <article class="don-hang-don don-hang-don-hoan-thanh">
+      <div class="don-hang-don-dau">
+        <h2 class="don-hang-don-ma">#MAM0824</h2>
+        <span class="don-hang-trang-thai don-hang-trang-thai-xong">Hoàn thành</span>
+      </div>
+      <p class="don-hang-don-ngay">22/12/2026 &nbsp;11:20</p>
+
+      <div class="don-hang-don-mon">
+        <span class="don-hang-don-so-luong">1 &nbsp; ×</span>
+        <span>Burger gà giòn</span>
+        <span class="don-hang-don-gia">45.000đ</span>
+      </div>
+
+      <div class="don-hang-don-cuoi">
+        <div>
+          <p class="don-hang-don-nhan">Địa chỉ giao hàng</p>
+          <p class="don-hang-don-dia-chi">96A Trần Phú, Hà Đông</p>
+        </div>
+        <div class="so-phai">
+          <p class="don-hang-don-nhan">Tổng cộng</p>
+          <p class="don-hang-don-tong">60.000đ</p>
+        </div>
+      </div>
+
+      <div class="don-hang-don-nut">
+        <a class="nut nut-chinh don-hang-nut" href="#gio-07">Đặt lại</a>
+        <a class="nut nut-vien don-hang-nut don-hang-nut-vien-do" href="../mon-va-gio-hang (Duc)/chi-tiet/combo-bo-doi-don-hang.html">Đánh giá</a>
+      </div>
+    </article>
+  </main>
+
+  <!-- Hộp đánh giá đơn: mở khi bấm nút "Đánh giá" (:target) -->
+  <div class="lop-phu" id="danh-gia">
+    <div class="hop-noi-trang">
+      <div class="dau-hop-noi">
+        <h2>Đánh giá đơn hàng</h2>
+        <a class="nut-dong-hop" href="#nen-27">×</a>
+      </div>
+      <div class="don-hang-chon-sao">
+        <input type="radio" id="dh-sao-5" name="dh-sao" class="an-di don-hang-sao-input" checked>
+        <label for="dh-sao-5" class="don-hang-sao-nhan" title="5 sao">★</label>
+        <input type="radio" id="dh-sao-4" name="dh-sao" class="an-di don-hang-sao-input">
+        <label for="dh-sao-4" class="don-hang-sao-nhan" title="4 sao">★</label>
+        <input type="radio" id="dh-sao-3" name="dh-sao" class="an-di don-hang-sao-input">
+        <label for="dh-sao-3" class="don-hang-sao-nhan" title="3 sao">★</label>
+        <input type="radio" id="dh-sao-2" name="dh-sao" class="an-di don-hang-sao-input">
+        <label for="dh-sao-2" class="don-hang-sao-nhan" title="2 sao">★</label>
+        <input type="radio" id="dh-sao-1" name="dh-sao" class="an-di don-hang-sao-input">
+        <label for="dh-sao-1" class="don-hang-sao-nhan" title="1 sao">★</label>
+      </div>
+      <input class="o-nhap" type="text" placeholder="Món ăn hôm nay thế nào?" aria-label="Nhận xét">
+      <a class="nut nut-chinh don-hang-nut don-hang-danh-gia-gui" href="#nen-27">Gửi đánh giá</a>
+    </div>
+  </div>
+
+  <!-- Popup Giỏ hàng trống (#gio-06) phủ trên nền trang hiện tại -->
+  <div id="gio-06" class="lop-phu gio-lop-phu">
+    <a href="#gio-dong" class="gio-nen-dong" title="Đóng giỏ hàng"></a>
+    <div class="hop-noi-trang gio-hop">
+      <div class="dau-hop-noi">
+        <h2>Giỏ hàng của bạn</h2>
+        <a href="#gio-dong" class="nut-dong-hop" title="Đóng giỏ hàng">×</a>
+      </div>
+      <p class="gio-trong-tieu-de">Bạn chưa chọn món nào.</p>
+      <p class="gio-trong-mo-ta">Chọn món trong thực đơn để thêm vào giỏ.</p>
+      <a href="../trang-chu-dang-nhap (Hung)/trang-chu-thanh-vien.html" class="gio-nut-chinh gio-nut-day">Tiếp tục chọn món</a>
+    </div>
+  </div>
+  <!-- Popup Giỏ hàng: món đã thêm (#gio-07) có tăng/giảm số lượng thuần CSS -->
+  <div id="gio-07" class="lop-phu gio-lop-phu">
+    <a href="#gio-dong" class="gio-nen-dong" title="Đóng giỏ hàng"></a>
+    <div class="hop-noi-trang gio-hop">
+      <input type="radio" id="gio-popup-sl-1" name="gio-popup-sl" class="an-di gio-bo-sl-1" checked>
+      <input type="radio" id="gio-popup-sl-2" name="gio-popup-sl" class="an-di gio-bo-sl-2">
+      <div class="dau-hop-noi">
+        <h2>Giỏ hàng của bạn</h2>
+        <a href="#gio-dong" class="nut-dong-hop" title="Đóng giỏ hàng">×</a>
+      </div>
+      <div class="gio-noi-dung">
+        <div class="gio-hang-mon">
+          <img src="../images/mon-an/21-mam-combo-bo-doi.jpg" alt="Combo bò đôi" class="gio-anh-mon">
+          <div class="gio-thong-tin-mon">
+            <p class="gio-ten-mon">Combo bò đôi</p>
+            <p class="gio-phu-mon">Măm!</p>
+            <div class="gio-hop-sl">
+              <a href="#gio-06" class="gio-nut-sl gio-hien-1" title="Giảm về 0 món">−</a>
+              <label for="gio-popup-sl-1" class="gio-nut-sl gio-hien-2" title="Giảm số lượng">−</label>
+              <span class="gio-so-sl gio-hien-1">1</span>
+              <span class="gio-so-sl gio-hien-2">2</span>
+              <label for="gio-popup-sl-2" class="gio-nut-sl gio-hien-1" title="Tăng số lượng">+</label>
+              <span class="gio-nut-sl gio-nut-khoa gio-hien-2" title="Bản mẫu tối đa 2 phần">+</span>
+            </div>
+          </div>
+          <div class="gio-cot-gia">
+            <span class="gia-tien gio-gia-mon"><span class="gio-hien-1">79.000đ</span><span class="gio-hien-2">158.000đ</span></span>
+            <a href="#gio-06" class="gio-nut-xoa">Xóa</a>
+          </div>
+        </div>
+        <hr class="gio-duong-ke">
+        <div class="gio-dong-tong">
+          <span>Tạm tính</span>
+          <span class="gia-tien"><span class="gio-hien-1">79.000đ</span><span class="gio-hien-2">158.000đ</span></span>
+        </div>
+        <p class="gio-ghi-chu">Phí giao hàng được tính theo địa chỉ nhận.</p>
+        <div class="gio-nhom-nut">
+          <a href="../trang-chu-dang-nhap (Hung)/trang-chu-thanh-vien.html" class="gio-nut-phu">Chọn thêm</a>
+          <a href="xac-nhan-thanh-vien.html" class="gio-nut-chinh">Tiến hành đặt hàng</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="../js/du-lieu.js"></script>
+  <script src="../js/kho-luu-tru.js"></script>
+  <script src="../js/giao-dien.js"></script>
+  <script src="../js/ung-dung.js"></script>
+</body>
+</html>

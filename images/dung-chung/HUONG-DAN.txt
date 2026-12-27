@@ -1,6 +1,6 @@
-Hưng: 14 tệp hình ảnh & biểu tượng dùng chung hiện có
+Hưng: 29 tệp hình ảnh & biểu tượng dùng chung hiện có
 
-- Banner:
+- Banner (1 tệp):
   banner-combo-bo-doi.jpg
 
 - 4 logo Măm! (quán thứ 5 dùng logo-mam-tron.png; Header dùng logo-mam-trang.png và logo-mam-trang-54.png):
@@ -9,15 +9,32 @@ Hưng: 14 tệp hình ảnh & biểu tượng dùng chung hiện có
   logo-mam-trang-54.png
   logo-mam-tron.png
 
-- 4 logo quán hãng ngoài:
+- 4 logo quán đối tác:
   logo-kfc.jpg
   logo-mcdonalds.jpg
   logo-burger-king.jpg
   logo-jollibee.jpg
 
-- 5 biểu tượng Header (đồng bộ từ Mam-Header):
+- 12 biểu tượng SVG dùng chung (Header, đăng nhập, thực đơn, yêu thích):
+  con-mat.svg
   dong.svg
-  tim-a.svg
+  mat-gach.svg
+  sao-thuc-don.svg
+  sao-tim-kiem.svg
+  them-mon.svg
   tim.svg
+  tim-a.svg
+  xem-thuc-don.svg
   xuong-den.svg
   xuong-xam.svg
+  yeu-thich.svg
+
+- 8 biểu tượng danh mục & hỗ trợ PNG (tc-0..tc-7):
+  tc-0.png
+  tc-1.png
+  tc-2.png
+  tc-3.png
+  tc-4.png
+  tc-5.png
+  tc-6.png
+  tc-7.png
