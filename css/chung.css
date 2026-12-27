@@ -691,6 +691,7 @@ img {
   }
 
   .dau-trang .nut-gio-header {
+    min-width: 0;
     width: auto;
     padding: 0 14px;
     gap: 8px;
